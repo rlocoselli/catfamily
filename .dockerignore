@@ -21,3 +21,5 @@
 **/*.pyc
 **/.env*
 **/node_modules/
+
+assets/branding/miko-original.png
