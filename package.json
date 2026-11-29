@@ -1,0 +1,21 @@
+{
+  "name": "catfamily",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8080 --bind 127.0.0.1",
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "check": "node tools/check.mjs",
+    "build": "node tools/build.mjs",
+    "test:browser": "python3 tests/browser_smoke.py",
+    "test:mobile": "node tests/mobile_smoke.mjs"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.8",
+    "playwright": "^1.62.1"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

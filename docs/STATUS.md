@@ -1,0 +1,32 @@
+# Implementation status — 0.2.1
+
+## Implemented
+
+Dependency-free offline PWA with a soft vanilla/blush/sage visual theme, floating navigation, decorative paw details, Miko sticker composition and responsive mobile dashboard, Miko mascot, first-use guide, direct entry for food/water/litter/weight, latest care, upcoming appointments, routine progress, searchable record history, consistent local SVG icons, six translated languages, dark theme and browser-supported installation guidance. Accessible form labels, 48px primary controls, safe-area padding, landscape layout and persistent save-conflict messages inside dialogs.
+
+Existing pet creation/edit/archive/reactivation, eleven generic record categories, daily/one-off care and prescribed medication routines, completion history, weight chart, EUR expense totals, JSON export/validated replace restore, and CSV remain available. Data stays in IndexedDB schema v1. Atomic revision checks prevent stale updated tabs from replacing newer records or administrations. Unsaved forms stay open on conflict; copy the draft and reload. No automatic event merge.
+
+Build packaging copies only the self-contained application and verifies offline-shell asset references. Runtime needs no npm dependencies or external CDN. Test dependencies are locked in package-lock.json.
+
+## Actual validation — 2026-11-27
+
+- `npm run check`: passed syntax checks across app, packages, tools and tests.
+- `npm test`: 12 tests passed, including original domain tests, schema-v1 legacy state, simultaneous writers, stale restore rejection, restart and large-history round-trip (2,000 records, archived pet and medication administration).
+- Python browser smoke: passed pet creation, weight entry, routine completion/reload, chart, 360px layout, language switching, backup export, malformed rejection, valid restore, stale second-tab rejection and offline reload.
+- JavaScript mobile browser suite: passed all five screens at 320/360/390/768/1280px, all six locales at 360px, landscape, dark mode, dialog input, search/edit, text escaping, visible conflict feedback with retained draft, backup/restore and offline reload including cached mascot.
+- `npm run build`: passed; production shell assets verified. The full JavaScript mobile suite also passed against the final production build (`CATFAMILY_WEB_ROOT=dist npm run test:mobile`).
+- Local preview on port 8080 serves the repository; real browser verification used isolated profiles, never the owner's browser data.
+
+Original starter verification had been blocked by missing PATH tools and browser policies. Those historical blockers were resolved by finding the bundled Node runtime, installing npm/Python Playwright on the secondary disk, and running the browser suites outside the restricted socket sandbox. See LOCAL-TOOLS.md for exact paths and cache relocation.
+
+## Limits
+
+This remains a web release, not the full specification or an Android release. No APK/AAB, Vue/TypeScript migration, Capacitor, SQLite, native notifications, device QA, full onboarding wizard, dedicated medical/vaccine models, attachments/photos, full calendar/recurrence, billing, cloud, public profiles, AI, encryption or PDF. Background notifications remain unavailable and are described as such in the app. Installation depends on browser capabilities.
+
+One routine occurrence per day; use separate routines for distinct times. Dates are local wall time; no timezone migration. EUR expenses, kg/g/ml measurements. Plaintext JSON backups replace local data only after validation and confirmation; export first. Close clients running older app code before using multiple tabs. No automatic cross-tab refresh or merge. Browser storage may be cleared; keep backups. Offline requires first load and service worker activation. Translations have not been professionally reviewed. No diagnosis or dose advice. No external requests with personal records and no paywall.
+
+## Repository and Docker validation — 2026-11-29
+
+- Added Dockerfile, allowlisted Docker build context, Nginx configuration, Compose and deployment instructions. Container runs as UID 101 on port 8080 with `/healthz`; no personal records are stored server-side.
+- `npm run check`, `npm test` (12 tests) and `npm run build`: passed for deployment packaging.
+- Local Docker build/run is unavailable because Docker/Podman are not installed. GitHub Actions is configured to validate the actual image and runtime; its observed result will be recorded after the first push.

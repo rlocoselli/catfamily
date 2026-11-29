@@ -1,0 +1,62 @@
+
+> catfamily@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: valid empty and fixture
+ok 1 - valid empty and fixture
+  ---
+  duration_ms: 2.079265
+  type: 'test'
+  ...
+# Subtest: invalid leap day
+ok 2 - invalid leap day
+  ---
+  duration_ms: 0.116814
+  type: 'test'
+  ...
+# Subtest: recurrence boundaries
+ok 3 - recurrence boundaries
+  ---
+  duration_ms: 0.130716
+  type: 'test'
+  ...
+# Subtest: medication duplicate prevented
+ok 4 - medication duplicate prevented
+  ---
+  duration_ms: 0.344255
+  type: 'test'
+  ...
+# Subtest: outside schedule rejected
+ok 5 - outside schedule rejected
+  ---
+  duration_ms: 0.263904
+  type: 'test'
+  ...
+# Subtest: invalid backup rejected
+ok 6 - invalid backup rejected
+  ---
+  duration_ms: 0.15364
+  type: 'test'
+  ...
+# Subtest: csv formula mitigation and escaping
+ok 7 - csv formula mitigation and escaping
+  ---
+  duration_ms: 0.325856
+  type: 'test'
+  ...
+# Subtest: six language keys
+ok 8 - six language keys
+  ---
+  duration_ms: 0.204656
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 60.321311

@@ -1,0 +1,31 @@
+# Changelog
+## Deployment packaging — 2026-11-29
+- Initialized version control and prepared a private GitHub repository.
+- Added multi-stage Docker image with unprivileged Nginx on port 8080, health check, cache/security headers and explicit build-context allowlist.
+- Added read-only Compose service, deployment instructions and GitHub Actions web/mobile/container checks.
+- Local syntax checks, 12 unit/repository tests and static build passed. Docker is absent locally; container validation is delegated to CI and its outcome recorded in STATUS.md.
+
+## 0.2.1 — 2026-11-27
+- Softer mobile visual theme: vanilla/blush/sage palette, stitched hero outline, Miko sticker composition with hearts and paws, pastel quick actions and floating bottom navigation.
+- Matched dark palette, decorative SVGs hidden from assistive technology, existing six-locale labels retained, reduced-motion support preserved. No storage schema changes or new image downloads.
+- Syntax checks, 12 tests, production build, six-locale mobile regression and Python browser smoke passed.
+
+## 0.2.0 — 2026-11-27
+- Mobile dashboard with quick records, latest care, upcoming appointments, first-use guide and searchable history; consistent local icons, refined dark theme, safe areas and six-language accessibility labels.
+- Original Miko mascot created with image generation; transparent mobile WebP weighs 28 KB. Source and final prompt retained in project.
+- Stale saves/restores verified using atomic IndexedDB transactions. Conflicts stay visible inside open dialogs and preserve the draft.
+- Reproducible static build and locked development dependencies; no external runtime dependencies or personal-data requests.
+- Local Node/npm and browser tests configured. Browser cache moved to secondary disk with SHA-256 verification, freeing 685 MB (decimal) on the main disk.
+- Syntax checks, 12 unit/repository tests, Python browser smoke and mobile browser regression passed, including the final production build. Mobile checks cover five widths, six languages, dark mode, search/edit, safe rendering, restore and offline mascot/data.
+
+## 0.1.1 — development
+- Atomic IndexedDB revision protection rejects stale saves and restores across updated tabs, preserving existing schema-v1 records.
+- Persistent conflict message in six languages keeps unsaved forms open for copying before reload.
+- Added two-tab browser regression coverage; execution blocked here by missing Node/npm and Playwright.
+- Refreshed offline shell cache.
+## 0.1.0
+- Starter web offline-first: perfis, registros, rotinas, estatísticas, exportação/restauração, i18n, tema escuro.
+- Identidade Miko e shell responsivo.
+- 8 testes de domínio aprovados; smoke de navegador bloqueado pela política de acesso local.
+- Especificação consolidada, roadmap, AGENTS.md e seis skills de repositório.
+- Vue/Capacitor/SQLite e notificações nativas pendentes; registry npm inacessível no ambiente de criação.

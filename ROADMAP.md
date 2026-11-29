@@ -1,0 +1,36 @@
+# Roadmap — CatFamily
+
+## 0.1.0 — Web starter (delivered)
+- Local pet CRUD/archive; generic records for eleven categories, daily/one-off care/medication tasks, completion history; weight chart, expense totals; JSON export/replace restore, CSV; six-language UI, dark theme; service worker cache.
+- Unit tests executed; browser smoke blocked in creation environment. Not yet Phase 1 complete.
+
+## 0.2.0 — Mobile experience and verified offline foundation (delivered)
+- Original Miko illustration optimized to 28 KB WebP, responsive dashboard, quick entries, latest care, upcoming appointments, first-use guide, history search, consistent icons and six-locale accessibility labels.
+- Installed local test tools on secondary disk; moved and checksum-verified browser cache to free main-disk space.
+- Atomic revision checks verified for legacy data, simultaneous writers and rejected stale restores; medication events remain intact. Explicit copy/reload on conflict, no automatic merge.
+- Reproducible static build, npm lockfile, unit/repository tests, Python browser smoke and JavaScript mobile/offline suite. Browser tests cover 320–1280px and six locales. Native device validation still pending.
+
+## 0.2.1 — Mignon visual refinement (delivered)
+- Soft vanilla/blush/sage mobile theme, Miko sticker composition, decorative paws, pastel controls and floating navigation. Dark theme and six-locale mobile checks retained.
+
+## Repository and container packaging — 2026-11-29
+- Private Git repository, multi-stage Dockerfile, unprivileged Nginx, read-only Compose service, health endpoint and deployment/origin-migration instructions.
+- GitHub Actions validates the web build and mobile browser flow, builds the deployment image and smoke-tests its actual responses.
+
+## Next — Architecture and native foundation
+- Install compatible Vue 3/TypeScript/Vite/Pinia/Chart.js/Lucide when registry reachable. Preserve IndexedDB state and migrate with tested adapters. Keep offline bundle self-contained. Add Vite production build, lockfile, lint/typecheck and automated browser suite.
+- Add Capacitor Android, SQLite adapter + migrations. Verify create/edit/restart/airplane mode with existing data. Add app icon/splash; run actual Android build and device checks.
+- Add live cross-tab refresh with draft-aware conflict recovery before introducing synchronization. Updated clients already reject stale writes atomically.
+
+## 0.3 — Complete offline care
+- Dedicated structured medical/vaccine/food/water/litter/weight/profile models; attachment support; units; onboarding; calendar; full task recurrence and administration statuses. Native notifications permission/reboot/timezone/DST tests; accurate display of limitations. Explicit separate dose occurrences.
+- Encrypted ZIP backup with manifest, checksums, transactional restore; test corrupted backups and migrations. Finish i18n/a11y and real-device QA. Exit gate: section 41 of specification.
+
+## 0.4 — Commercial
+- Financial categories/currencies, documents/PDF, album, advanced charts, safe gamification. Billing and entitlements verified with Google Play sandbox. Privacy policy and store listing review, signed AAB by owner.
+
+## 0.5 — Cloud
+- Flask/PostgreSQL auth and tenant authorization, object storage, sync with idempotent event log and conflict resolution, caregiver permissions, public profiles opt-in, subscription validation; no cloud by default.
+
+## Later
+- Educational AI with sources, widgets, devices, iOS, other species.
