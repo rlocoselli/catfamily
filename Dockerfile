@@ -8,6 +8,7 @@ COPY packages ./packages
 COPY tools ./tools
 COPY tests ./tests
 COPY assets ./assets
+COPY backend ./backend
 RUN npm run check && npm test && npm run build
 
 FROM nginxinc/nginx-unprivileged:stable-alpine AS runtime

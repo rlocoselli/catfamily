@@ -20,22 +20,21 @@ jobs:
       - run: npm run test:mobile
         env:
           CATFAMILY_WEB_ROOT: dist
-      - name: Build and smoke-test deployment container
+      - name: Build and validate PostgreSQL integration
         shell: bash
         run: |
           set -euo pipefail
-          docker build -t catfamily:test .
-          docker run -d --name catfamily-test --read-only --tmpfs /tmp:rw,size=64m,mode=1777 --cap-drop ALL --security-opt no-new-privileges:true -p 127.0.0.1:8090:8080 catfamily:test
-          trap 'docker logs catfamily-test; docker rm -f catfamily-test' EXIT
-          for attempt in $(seq 1 30); do
-            if curl --fail --silent http://127.0.0.1:8090/healthz; then break; fi
-            sleep 1
-          done
-          curl --fail --silent http://127.0.0.1:8090/healthz | grep -qx ok
-          curl --fail --silent --location http://127.0.0.1:8090/ | grep -q 'CatFamily'
-          curl --fail --silent http://127.0.0.1:8090/apps/web/sw.js | grep -q 'catfamily-'
-          curl --fail --silent http://127.0.0.1:8090/packages/database/repository.js | grep -q 'write_conflict'
-          curl --fail --silent -o /dev/null http://127.0.0.1:8090/assets/branding/miko-welcome.webp
+          npm run setup:deployment
+          export CATFAMILY_PORT=8090
+          docker compose config --quiet
+          docker compose build
+          trap 'docker compose logs --tail=50; docker compose down' EXIT
+          docker compose up -d --wait --wait-timeout 120
+          curl --fail --silent http://127.0.0.1:8090/api/health
+          curl --fail --silent --location http://127.0.0.1:8090/ | grep -q CatFamily
           curl --fail --silent --head http://127.0.0.1:8090/apps/web/sw.js | grep -qi 'Cache-Control: no-cache'
           test "$(curl --silent -o /dev/null -w '%{http_code}' http://127.0.0.1:8090/.git/HEAD)" = 404
-          test "$(docker inspect --format '{{.Config.User}}' catfamily-test)" = 101
+          npm run test:integration
+          docker compose restart db api
+          docker compose up -d --wait --wait-timeout 120
+          npm run test:integration -- --after-restart

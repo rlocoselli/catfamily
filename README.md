@@ -1,6 +1,6 @@
 # CatFamily — AUDELA Apps
 
-Versão web 0.2.1. PWA local-first, sem dependências de execução, sem conta, sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
+Versão web 0.3.0. PWA local-first, sem dependências de execução, sem conta, sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
 
 ## Executar no PC
 
@@ -38,10 +38,13 @@ Abra a pasta como repositório. Leia `AGENTS.md`, `SPECIFICATION.md`, `ROADMAP.m
 ## Privacidade e limites
 O aplicativo registra observações do proprietário, não emite diagnóstico nem prescrição. Lembretes são apenas visuais no app nesta versão, não alarmes Android. Backup JSON não criptografado. Nenhuma transmissão de dados pessoais implementada. Sem conta, compras, servidor ou rastreamento. Consulte STATUS.md antes de usar como ferramenta de cuidado real.
 
-## Docker
+## Docker e PostgreSQL
 
 ```sh
-docker compose up -d --build
+node tools/setup-deployment.mjs
+CATFAMILY_PORT=8081 docker compose up -d --build --wait
 ```
 
-Acesse **http://127.0.0.1:8080/apps/web/**. Se a porta estiver ocupada, use `CATFAMILY_PORT=8081 docker compose up -d --build`. O contêiner serve somente a PWA; os registros continuam no navegador. Para HTTPS, proxy, backup ao trocar de domínio e operação, consulte [deployment/README.md](deployment/README.md).
+Abra **http://127.0.0.1:8081/apps/web/**. Aplicação, API e PostgreSQL iniciam em conjunto, com conexão e criação das tabelas automáticas. Em **Perfil → Backup PostgreSQL**, ative o backup e guarde a chave de recuperação: as próximas gravações serão enviadas automaticamente, mantendo o uso offline. Dados existentes não são enviados antes dessa escolha.
+
+O banco usa volume persistente; não execute `docker compose down -v` para atualizar. Veja [deployment/README.md](deployment/README.md) para HTTPS, recuperação em outro navegador, conflitos, backups e operação.

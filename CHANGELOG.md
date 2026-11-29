@@ -1,4 +1,10 @@
 # Changelog
+## 0.3.0 — 2026-11-29
+- Added PostgreSQL 17 with a persistent Compose volume and health-ordered API/web startup; additive migrations run automatically.
+- Added a Node API reusing domain validation, hashed capability authorization, immutable snapshots, revision checks and idempotent writes.
+- Added six-language opt-in server backup, durable offline pending uploads, recovery key export and explicit restore without changing local schema or exporting secrets in JSON backups.
+- Added database/API/browser integration and restart tests in CI. Local syntax checks, 13 tests and build passed; full-stack results recorded after execution in STATUS.md.
+
 ## Deployment packaging — 2026-11-29
 - Initialized version control and prepared a private GitHub repository.
 - Added multi-stage Docker image with unprivileged Nginx on port 8080, health check, cache/security headers and explicit build-context allowlist.

@@ -1,50 +1,61 @@
-# Deploy CatFamily with Docker
+# Deploy CatFamily + PostgreSQL
 
-The image serves the current static PWA using unprivileged Nginx on port **8080**. The Node build stage runs syntax checks, unit/repository tests and the static build. No Node runtime, test dependencies, Git metadata, local records or secrets are shipped in the final image.
+Compose starts three containers automatically: unprivileged Nginx (web, port 8080), a Node 24 API and PostgreSQL 17. API and database have no published host ports. PostgreSQL uses a named persistent volume. Startup waits for database/API health; the API applies additive schema migrations transactionally under an advisory lock.
 
-## Build and run
+## Start
 
-With Docker Engine and Compose installed:
-
-```sh
-docker build -t catfamily:local .
-docker compose up -d --build
-```
-
-Open **http://127.0.0.1:8080/apps/web/**. The root URL redirects there. If port 8080 is already used by the Python preview:
+With Node 22+, Docker Engine and Compose installed:
 
 ```sh
-CATFAMILY_PORT=8081 docker compose up -d --build
+node tools/setup-deployment.mjs
+CATFAMILY_PORT=8081 docker compose up -d --build --wait
 ```
 
-Check and stop:
+The setup command generates a random database password in ignored `.env`, preserves existing configuration, and never prints the password. Keep `.env` with the deployment. Do not change its password for an existing volume without rotating the database role password too.
+
+Open **http://127.0.0.1:8081/apps/web/**. The default host port is 8080 if CATFAMILY_PORT is omitted. Use an HTTPS reverse proxy for public hosting; preserve `/apps/web/`, `/packages/`, `/assets/` and `/api/`. Compose binds the web port to loopback. Adjust networking when your proxy runs in a separate container. Offline/install features require HTTPS except on localhost.
+
+## Activate automatic database backup
+
+1. Open **Perfil → Backup PostgreSQL → Ativar backup automático**. This explicitly consents to sending all local records to this server.
+2. Save the **recovery key** using the app's button. It grants full access to this backup; store it separately and privately. It is not the PostgreSQL password.
+3. Future local saves queue a backup automatically. The queue persists through reloads; it retries on startup, reconnect, returning to the app, new saves or “Tentar novamente”. Offline records remain usable.
+4. To recover on another browser, paste the key in Perfil and choose “Restaurar do servidor”. Confirmation explicitly replaces local data: export the local JSON first.
+
+No personal data is uploaded or fetched until a user enables backup or explicitly asks to restore. Each generated 256-bit key owns a separate backup namespace; only its hash is stored as the authorization identifier on the server. Keys are stored in IndexedDB separately from exported records and are never embedded in the app bundle or logged. Losing the key means losing app-level access to that server backup. This is capability-based device backup, not family accounts or automatic multi-device merging.
+
+Conflicting remote revisions return HTTP 409. The app retains its local data and pending backup and asks for explicit recovery; it does not merge medication administrations or overwrite another version. Interrupted requests retain idempotency keys for retries. A new local edit after an upload committed but its response was lost can require explicit conflict recovery. Snapshots are append-only; monitor database space and establish your retention policy. Requests are limited to 20 MB and rate-limited. Disabling uploads keeps local records and existing server snapshots; an already-sent request may complete.
+
+## Operations
 
 ```sh
 docker compose ps
 docker compose logs --tail=50
-curl --fail http://127.0.0.1:8080/healthz
+curl --fail http://127.0.0.1:8081/api/health
 docker compose down
 ```
 
-Without Compose:
+`docker compose down` preserves the database volume. **Do not use `down -v` unless you intend to delete server backups.** Browser data is independent of the container. Changing origin (host/scheme/port) creates separate browser storage; export JSON before moving and restore on the new origin, or use the saved recovery key. Do not clear browser data or send `Clear-Site-Data` during deployment.
+
+Create a database backup without writing personal records into logs:
 
 ```sh
-docker run -d --name catfamily --restart unless-stopped \
-  --read-only --tmpfs /tmp:rw,size=64m,mode=1777 \
-  --cap-drop ALL --security-opt no-new-privileges:true \
-  -p 127.0.0.1:8080:8080 catfamily:local
+umask 077
+docker compose exec -T db pg_dump -U catfamily -d catfamily -Fc > catfamily.dump
 ```
 
-## Public hosting
+Keep database backups encrypted/off-host according to your needs. Server snapshots are not encrypted at rest by the app; use protected host storage and HTTPS. Recovery key files and dumps must not be committed. Database restores should be performed on a separate instance and verified before switching the application. Web/API containers run without root and with a read-only root filesystem; PostgreSQL owns its writable data volume. On a new volume, the init script removes cluster-wide superuser privileges from the app/database owner role.
 
-Keep the same URL structure, including `/apps/web/`, `/packages/` and `/assets/`. Put an HTTPS reverse proxy or your platform's TLS endpoint in front of port 8080. Compose binds to loopback for a reverse proxy on the same host; adjust networking for a proxy in another container. PWA offline/install features require HTTPS except on localhost. The image has a health check at `/healthz` and runs as UID 101 with a read-only root filesystem and writable temporary space.
-
-Personal records remain in the **browser's IndexedDB**, not in the container. No database volume is needed. Changing host, scheme, port or browser profile creates a different storage origin: export JSON from the old origin and restore it on the new origin. Container rebuilds do not back up browser records. Do not clear browser data or send a `Clear-Site-Data` response header during updates.
-
-Serve HTML, scripts and service workers with revalidation; the included Nginx configuration sets `Cache-Control: no-cache`. The app's service worker maintains its own offline cache. Bump its cache version when changing the shell and reload after the updated worker activates.
-
-Base images use moving major/stable tags for maintenance. Pin tested image digests in your deployment release process for immutable releases. This configuration prepares deployment; it does not deploy or publish an image automatically.
+Nginx bypasses the offline cache for API requests and uses revalidation for shell files. The browser service worker never caches `/api/`. The database is not accessible directly from the browser. No production credential is shipped. Base image tags are moving maintenance tags; pin tested digests for immutable releases.
 
 ## Validation
 
-GitHub Actions runs the web/mobile checks, builds the image and checks real container responses, headers, non-root user and unavailable Git metadata. Local validation results and any CI blockers are recorded in `docs/STATUS.md`.
+```sh
+npm ci
+npm run check
+npm test
+npm run build
+CATFAMILY_URL=http://127.0.0.1:8081 npm run test:integration
+```
+
+The integration suite creates synthetic records in isolated browser profiles/namespaces. GitHub Actions starts the actual Compose stack, checks authorization, isolation, idempotency, concurrent writes, opt-in, offline queue recovery, browser restoration, and PostgreSQL/API restart persistence. See `docs/STATUS.md` for observed results. No production deployment or registry publication runs automatically.

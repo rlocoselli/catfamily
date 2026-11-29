@@ -1,6 +1,6 @@
 {
   "name": "catfamily",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,7 +9,10 @@
     "check": "node tools/check.mjs",
     "build": "node tools/build.mjs",
     "test:browser": "python3 tests/browser_smoke.py",
-    "test:mobile": "node tests/mobile_smoke.mjs"
+    "test:mobile": "node tests/mobile_smoke.mjs",
+    "setup:deployment": "node tools/setup-deployment.mjs",
+    "api": "node backend/server.js",
+    "test:integration": "node tests/postgres_smoke.mjs"
   },
   "devDependencies": {
     "fake-indexeddb": "^6.2.8",
@@ -17,5 +20,8 @@
   },
   "engines": {
     "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
   }
 }

@@ -17,6 +17,11 @@
 - Private Git repository, multi-stage Dockerfile, unprivileged Nginx, read-only Compose service, health endpoint and deployment/origin-migration instructions.
 - GitHub Actions validates the web build and mobile browser flow, builds the deployment image and smoke-tests its actual responses.
 
+## 0.3.0 — Optional PostgreSQL backup
+- Compose web/API/PostgreSQL, persistent volume, additive startup migration, generated deployment password and shared domain validation.
+- Opt-in automatic backup, durable offline queue, revision/idempotency protection, separate recovery key and explicit server restore. No silent administration merge.
+- Account-based sharing, key rotation/revocation, retention policy tooling and full multi-device synchronization remain future work.
+
 ## Next — Architecture and native foundation
 - Install compatible Vue 3/TypeScript/Vite/Pinia/Chart.js/Lucide when registry reachable. Preserve IndexedDB state and migrate with tested adapters. Keep offline bundle self-contained. Add Vite production build, lockfile, lint/typecheck and automated browser suite.
 - Add Capacitor Android, SQLite adapter + migrations. Verify create/edit/restart/airplane mode with existing data. Add app icon/splash; run actual Android build and device checks.

@@ -34,3 +34,9 @@ One routine occurrence per day; use separate routines for distinct times. Dates 
 - CI passed syntax checks, all 12 unit/repository tests, static build, the mobile browser suite, Docker build and read-only/non-root runtime smoke checks: health, root redirect through an alternate published port, app/module/mascot responses, worker revalidation headers, Git metadata exclusion and UID 101.
 - The initial container smoke caught a redirect using its internal port; `absolute_redirect off` fixed the externally published-port case. The subsequent full CI run passed.
 - Private source repository: [rlocoselli/catfamily](https://github.com/rlocoselli/catfamily). No production deployment or registry image publication was performed.
+
+## PostgreSQL integration — 0.3.0, 2026-11-29
+
+Implemented in source: web/API/PostgreSQL Compose stack, persistent DB volume, automatic additive schema migration, generated private deployment password, hashed per-device capability authorization, append-only validated snapshots, row-lock revision protection and request idempotency. Browser opt-in, atomic local pending queue, automatic retry triggers, key export and explicit server restore are available in all six languages. Existing IndexedDB schema/records and free JSON export remain accessible.
+
+Local checks: syntax, 13 unit/repository tests and static build passed. Full PostgreSQL/Compose validation is configured in CI; actual outcome will be recorded after the run. Local Docker is still absent. This is optional per-device server backup, not account-based family synchronization. Disabling upload preserves historical server snapshots. Key rotation/revocation, server-side deletion UI, app-level encryption and retention management are not implemented.

@@ -38,3 +38,17 @@ test('large offline history round-trips with archived pet and administration int
  complete(state,state.tasks[0],'2026-01-01');await c.save(state);
  const restarted=await client();assert.deepEqual(await restarted.load(),state);
 });
+test('server backup is opt-in; local save queues durably and retries the same request id',async()=>{
+ const c=await client();await c.load();assert.equal((await c.backupConfig()).enabled,false);
+ await c.enableBackup();let config=await c.backupConfig();assert.match(config.token,/^[a-f0-9]{64}$/);
+ const originalFetch=globalThis.fetch;let sent=[];
+ const {flushBackup}=await import('../packages/sync/backup.js');
+ try{
+  globalThis.fetch=async(url,options)=>{sent.push(JSON.parse(options.body).requestId);throw Error('network');};
+  await flushBackup();assert((await c.backupConfig()).pending);
+  globalThis.fetch=async(url,options)=>{sent.push(JSON.parse(options.body).requestId);return {ok:true,json:async()=>({revision:1})};};
+  await flushBackup();assert.equal(sent[0],sent[1]);assert.equal((await c.backupConfig()).pending,null);
+  const s=await c.load();s.pets[0].notes='queued offline';await c.save(s);config=await c.backupConfig();assert.equal(config.pending.snapshot.pets[0].notes,'queued offline');
+  await c.updateBackup(v=>({...v,enabled:false}));const count=sent.length;await flushBackup();assert.equal(sent.length,count);assert.deepEqual(await c.load(),s);
+ }finally{globalThis.fetch=originalFetch;await c.updateBackup(v=>({...v,enabled:false}));}
+});

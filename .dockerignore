@@ -23,3 +23,5 @@
 **/node_modules/
 
 assets/branding/miko-original.png
+!backend/
+!backend/**

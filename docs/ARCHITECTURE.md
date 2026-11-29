@@ -15,3 +15,13 @@ Schema v1: `{version,pets[],records[],tasks[],completions[],settings}`. Pets `{i
 ## Container deployment
 
 A multi-stage Dockerfile runs the static build and tests with Node 24, then copies only `dist/` into unprivileged Nginx. The container listens on 8080, uses `/tmp` for runtime files, exposes `/healthz`, revalidates shell responses and preserves the existing URL layout. Compose uses a read-only filesystem with a temporary writable mount. Browser IndexedDB remains the data store; a host/scheme/port change needs user-managed export/restore. No backend or container volume is introduced.
+
+## Optional PostgreSQL backup — 0.3.0
+
+Compose now orchestrates web → Node 24 API → PostgreSQL 17 with health dependencies and a persistent database volume. Node is an incremental implementation choice: the API reuses the exact JavaScript domain validator instead of duplicating schema-v1 medical-record validation in Python. A future Flask implementation must preserve this API contract. The web bundle remains dependency-free; `pg` is an API dependency only.
+
+`backend/migrations.sql` adds capability-scoped vaults and immutable revisioned JSONB snapshots. `backend/server.js` hashes bearer keys, validates snapshots, serializes writes with row locks, checks `If-Match` revisions and deduplicates UUID request IDs; conflicts are explicit HTTP 409. All statements use bound parameters. Responses are no-store; no CORS, cookie auth or personal-data logging. TLS is required outside localhost. The API/database are not host-published.
+
+IndexedDB schema v1 is unchanged. A separate `serverBackup` metadata key contains opt-in, a 256-bit capability, remote revision and latest pending snapshot/request ID. Local snapshot, revision and queue commit together. `packages/sync/backup.js` flushes only after opt-in, retries persisted requests and never silently merges events. Success cannot clear a newer queued save. Startup/reconnect/foreground/new saves trigger retries; the app stays usable offline. Explicit server restore validates and commits snapshot plus remote metadata atomically after confirmation. The service worker excludes all API requests.
+
+This is per-device server backup with explicit recovery, not automatic bidirectional family synchronization. The recovery key is separately exportable; local JSON exports never include it. Server snapshots are not app-encrypted; capability revocation, account management and automated retention remain future work. Disabling upload does not delete historical snapshots.

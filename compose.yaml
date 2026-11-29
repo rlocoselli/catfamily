@@ -2,6 +2,9 @@ services:
   catfamily:
     build: .
     image: catfamily:local
+    depends_on:
+      api:
+        condition: service_healthy
     ports:
       - "127.0.0.1:${CATFAMILY_PORT:-8080}:8080"
     restart: unless-stopped
@@ -14,3 +17,42 @@ services:
       - no-new-privileges:true
     pids_limit: 100
     mem_limit: 256m
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    environment:
+      PGHOST: db
+      PGDATABASE: catfamily
+      PGUSER: catfamily
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run node tools/setup-deployment.mjs first}
+    depends_on:
+      db:
+        condition: service_healthy
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: catfamily
+      POSTGRES_USER: catfamily
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run node tools/setup-deployment.mjs first}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./deployment/initdb.sql:/docker-entrypoint-initdb.d/010-app-role.sql:ro
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U catfamily -d catfamily']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    # Database and API have no host ports; only Nginx is published.
+    mem_limit: 512m
+volumes:
+  postgres_data:
