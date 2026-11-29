@@ -23,3 +23,5 @@ Three new transparent original Miko assets were created with the built-in image 
 - `assets/branding/miko-food.webp` — 420 × 384, 19,548 bytes.
 
 Sources are sibling `*-original.png` files. Exact final prompts and generation mode are in [IMAGE-PROMPTS.md](IMAGE-PROMPTS.md). The app uses these illustrations in the report hub, statistics, Home entry point and Care banner; they contain no baked-in text, so all six locales share the assets.
+
+Mobile report UI capture: `docs/reports-mobile-dark.png` uses synthetic records and is not a personal user report.
