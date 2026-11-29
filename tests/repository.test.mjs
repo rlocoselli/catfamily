@@ -52,3 +52,15 @@ test('server backup is opt-in; local save queues durably and retries the same re
   await c.updateBackup(v=>({...v,enabled:false}));const count=sent.length;await flushBackup();assert.equal(sent.length,count);assert.deepEqual(await c.load(),s);
  }finally{globalThis.fetch=originalFetch;await c.updateBackup(v=>({...v,enabled:false}));}
 });
+test('an upload finishing cannot discard a newer queued local save; conflicts retain the queue',async()=>{
+ const c=await client();await c.load();await c.enableBackup();
+ const originalFetch=globalThis.fetch;const {flushBackup}=await import('../packages/sync/backup.js');
+ let release,started;const ready=new Promise(resolve=>{started=resolve;});let calls=0;
+ try{
+  globalThis.fetch=async()=>{calls++;if(calls===1){started();return new Promise(resolve=>{release=()=>resolve({ok:true,json:async()=>({revision:2})});});}return {ok:true,json:async()=>({revision:3})};};
+  const upload=flushBackup();await ready;const s=await c.load();s.pets[0].notes='new edit during upload';await c.save(s);release();await upload;
+  assert.equal(calls,2);assert.equal((await c.backupConfig()).revision,3);assert.equal((await c.backupConfig()).pending,null);
+  s.pets[0].notes='conflicting edit';await c.save(s);globalThis.fetch=async()=>({ok:false,status:409});await flushBackup();
+  const config=await c.backupConfig();assert.equal(config.status,'serverConflict');assert.equal(config.pending.snapshot.pets[0].notes,'conflicting edit');assert.deepEqual(await c.load(),s);
+ }finally{globalThis.fetch=originalFetch;await c.updateBackup(v=>({...v,enabled:false}));}
+});

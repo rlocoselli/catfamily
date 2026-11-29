@@ -25,3 +25,6 @@
 assets/branding/miko-original.png
 !backend/
 !backend/**
+**/.env*
+**/node_modules/
+**/__pycache__/

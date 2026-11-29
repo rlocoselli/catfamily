@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {randomBytes,randomUUID} from 'node:crypto';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {chromium} from 'playwright';
-import {empty} from '../packages/domain/core.js';
+import {empty,complete} from '../packages/domain/core.js';
 const base=process.env.CATFAMILY_URL||'http://127.0.0.1:8090';
 const request=(token,method='GET',data,revision)=>fetch(base+'/api/v1/backup',{method,headers:{...(token?{Authorization:`Bearer ${token}`}:{ }),...(data?{'Content-Type':'application/json','If-Match':String(revision)}:{})},body:data?JSON.stringify(data):undefined});
 if(process.argv.includes('--after-restart')){
@@ -12,6 +12,7 @@ assert.equal((await fetch(base+'/api/health')).status,200);
 assert.equal((await request()).status,401);
 const token=randomBytes(32).toString('hex'),other=randomBytes(32).toString('hex');
 const snapshot=empty();snapshot.pets.push({id:'p',name:'Miko',breed:'',birth:'',notes:'',archived:false});
+snapshot.tasks.push({id:'t',petId:'p',title:'Prescribed care',kind:'medication',repeat:'daily',start:'2026-01-01',end:'',time:'08:00',notes:'As prescribed',archived:false});complete(snapshot,snapshot.tasks[0],'2026-01-01','2026-01-01T08:00:00Z');
 const data={requestId:randomUUID(),snapshot};let r=await request(token,'PUT',data,0);assert.equal(r.status,200);assert.equal((await r.json()).revision,1);
 r=await request(token,'PUT',data,0);assert.equal(r.status,200);assert.equal((await r.json()).revision,1);
 assert.equal((await request(other)).status,404);
@@ -19,6 +20,7 @@ assert.equal((await request(token,'PUT',{requestId:randomUUID(),snapshot:{versio
 assert.equal((await request(token,'PUT',{...data,requestId:randomUUID()},0)).status,409);
 const concurrent=await Promise.all([request(token,'PUT',{...data,requestId:randomUUID()},1),request(token,'PUT',{...data,requestId:randomUUID()},1)]);assert.deepEqual(concurrent.map(x=>x.status).sort(),[200,409]);
 assert.equal((await request(token,'PUT',{...data,snapshot:empty()},0)).status,409);
+assert.deepEqual((await (await request(token)).json()).snapshot,snapshot);
 await mkdir('test-results',{recursive:true});await writeFile('test-results/server-state.json',JSON.stringify({token,snapshot}),{mode:0o600});console.log('PASS authentication, namespace isolation, validation, idempotency and concurrent writes');
 const browser=await chromium.launch({args:['--no-sandbox']});
 try{
