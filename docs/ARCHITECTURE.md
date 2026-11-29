@@ -39,3 +39,5 @@ Password hashing uses the 32 MiB scrypt profile (N=32768,r=8,p=3) listed in the 
 ## Statistics — 0.4.1
 
 Pure period summaries live in `packages/analytics/summary.js`; SVG charts and accessible daily tables live in `packages/ui/statistics.js`. They read validated state, filter the selected pet and date range and never mutate records. Last-per-day weight and summed recorded quantities preserve unknown values. UTC day ordinals provide DST-safe calendar windows and proportional x positions; previous windows have the same number of calendar days. The web build/service worker include both modules, with no external chart/font/network dependency.
+
+Statistics visual QA capture: `docs/statistics-dark.png` uses synthetic records, not personal user data.

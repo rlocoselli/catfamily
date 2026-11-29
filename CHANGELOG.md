@@ -3,7 +3,7 @@
 - Redesigned statistics for mobile with pastel summary cards, period buttons, switchable weight/food/water/expense charts and expandable daily tables.
 - Added previous-period comparisons, diary coverage/completed-care counts and category distributions with working history links.
 - Corrected weight point spacing to elapsed calendar time; explicit zeros and missing measurements remain distinct. Daily weight uses the last reading; no health labels or missed-dose inference.
-- Added six-locale strings, six aggregation tests and dedicated statistics browser coverage. Local checks, 23 tests, build, Python smoke and statistics browser suite passed; final CI outcome is in STATUS.md.
+- Added six-locale strings, six aggregation tests and dedicated statistics browser coverage. Local checks, 23 tests, build, Python smoke and statistics browser suite passed. Full CI run 46284903673 also passed production statistics, mobile, account and Docker/PostgreSQL regressions; period/chart buttons preserve keyboard focus.
 
 ## 0.4.0 — 2026-11-29
 - Added email/password accounts, salted scrypt hashing, persisted/revocable HttpOnly sessions, logout, password change and single-use recovery-code reset.
