@@ -1,4 +1,4 @@
-# Implementation status — 0.2.1
+# Implementation status — 0.3.0
 
 ## Implemented
 
@@ -21,9 +21,9 @@ Original starter verification had been blocked by missing PATH tools and browser
 
 ## Limits
 
-This remains a web release, not the full specification or an Android release. No APK/AAB, Vue/TypeScript migration, Capacitor, SQLite, native notifications, device QA, full onboarding wizard, dedicated medical/vaccine models, attachments/photos, full calendar/recurrence, billing, cloud, public profiles, AI, encryption or PDF. Background notifications remain unavailable and are described as such in the app. Installation depends on browser capabilities.
+This remains a web release, not the full specification or an Android release. No APK/AAB, Vue/TypeScript migration, Capacitor, SQLite, native notifications, device QA, full onboarding wizard, dedicated medical/vaccine models, attachments/photos, full calendar/recurrence, billing, account-based cloud sharing, public profiles, AI, encryption or PDF. Background notifications remain unavailable and are described as such in the app. Installation depends on browser capabilities.
 
-One routine occurrence per day; use separate routines for distinct times. Dates are local wall time; no timezone migration. EUR expenses, kg/g/ml measurements. Plaintext JSON backups replace local data only after validation and confirmation; export first. Close clients running older app code before using multiple tabs. No automatic cross-tab refresh or merge. Browser storage may be cleared; keep backups. Offline requires first load and service worker activation. Translations have not been professionally reviewed. No diagnosis or dose advice. No external requests with personal records and no paywall.
+One routine occurrence per day; use separate routines for distinct times. Dates are local wall time; no timezone migration. EUR expenses, kg/g/ml measurements. Plaintext JSON backups replace local data only after validation and confirmation; export first. Close clients running older app code before using multiple tabs. No automatic cross-tab refresh or merge. Browser storage may be cleared; keep backups. Offline requires first load and service worker activation. Translations have not been professionally reviewed. No diagnosis or dose advice. No personal-data requests before opt-in; optional PostgreSQL backup is described below. No paywall.
 
 ## Repository and Docker validation — 2026-11-29
 
@@ -39,4 +39,4 @@ One routine occurrence per day; use separate routines for distinct times. Dates 
 
 Implemented in source: web/API/PostgreSQL Compose stack, persistent DB volume, automatic additive schema migration, generated private deployment password, hashed per-device capability authorization, append-only validated snapshots, row-lock revision protection and request idempotency. Browser opt-in, atomic local pending queue, automatic retry triggers, key export and explicit server restore are available in all six languages. Existing IndexedDB schema/records and free JSON export remain accessible.
 
-Local checks: syntax, 13 unit/repository tests and static build passed. Full PostgreSQL/Compose validation is configured in CI; actual outcome will be recorded after the run. Local Docker is still absent. This is optional per-device server backup, not account-based family synchronization. Disabling upload preserves historical server snapshots. Key rotation/revocation, server-side deletion UI, app-level encryption and retention management are not implemented.
+Local checks: syntax, 14 unit/repository tests and static build passed. Python browser smoke passed all eight scenarios. Generated local deployment credentials were verified as git-ignored, with repeat setup preserving existing values. Full PostgreSQL/Compose validation passed in [GitHub Actions run 46279442554](https://github.com/rlocoselli/catfamily/actions/runs/46279442554) for commit `dd11424`: all 14 unit/repository tests, static build, mobile suite, real Compose startup, non-superuser application role, authorization/isolation, input validation, idempotency, concurrent writes, preserved medication events, opt-in privacy, automatic upload, durable offline queue, restore in another browser and database/API restart persistence. Nginx dynamically re-resolves the API address after restart. Local Docker is still absent. This is optional per-device server backup, not account-based family synchronization. Disabling upload preserves historical server snapshots. Key rotation/revocation, server-side deletion UI, app-level encryption and retention management are not implemented.
