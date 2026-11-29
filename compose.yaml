@@ -26,8 +26,8 @@ services:
     environment:
       PGHOST: db
       PGDATABASE: catfamily
-      PGUSER: catfamily
-      PGPASSWORD: ${POSTGRES_PASSWORD:?Run node tools/setup-deployment.mjs first}
+      PGUSER: catfamily_app
+      PGPASSWORD: ${CATFAMILY_DB_PASSWORD:?Run node tools/setup-deployment.mjs first}
     depends_on:
       db:
         condition: service_healthy
@@ -42,13 +42,14 @@ services:
     restart: unless-stopped
     environment:
       POSTGRES_DB: catfamily
-      POSTGRES_USER: catfamily
+      POSTGRES_USER: postgres
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run node tools/setup-deployment.mjs first}
+      CATFAMILY_DB_PASSWORD: ${CATFAMILY_DB_PASSWORD:?Run node tools/setup-deployment.mjs first}
     volumes:
       - postgres_data:/var/lib/postgresql/data
-      - ./deployment/initdb.sql:/docker-entrypoint-initdb.d/010-app-role.sql:ro
+      - ./deployment/initdb.sh:/docker-entrypoint-initdb.d/010-app-role.sh:ro
     healthcheck:
-      test: [CMD-SHELL, 'pg_isready -U catfamily -d catfamily']
+      test: [CMD-SHELL, 'pg_isready -U postgres -d catfamily']
       interval: 5s
       timeout: 3s
       retries: 20

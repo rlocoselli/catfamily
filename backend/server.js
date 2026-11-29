@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 import pg from 'pg';
 import {validate} from '../packages/domain/core.js';
-const pool=new pg.Pool({host:process.env.PGHOST||'db',database:process.env.PGDATABASE||'catfamily',user:process.env.PGUSER||'catfamily',password:process.env.PGPASSWORD,max:5,connectionTimeoutMillis:5000,statement_timeout:10000});
+const pool=new pg.Pool({host:process.env.PGHOST||'db',database:process.env.PGDATABASE||'catfamily',user:process.env.PGUSER||'catfamily_app',password:process.env.PGPASSWORD,max:5,connectionTimeoutMillis:5000,statement_timeout:10000});
 pool.on('error',()=>{}); // Idle connections may close during database restart; new requests reconnect.
 const hash=v=>createHash('sha256').update(v).digest('hex');
 const reply=(res,status,body)=>{res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(JSON.stringify(body));};

@@ -11,7 +11,7 @@ node tools/setup-deployment.mjs
 CATFAMILY_PORT=8081 docker compose up -d --build --wait
 ```
 
-The setup command generates a random database password in ignored `.env`, preserves existing configuration, and never prints the password. Keep `.env` with the deployment. Do not change its password for an existing volume without rotating the database role password too.
+The setup command generates separate random administrator and application database passwords in ignored `.env`, preserves existing configuration, and never prints the password. Keep `.env` with the deployment. Do not change a password for an existing volume without rotating the database role password too.
 
 Open **http://127.0.0.1:8081/apps/web/**. The default host port is 8080 if CATFAMILY_PORT is omitted. Use an HTTPS reverse proxy for public hosting; preserve `/apps/web/`, `/packages/`, `/assets/` and `/api/`. Compose binds the web port to loopback. Adjust networking when your proxy runs in a separate container. Offline/install features require HTTPS except on localhost.
 
@@ -41,10 +41,10 @@ Create a database backup without writing personal records into logs:
 
 ```sh
 umask 077
-docker compose exec -T db pg_dump -U catfamily -d catfamily -Fc > catfamily.dump
+docker compose exec -T db pg_dump -U postgres -d catfamily -Fc > catfamily.dump
 ```
 
-Keep database backups encrypted/off-host according to your needs. Server snapshots are not encrypted at rest by the app; use protected host storage and HTTPS. Recovery key files and dumps must not be committed. Database restores should be performed on a separate instance and verified before switching the application. Web/API containers run without root and with a read-only root filesystem; PostgreSQL owns its writable data volume. On a new volume, the init script removes cluster-wide superuser privileges from the app/database owner role.
+Keep database backups encrypted/off-host according to your needs. Server snapshots are not encrypted at rest by the app; use protected host storage and HTTPS. Recovery key files and dumps must not be committed. Database restores should be performed on a separate instance and verified before switching the application. Web/API containers run without root and with a read-only root filesystem; PostgreSQL owns its writable data volume. On a new volume, the init script creates the separate `catfamily_app` database owner without superuser/role-management privileges. The API receives only that application password, never the administrator password.
 
 Nginx bypasses the offline cache for API requests and uses revalidation for shell files. The browser service worker never caches `/api/`. The database is not accessible directly from the browser. No production credential is shipped. Base image tags are moving maintenance tags; pin tested digests for immutable releases.
 

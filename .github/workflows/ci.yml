@@ -34,7 +34,12 @@ jobs:
           curl --fail --silent --location http://127.0.0.1:8090/ | grep -q CatFamily
           curl --fail --silent --head http://127.0.0.1:8090/apps/web/sw.js | grep -qi 'Cache-Control: no-cache'
           test "$(curl --silent -o /dev/null -w '%{http_code}' http://127.0.0.1:8090/.git/HEAD)" = 404
+          test "$(docker compose exec -T db psql -U postgres -d catfamily -Atc "SELECT rolsuper FROM pg_roles WHERE rolname='catfamily_app'")" = f
           npm run test:integration
           docker compose restart db api
           docker compose up -d --wait --wait-timeout 120
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:8090/api/health; then break; fi
+            sleep 1
+          done
           npm run test:integration -- --after-restart
