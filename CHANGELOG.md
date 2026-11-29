@@ -1,4 +1,10 @@
 # Changelog
+## 0.4.1 — 2026-11-29
+- Redesigned statistics for mobile with pastel summary cards, period buttons, switchable weight/food/water/expense charts and expandable daily tables.
+- Added previous-period comparisons, diary coverage/completed-care counts and category distributions with working history links.
+- Corrected weight point spacing to elapsed calendar time; explicit zeros and missing measurements remain distinct. Daily weight uses the last reading; no health labels or missed-dose inference.
+- Added six-locale strings, six aggregation tests and dedicated statistics browser coverage. Local checks, 23 tests, build, Python smoke and statistics browser suite passed; final CI outcome is in STATUS.md.
+
 ## 0.4.0 — 2026-11-29
 - Added email/password accounts, salted scrypt hashing, persisted/revocable HttpOnly sessions, logout, password change and single-use recovery-code reset.
 - Added six-language mobile account forms, separate guest/account IndexedDB workspaces and account-bound automatic backup. Legacy backup claim preserves history and disables the old bearer key.

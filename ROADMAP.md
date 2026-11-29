@@ -27,6 +27,11 @@
 - Account-isolated local/remote backups; existing guest records preserved. Explicit legacy backup claim disables old bearer access.
 - Email verification/delivery, MFA, deletion, family roles and automated multi-device merging remain future work.
 
+## 0.4.1 — Statistics experience
+- Responsive metric cards, chart metric tabs and calendar-period controls; daily tables and real-time weight spacing.
+- Equal-length previous-period comparisons, explicit unknown vs zero, diary coverage/completed care and category history drill-down.
+- Six-locale, mobile/dark/offline browser and aggregation regression coverage; no data-schema changes or diagnostic interpretation.
+
 ## Next — Architecture and native foundation
 - Install compatible Vue 3/TypeScript/Vite/Pinia/Chart.js/Lucide when registry reachable. Preserve IndexedDB state and migrate with tested adapters. Keep offline bundle self-contained. Add Vite production build, lockfile, lint/typecheck and automated browser suite.
 - Add Capacitor Android, SQLite adapter + migrations. Verify create/edit/restart/airplane mode with existing data. Add app icon/splash; run actual Android build and device checks.

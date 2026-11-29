@@ -35,3 +35,7 @@ Account sessions resolve a private backup namespace server-side. Claimed legacy 
 IndexedDB still uses version 1 and the same object store. Guest keys remain unchanged. Account snapshots/revisions/queues are namespaced by UUID, and transactions compare the persisted active workspace to reject stale writers. No existing state is deleted. Logout switches to guest; other tabs reload through BroadcastChannel. Account workspaces remain accessible offline on the trusted device, with OS/browser storage protection rather than app encryption. Sessions and credentials are never stored in JSON record exports.
 
 Password hashing uses the 32 MiB scrypt profile (N=32768,r=8,p=3) listed in the [OWASP password-storage guidance](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html). Hashes include a version prefix; any earlier p=1 hashes are verified and upgraded on successful login instead of invalidating credentials.
+
+## Statistics — 0.4.1
+
+Pure period summaries live in `packages/analytics/summary.js`; SVG charts and accessible daily tables live in `packages/ui/statistics.js`. They read validated state, filter the selected pet and date range and never mutate records. Last-per-day weight and summed recorded quantities preserve unknown values. UTC day ordinals provide DST-safe calendar windows and proportional x positions; previous windows have the same number of calendar days. The web build/service worker include both modules, with no external chart/font/network dependency.

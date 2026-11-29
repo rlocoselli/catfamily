@@ -1,4 +1,4 @@
-# Implementation status — 0.4.0
+# Implementation status — 0.4.1
 
 ## Implemented
 
@@ -33,7 +33,7 @@ One routine occurrence per day; use separate routines for distinct times. Dates 
 - Local Docker build/run is unavailable because Docker/Podman are not installed. Actual Docker validation passed in [GitHub Actions run 46276731311](https://github.com/rlocoselli/catfamily/actions/runs/46276731311) for commit `42a60ee`.
 - CI passed syntax checks, all 12 unit/repository tests, static build, the mobile browser suite, Docker build and read-only/non-root runtime smoke checks: health, root redirect through an alternate published port, app/module/mascot responses, worker revalidation headers, Git metadata exclusion and UID 101.
 - The initial container smoke caught a redirect using its internal port; `absolute_redirect off` fixed the externally published-port case. The subsequent full CI run passed.
-- Private source repository: [rlocoselli/catfamily](https://github.com/rlocoselli/catfamily). No production deployment or registry image publication was performed.
+- Public source repository: [rlocoselli/catfamily](https://github.com/rlocoselli/catfamily). No production deployment or registry image publication was performed.
 
 ## PostgreSQL integration — 0.3.0, 2026-11-29
 
@@ -48,3 +48,11 @@ Implemented email/password registration, login, logout, current-password change 
 Local IndexedDB account workspaces are separate from guest data. Existing guest records and legacy backups remain intact. Switching/logout changes workspace and reloads other tabs; stale account writes are rejected. Offline account data remains device-local and is not app-encrypted. Guest mode still requires no login or API request. Account backup is opt-in; another browser logs in and explicitly restores. An empty account can claim a legacy backup, revoking the old bearer key without deleting historical snapshots.
 
 Local syntax checks, 17 tests and build passed. Full auth API/browser/Compose validation passed in [GitHub Actions run 46280904868](https://github.com/rlocoselli/catfamily/actions/runs/46280904868) for commit `9926ed6`: registration, invalid login, cookie protections, CSRF and account binding, namespace isolation, legacy claim and bearer revocation, password change/session revocation, logout, one-use recovery, mobile registration, code download, guest/account isolation, authenticated backup, six locales, reload, second-browser restore and session/backup persistence after API/database restart. The existing PostgreSQL and guest mobile suites also passed. Python guest browser smoke passed all eight scenarios. Recovery uses a saved code, not email: SMTP, email verification, MFA, account deletion and family roles are not implemented. Public hosting requires HTTPS and Secure cookies; localhost HTTP testing explicitly sets SESSION_COOKIE_SECURE=false. No default application user/password is seeded.
+
+## Statistics — 0.4.1
+
+Reworked the statistics screen into mobile-friendly pastel metric cards, 7/30/90/365-day controls, selected-pet/date context, weight/food/water/expense chart tabs, daily value tables, diary coverage and completed-care counts, and category distribution links to full history. Weight points use real calendar spacing and the last weighing per day. Food/water/EUR expense totals compare with the immediately preceding equal-length calendar period; missing baselines and zero baselines never produce invented percentages. Missing amounts remain null while explicitly recorded zero remains zero. No clinical classification or medication adherence is inferred.
+
+`packages/analytics/summary.js` owns pure aggregations; `packages/ui/statistics.js` owns rendering. Calendar arithmetic uses UTC day ordinals to avoid DST-length errors while record dates retain their local calendar interpretation. Bar charts combine up to 12 intervals, label observed-day coverage and distinguish empty intervals; expandable daily values provide an accessible exact alternative. Records and account/storage schemas are unchanged.
+
+Local syntax checks, 23 tests, static build, Python guest browser smoke and the dedicated statistics browser suite passed. Dedicated checks cover calculations, proportional date spacing, explicit zero vs missing data, daily table, range switching, large totals, selected-pet isolation, 320/360/390/768/1280px, six locales, dark mode and offline reload. Final production/CI outcome is recorded after execution.
