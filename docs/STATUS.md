@@ -29,4 +29,8 @@ One routine occurrence per day; use separate routines for distinct times. Dates 
 
 - Added Dockerfile, allowlisted Docker build context, Nginx configuration, Compose and deployment instructions. Container runs as UID 101 on port 8080 with `/healthz`; no personal records are stored server-side.
 - `npm run check`, `npm test` (12 tests) and `npm run build`: passed for deployment packaging.
-- Local Docker build/run is unavailable because Docker/Podman are not installed. GitHub Actions is configured to validate the actual image and runtime; its observed result will be recorded after the first push.
+- Python browser smoke: passed all eight scenarios, including backup/restore, second-tab rejection and offline persistence.
+- Local Docker build/run is unavailable because Docker/Podman are not installed. Actual Docker validation passed in [GitHub Actions run 46276731311](https://github.com/rlocoselli/catfamily/actions/runs/46276731311) for commit `42a60ee`.
+- CI passed syntax checks, all 12 unit/repository tests, static build, the mobile browser suite, Docker build and read-only/non-root runtime smoke checks: health, root redirect through an alternate published port, app/module/mascot responses, worker revalidation headers, Git metadata exclusion and UID 101.
+- The initial container smoke caught a redirect using its internal port; `absolute_redirect off` fixed the externally published-port case. The subsequent full CI run passed.
+- Private source repository: [rlocoselli/catfamily](https://github.com/rlocoselli/catfamily). No production deployment or registry image publication was performed.

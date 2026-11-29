@@ -3,7 +3,7 @@
 - Initialized version control and prepared a private GitHub repository.
 - Added multi-stage Docker image with unprivileged Nginx on port 8080, health check, cache/security headers and explicit build-context allowlist.
 - Added read-only Compose service, deployment instructions and GitHub Actions web/mobile/container checks.
-- Local syntax checks, 12 unit/repository tests and static build passed. Docker is absent locally; container validation is delegated to CI and its outcome recorded in STATUS.md.
+- Local syntax checks, 12 unit/repository tests, static build and Python browser smoke passed. GitHub Actions also passed the mobile suite, actual Docker build and non-root/read-only container smoke; alternate published ports are supported with relative redirects.
 
 ## 0.2.1 — 2026-11-27
 - Softer mobile visual theme: vanilla/blush/sage palette, stitched hero outline, Miko sticker composition with hearts and paws, pastel quick actions and floating bottom navigation.
