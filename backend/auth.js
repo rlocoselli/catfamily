@@ -1,4 +1,4 @@
-import {randomBytes,randomUUID,createHash} from 'node:crypto';
+import {randomBytes,randomUUID,createHash,timingSafeEqual} from 'node:crypto';
 import {hashPassword,verifyPassword,validPassword,normalizeEmail,validEmail} from './passwords.js';
 const digest=v=>createHash('sha256').update(v).digest('hex');
 const secret=()=>randomBytes(32).toString('hex');
@@ -51,17 +51,17 @@ export async function handleAuth(pool,req,path,readBody){
   if(path.endsWith('/register')){
    if(!validPassword(data.password))throw fail('password_policy');if(row)throw fail('account_unavailable',409);
    const id=randomUUID(),key=digest(secret()),recoveryCode=secret(),password=await hashPassword(data.password);
-   await client.query('INSERT INTO backup_vaults(capability_hash) VALUES($1)',[key]);await client.query('INSERT INTO app_users(id,email,password_hash,recovery_hash,backup_key) VALUES($1,$2,$3,$4,$5)',[id,email,password,digest(recoveryCode),key]);
+   await client.query('INSERT INTO backup_vaults(capability_hash) VALUES($1)',[key]);const inserted=await client.query('INSERT INTO app_users(id,email,password_hash,recovery_hash,backup_key) VALUES($1,$2,$3,$4,$5) ON CONFLICT(email) DO NOTHING RETURNING id',[id,email,password,digest(recoveryCode),key]);if(!inserted.rowCount)throw fail('account_unavailable',409);
    const user={id,email},cookie=await newSession(client,user);await client.query('COMMIT');return {body:{user,recoveryCode},cookie};
   }
   if(path.endsWith('/recover')){
-   if(!row||!(/^[a-f0-9]{64}$/.test(data.recoveryCode||''))||digest(data.recoveryCode)!==row.recovery_hash)throw fail('invalid_credentials',401);
+   if(!row||!(/^[a-f0-9]{64}$/.test(data.recoveryCode||''))||!timingSafeEqual(Buffer.from(digest(data.recoveryCode),'hex'),Buffer.from(row.recovery_hash,'hex')))throw fail('invalid_credentials',401);
    if(!validPassword(data.password))throw fail('password_policy');const recoveryCode=secret();
-   await client.query('UPDATE app_users SET password_hash=$2,recovery_hash=$3 WHERE id=$1',[row.id,await hashPassword(data.password),digest(recoveryCode)]);await client.query('DELETE FROM app_sessions WHERE user_id=$1',[row.id]);const cookie=await newSession(client,row);await client.query('COMMIT');return {body:{user:publicUser(row),recoveryCode},cookie};
+   await client.query('UPDATE app_users SET password_hash=$2,recovery_hash=$3 WHERE id=$1',[row.id,await hashPassword(data.password),digest(recoveryCode)]);await client.query('DELETE FROM app_sessions WHERE user_id=$1',[row.id]);if(row.password_hash.startsWith('scrypt:'))await client.query('UPDATE app_users SET password_hash=$2 WHERE id=$1',[row.id,await hashPassword(data.password)]);const cookie=await newSession(client,row);await client.query('COMMIT');return {body:{user:publicUser(row),recoveryCode},cookie};
   }
   // A dummy derivation also runs for unknown emails to reduce timing disclosure.
-  const encoded=row?.password_hash||'scrypt:00000000000000000000000000000000:'+('00'.repeat(64));
+  const encoded=row?.password_hash||'scrypt-v2:00000000000000000000000000000000:'+('00'.repeat(64));
   if(!await verifyPassword(data.password,encoded)||!row)throw fail('invalid_credentials',401);
-  const cookie=await newSession(client,row);await client.query('COMMIT');return {body:{user:publicUser(row)},cookie};
+  if(row.password_hash.startsWith('scrypt:'))await client.query('UPDATE app_users SET password_hash=$2 WHERE id=$1',[row.id,await hashPassword(data.password)]);const cookie=await newSession(client,row);await client.query('COMMIT');return {body:{user:publicUser(row)},cookie};
  }catch(e){await client.query('ROLLBACK');if(e.code==='23505')throw fail('account_unavailable',409);throw e;}finally{client.release();active--;}
 }
