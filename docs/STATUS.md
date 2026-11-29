@@ -1,4 +1,4 @@
-# Implementation status — 0.3.0
+# Implementation status — 0.4.0
 
 ## Implemented
 
@@ -6,7 +6,7 @@ Dependency-free offline PWA with a soft vanilla/blush/sage visual theme, floatin
 
 Existing pet creation/edit/archive/reactivation, eleven generic record categories, daily/one-off care and prescribed medication routines, completion history, weight chart, EUR expense totals, JSON export/validated replace restore, and CSV remain available. Data stays in IndexedDB schema v1. Atomic revision checks prevent stale updated tabs from replacing newer records or administrations. Unsaved forms stay open on conflict; copy the draft and reload. No automatic event merge.
 
-Build packaging copies only the self-contained application and verifies offline-shell asset references. Runtime needs no npm dependencies or external CDN. Test dependencies are locked in package-lock.json.
+Build packaging copies only the self-contained application and verifies offline-shell asset references. The web runtime needs no npm dependencies or external CDN; the optional API uses pg. Test dependencies are locked in package-lock.json.
 
 ## Actual validation — 2026-11-27
 
@@ -47,4 +47,4 @@ Implemented email/password registration, login, logout, current-password change 
 
 Local IndexedDB account workspaces are separate from guest data. Existing guest records and legacy backups remain intact. Switching/logout changes workspace and reloads other tabs; stale account writes are rejected. Offline account data remains device-local and is not app-encrypted. Guest mode still requires no login or API request. Account backup is opt-in; another browser logs in and explicitly restores. An empty account can claim a legacy backup, revoking the old bearer key without deleting historical snapshots.
 
-Local syntax checks, 17 tests and build passed. Auth API/browser/Compose checks are configured in CI; actual results will be recorded after execution. Recovery uses a saved code, not email: SMTP, email verification, MFA, account deletion and family roles are not implemented. Public hosting requires HTTPS and Secure cookies; localhost HTTP testing explicitly sets SESSION_COOKIE_SECURE=false. No default application user/password is seeded.
+Local syntax checks, 17 tests and build passed. Full auth API/browser/Compose validation passed in [GitHub Actions run 46280904868](https://github.com/rlocoselli/catfamily/actions/runs/46280904868) for commit `9926ed6`: registration, invalid login, cookie protections, CSRF and account binding, namespace isolation, legacy claim and bearer revocation, password change/session revocation, logout, one-use recovery, mobile registration, code download, guest/account isolation, authenticated backup, six locales, reload, second-browser restore and session/backup persistence after API/database restart. The existing PostgreSQL and guest mobile suites also passed. Python guest browser smoke passed all eight scenarios. Recovery uses a saved code, not email: SMTP, email verification, MFA, account deletion and family roles are not implemented. Public hosting requires HTTPS and Secure cookies; localhost HTTP testing explicitly sets SESSION_COOKIE_SECURE=false. No default application user/password is seeded.
