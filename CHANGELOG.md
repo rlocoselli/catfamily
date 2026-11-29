@@ -1,4 +1,10 @@
 # Changelog
+## 0.4.0 — 2026-11-29
+- Added email/password accounts, salted scrypt hashing, persisted/revocable HttpOnly sessions, logout, password change and single-use recovery-code reset.
+- Added six-language mobile account forms, separate guest/account IndexedDB workspaces and account-bound automatic backup. Legacy backup claim preserves history and disables the old bearer key.
+- Added CSRF/origin/account-binding checks and credential throttling; Secure cookies default on. Local HTTP uses explicit SESSION_COOKIE_SECURE=false.
+- Syntax, 17 local tests and static build passed; observed browser/Compose outcomes recorded in STATUS.md.
+
 ## 0.3.0 — 2026-11-29
 - Added PostgreSQL 17 with a persistent Compose volume and health-ordered API/web startup; additive migrations run automatically.
 - Added a Node API reusing domain validation, hashed capability authorization, immutable snapshots, revision checks and idempotent writes.

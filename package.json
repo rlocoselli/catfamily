@@ -1,6 +1,6 @@
 {
   "name": "catfamily",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,7 +12,8 @@
     "test:mobile": "node tests/mobile_smoke.mjs",
     "setup:deployment": "node tools/setup-deployment.mjs",
     "api": "node backend/server.js",
-    "test:integration": "node tests/postgres_smoke.mjs"
+    "test:integration": "node tests/postgres_smoke.mjs",
+    "test:auth": "node tests/auth_smoke.mjs"
   },
   "devDependencies": {
     "fake-indexeddb": "^6.2.8",

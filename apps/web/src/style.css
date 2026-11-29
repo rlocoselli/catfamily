@@ -50,3 +50,4 @@ body.dark .hero{background:linear-gradient(125deg,#453534,#363d2d 75%,#3b412d);b
 @media(max-width:370px){.hero{padding:21px}.mascot-scene{width:106px;height:158px}.welcome-hero .mascot-scene{width:110px;height:170px}.hero .eyebrow{font-size:7px;letter-spacing:.3px}.mascot-sticker{right:-4px;top:12px}.mascot-sparkle{left:-4px;top:-1px}.quick-button{border-radius:19px}nav{left:7px;right:7px;padding-left:3px;padding-right:3px}}
 @media(max-height:500px) and (orientation:landscape){nav{bottom:5px;padding-top:3px;padding-bottom:3px;border-radius:20px}nav button{min-height:46px}.hero{min-height:210px}}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+.account-email{overflow-wrap:anywhere;font-weight:700;color:var(--green)}

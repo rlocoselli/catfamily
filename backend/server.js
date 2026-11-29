@@ -1,3 +1,4 @@
+import {handleAuth,sessionUser} from './auth.js';
 import http from 'node:http';
 import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
@@ -6,11 +7,11 @@ import {validate} from '../packages/domain/core.js';
 const pool=new pg.Pool({host:process.env.PGHOST||'db',database:process.env.PGDATABASE||'catfamily',user:process.env.PGUSER||'catfamily_app',password:process.env.PGPASSWORD,max:5,connectionTimeoutMillis:5000,statement_timeout:10000});
 pool.on('error',()=>{}); // Idle connections may close during database restart; new requests reconnect.
 const hash=v=>createHash('sha256').update(v).digest('hex');
-const reply=(res,status,body)=>{res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(JSON.stringify(body));};
+const reply=(res,status,body,cookie)=>{if(cookie)res.setHeader('Set-Cookie',cookie);res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(JSON.stringify(body));};
 const failure=(status,code)=>Object.assign(Error(code),{status});
-async function body(req){
+async function body(req,max=20*1024*1024){
  let size=0;const chunks=[];
- for await(const chunk of req){size+=chunk.length;if(size>20*1024*1024)throw failure(413,'too_large');chunks.push(chunk);}
+ for await(const chunk of req){size+=chunk.length;if(size>max)throw failure(413,'too_large');chunks.push(chunk);}
  try{return JSON.parse(Buffer.concat(chunks).toString());}catch{throw failure(400,'invalid_json');}
 }
 const limits=new Map();
@@ -18,13 +19,16 @@ function rateLimit(key){const now=Date.now();if(limits.size>10000)for(const[k,v]
 async function handler(req,res){
  try{
   if(req.url==='/api/health'&&req.method==='GET'){await pool.query('SELECT 1');reply(res,200,{ok:true});return;}
-  if(req.url!=='/api/v1/backup'){reply(res,404,{error:'not_found'});return;}
   // Capability authorization, same-origin web access; no cookies and no permissive CORS.
   if(req.headers['sec-fetch-site']==='cross-site')throw failure(403,'origin');
   if(req.headers.origin){let origin;try{origin=new URL(req.headers.origin);}catch{throw failure(403,'origin');}if(!['http:','https:'].includes(origin.protocol)||origin.host!==req.headers.host)throw failure(403,'origin');}
+  if(req.url.startsWith('/api/v1/auth/')){const result=await handleAuth(pool,req,req.url,body);reply(res,200,result.body,result.cookie);return;}
+  if(req.url!=='/api/v1/backup'){reply(res,404,{error:'not_found'});return;}
   const token=/^Bearer ([a-f0-9]{64})$/.exec(req.headers.authorization||'')?.[1];
-  if(!token)throw failure(401,'unauthorized');
-  const key=hash(token);rateLimit('ip:'+req.socket.remoteAddress);rateLimit(key);
+  let key;
+  if(token){key=hash(token);if((await pool.query('SELECT 1 FROM app_users WHERE backup_key=$1',[key])).rowCount)throw failure(401,'unauthorized');}
+  else {const user=await sessionUser(pool,req);if(!user)throw failure(401,'unauthorized');if(req.headers['x-catfamily-account']!==user.id)throw failure(403,'account_changed');key=user.backup_key;if(req.method!=='GET'&&req.headers['x-catfamily-request']!=='1')throw failure(403,'csrf');}
+  rateLimit('ip:'+req.socket.remoteAddress);rateLimit(key);
   if(req.method==='GET'){
    const result=await pool.query('SELECT revision,snapshot FROM backup_snapshots WHERE capability_hash=$1 ORDER BY revision DESC LIMIT 1',[key]);
    if(!result.rowCount)throw failure(404,'not_found');reply(res,200,result.rows[0]);return;

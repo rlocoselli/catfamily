@@ -22,6 +22,11 @@
 - Opt-in automatic backup, durable offline queue, revision/idempotency protection, separate recovery key and explicit server restore. No silent administration merge.
 - Account-based sharing, key rotation/revocation, retention policy tooling and full multi-device synchronization remain future work.
 
+## 0.4.0 — Account authentication
+- Email/password registration, secure server sessions, logout, password change and one-use account recovery code.
+- Account-isolated local/remote backups; existing guest records preserved. Explicit legacy backup claim disables old bearer access.
+- Email verification/delivery, MFA, deletion, family roles and automated multi-device merging remain future work.
+
 ## Next — Architecture and native foundation
 - Install compatible Vue 3/TypeScript/Vite/Pinia/Chart.js/Lucide when registry reachable. Preserve IndexedDB state and migrate with tested adapters. Keep offline bundle self-contained. Add Vite production build, lockfile, lint/typecheck and automated browser suite.
 - Add Capacitor Android, SQLite adapter + migrations. Verify create/edit/restart/airplane mode with existing data. Add app icon/splash; run actual Android build and device checks.

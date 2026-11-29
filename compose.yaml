@@ -24,6 +24,7 @@ services:
       dockerfile: backend/Dockerfile
     restart: unless-stopped
     environment:
+      SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-true}
       PGHOST: db
       PGDATABASE: catfamily
       PGUSER: catfamily_app

@@ -1,6 +1,6 @@
 # CatFamily — AUDELA Apps
 
-Versão web 0.3.0. PWA local-first, sem dependências de execução, sem conta, sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
+Versão web 0.4.0. PWA local-first, sem dependências de execução, sem conta, sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
 
 ## Executar no PC
 
@@ -42,9 +42,13 @@ O aplicativo registra observações do proprietário, não emite diagnóstico ne
 
 ```sh
 node tools/setup-deployment.mjs
-CATFAMILY_PORT=8081 docker compose up -d --build --wait
+SESSION_COOKIE_SECURE=false CATFAMILY_PORT=8081 docker compose up -d --build --wait
 ```
 
 Abra **http://127.0.0.1:8081/apps/web/**. Aplicação, API e PostgreSQL iniciam em conjunto, com conexão e criação das tabelas automáticas. Em **Perfil → Backup PostgreSQL**, ative o backup e guarde a chave de recuperação: as próximas gravações serão enviadas automaticamente, mantendo o uso offline. Dados existentes não são enviados antes dessa escolha.
 
 O banco usa volume persistente; não execute `docker compose down -v` para atualizar. Veja [deployment/README.md](deployment/README.md) para HTTPS, recuperação em outro navegador, conflitos, backups e operação.
+
+## Contas
+
+Em Perfil, crie sua conta com email e senha (12–128 caracteres) e guarde o código de recuperação. É possível entrar, sair, alterar a senha e recuperar o acesso com esse código. Não há envio de email nesta versão. Os dados de cada conta ficam separados do modo sem conta; backups antigos podem ser vinculados explicitamente. Para publicação HTTPS mantenha `SESSION_COOKIE_SECURE=true`; `false` serve somente para testes HTTP em localhost.

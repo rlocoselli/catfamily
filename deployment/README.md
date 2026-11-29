@@ -8,7 +8,7 @@ With Node 22+, Docker Engine and Compose installed:
 
 ```sh
 node tools/setup-deployment.mjs
-CATFAMILY_PORT=8081 docker compose up -d --build --wait
+SESSION_COOKIE_SECURE=false CATFAMILY_PORT=8081 docker compose up -d --build --wait
 ```
 
 The setup command generates separate random administrator and application database passwords in ignored `.env`, preserves existing configuration, and never prints the password. Keep `.env` with the deployment. Do not change a password for an existing volume without rotating the database role password too.
@@ -59,3 +59,15 @@ CATFAMILY_URL=http://127.0.0.1:8081 npm run test:integration
 ```
 
 The integration suite creates synthetic records in isolated browser profiles/namespaces. GitHub Actions starts the actual Compose stack, checks authorization, isolation, idempotency, concurrent writes, opt-in, offline queue recovery, browser restoration, and PostgreSQL/API restart persistence. See `docs/STATUS.md` for observed results. No production deployment or registry publication runs automatically.
+
+## Accounts and secure hosting
+
+Users create their own accounts in Perfil; there is no seeded default administrator or shared app password. The database credentials in .env are separate from application users. Account registration does not upload guest records. Export guest data first, sign in, then explicitly restore the JSON into that account if desired. Account and guest data remain separate; another browser signs in and selects Restore from server.
+
+For public HTTPS keep `SESSION_COOKIE_SECURE=true` (the default). For **localhost HTTP only**, set `SESSION_COOKIE_SECURE=false` as in the quick-start command above; otherwise browsers reject the secure session cookie over HTTP. Do not use that setting on public HTTP. HTTPS/domain/TLS configuration remains the hosting platform's responsibility.
+
+On registration save the downloaded account recovery code. A password reset uses email + that code, revokes sessions and returns a replacement code; the old code stops working. No recovery email is sent and no SMTP service is required or simulated. Password change requires the current password. Logout needs a live server connection to revoke the session; it then switches back to guest data.
+
+To migrate an existing capability backup: create/login to an account without a server backup, use “Vincular backup antigo à conta”, then “Restaurar do servidor”. The old capability key stops authorizing requests; all snapshot history remains. Do not claim a backup owned by another account. Account login does not silently overwrite local records or resolve medication conflicts.
+
+Schema upgrades run automatically and are additive. Back up PostgreSQL before updating an existing deployment. `npm run test:auth` verifies real API authentication and browser account flows; CI additionally checks session/backup persistence after API/database restart. Session/rate-limit protections do not replace operational TLS, storage backups or a public security review. Email verification, MFA, account deletion UI and family authorization roles remain unimplemented.

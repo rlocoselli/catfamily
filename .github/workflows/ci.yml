@@ -26,6 +26,7 @@ jobs:
           set -euo pipefail
           npm run setup:deployment
           export CATFAMILY_PORT=8090
+          export SESSION_COOKIE_SECURE=false
           docker compose config --quiet
           docker compose build
           trap 'docker compose logs --tail=50; docker compose down' EXIT
@@ -36,6 +37,7 @@ jobs:
           test "$(curl --silent -o /dev/null -w '%{http_code}' http://127.0.0.1:8090/.git/HEAD)" = 404
           test "$(docker compose exec -T db psql -U postgres -d catfamily -Atc "SELECT rolsuper FROM pg_roles WHERE rolname='catfamily_app'")" = f
           npm run test:integration
+          node tests/auth_smoke.mjs
           docker compose restart db api
           docker compose up -d --wait --wait-timeout 120
           for attempt in $(seq 1 30); do
@@ -43,3 +45,4 @@ jobs:
             sleep 1
           done
           npm run test:integration -- --after-restart
+          node tests/auth_smoke.mjs --after-restart

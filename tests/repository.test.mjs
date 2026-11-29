@@ -64,3 +64,7 @@ test('an upload finishing cannot discard a newer queued local save; conflicts re
   const config=await c.backupConfig();assert.equal(config.status,'serverConflict');assert.equal(config.pending.snapshot.pets[0].notes,'conflicting edit');assert.deepEqual(await c.load(),s);
  }finally{globalThis.fetch=originalFetch;await c.updateBackup(v=>({...v,enabled:false}));}
 });
+test('account workspaces isolate local state and reject stale account/tab writes',async()=>{
+ const c=await client(),stale=await client();const guest=await c.load();await stale.load();const first='11111111-1111-4111-8111-111111111111',second='22222222-2222-4222-8222-222222222222';
+ try{const a=await c.switchWorkspace(first);assert.equal(a.pets.length,0);a.pets.push({id:'a',name:'Account A',breed:'',birth:'',notes:'',archived:false});await c.save(a);await assert.rejects(stale.save(guest),/write_conflict/);await c.enableBackup();assert.equal((await c.backupConfig()).mode,'account');assert.equal((await c.backupConfig()).token,undefined);assert.equal((await c.switchWorkspace(second)).pets.length,0);assert.deepEqual(await c.switchWorkspace(first),a);}finally{assert.deepEqual(await c.switchWorkspace(null),guest);}
+});
