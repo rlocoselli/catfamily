@@ -1,6 +1,6 @@
 {
   "name": "catfamily",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -14,7 +14,8 @@
     "api": "node backend/server.js",
     "test:integration": "node tests/postgres_smoke.mjs",
     "test:auth": "node tests/auth_smoke.mjs",
-    "test:statistics": "node tests/statistics_smoke.mjs"
+    "test:statistics": "node tests/statistics_smoke.mjs",
+    "test:reports": "node tests/reports_smoke.mjs"
   },
   "devDependencies": {
     "fake-indexeddb": "^6.2.8",

@@ -28,3 +28,7 @@ assets/branding/miko-original.png
 **/.env*
 **/node_modules/
 **/__pycache__/
+assets/branding/*-original.png
+!assets/branding/miko-reports.webp
+!assets/branding/miko-care.webp
+!assets/branding/miko-food.webp

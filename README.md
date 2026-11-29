@@ -1,6 +1,6 @@
 # CatFamily — AUDELA Apps
 
-Versão web 0.4.0. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
+Versão web 0.5.0. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
 
 ## Executar no PC
 
@@ -52,3 +52,7 @@ O banco usa volume persistente; não execute `docker compose down -v` para atual
 ## Contas
 
 Em Perfil, crie sua conta com email e senha (12–128 caracteres) e guarde o código de recuperação. É possível entrar, sair, alterar a senha e recuperar o acesso com esse código. Não há envio de email nesta versão. Os dados de cada conta ficam separados do modo sem conta; backups antigos podem ser vinculados explicitamente. Para publicação HTTPS mantenha `SESSION_COOKIE_SECURE=true`; `false` serve somente para testes HTTP em localhost.
+
+## Relatórios no celular
+
+Abra **Início → Ver relatórios** ou **Estatísticas → Ver relatórios**. Escolha gato, tipo e período; confira a prévia e baixe HTML/CSV, imprima/salve PDF pelo navegador ou compartilhe um resumo quando o aparelho oferecer essa opção. Observações pessoais ficam excluídas até você marcar a opção. A prévia limita a lista a 50 entradas; downloads e impressão incluem todas. As imagens do Miko e os relatórios funcionam offline após ativação do cache.

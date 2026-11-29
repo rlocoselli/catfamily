@@ -1,4 +1,4 @@
-# Implementation status — 0.4.1
+# Implementation status — 0.5.0
 
 ## Implemented
 
@@ -21,7 +21,7 @@ Original starter verification had been blocked by missing PATH tools and browser
 
 ## Limits
 
-This remains a web release, not the full specification or an Android release. No APK/AAB, Vue/TypeScript migration, Capacitor, SQLite, native notifications, device QA, full onboarding wizard, dedicated medical/vaccine models, attachments/photos, full calendar/recurrence, billing, account-based cloud sharing, public profiles, AI, encryption or PDF. Background notifications remain unavailable and are described as such in the app. Installation depends on browser capabilities.
+This remains a web release, not the full specification or an Android release. No APK/AAB, Vue/TypeScript migration, Capacitor, SQLite, native notifications, device QA, full onboarding wizard, dedicated medical/vaccine models, attachments/photos, full calendar/recurrence, billing, account-based cloud sharing, public profiles, AI, encryption or a dedicated PDF generator (reports use the browser's print/PDF dialog). Background notifications remain unavailable and are described as such in the app. Installation depends on browser capabilities.
 
 One routine occurrence per day; use separate routines for distinct times. Dates are local wall time; no timezone migration. EUR expenses, kg/g/ml measurements. Plaintext JSON backups replace local data only after validation and confirmation; export first. Close clients running older app code before using multiple tabs. No automatic cross-tab refresh or merge. Browser storage may be cleared; keep backups. Offline requires first load and service worker activation. Translations have not been professionally reviewed. No diagnosis or dose advice. No personal-data requests before opt-in; optional PostgreSQL backup is described below. No paywall.
 
@@ -56,3 +56,13 @@ Reworked the statistics screen into mobile-friendly pastel metric cards, 7/30/90
 `packages/analytics/summary.js` owns pure aggregations; `packages/ui/statistics.js` owns rendering. Calendar arithmetic uses UTC day ordinals to avoid DST-length errors while record dates retain their local calendar interpretation. Bar charts combine up to 12 intervals, label observed-day coverage and distinguish empty intervals; expandable daily values provide an accessible exact alternative. Records and account/storage schemas are unchanged.
 
 Local syntax checks, 23 tests, static build, Python guest browser smoke and the dedicated statistics browser suite passed. Dedicated checks cover calculations, proportional date spacing, explicit zero vs missing data, daily table, range switching, large totals, selected-pet isolation, 320/360/390/768/1280px, six locales, dark mode and offline reload. The final production build and full regression pipeline passed in [GitHub Actions run 46284903673](https://github.com/rlocoselli/catfamily/actions/runs/46284903673) for commit `e4fbfa1`, including statistics focus retention, general mobile, account login/recovery, real Docker/PostgreSQL backup and restart persistence. The local preview serves only dist/ on port 8080, keeping .env outside the web root.
+
+## Mobile reports and illustrations — 0.5.0
+
+Mobile-first report hub accessible from Home and Statistics: overview, health/care, food/water/litter and EUR expenses. Reports filter the selected cat and an inclusive custom period up to 366 days. Personal observations and prescribed instructions are excluded by default and included only through an explicit checkbox. Records, archived medication confirmations and raw data remain unchanged.
+
+Preview renders up to 50 entries for mobile performance; standalone HTML/CSV downloads and the print document include every selected entry. HTML exports escape owner content, CSV mitigates spreadsheet formulas, and authentication/session/recovery metadata is never projected into reports. Browser print/PDF is user-driven; it is not an in-app PDF binary generator. Native share, when available, shares only a text summary (no observations or full history); otherwise a TXT summary download is offered. Nothing is published or sent automatically.
+
+Three new Miko images were generated from the original mascot reference, optimized with transparent WebP and cached for offline use: reports 22,002 bytes, care 21,738 bytes, food 19,548 bytes (63,288 bytes total). PNG sources and final prompts are retained; sources are excluded from deployment image contexts. The complete self-contained web build is approximately 344 KB in this environment. Images are decorative; all actions and labels remain accessible as text.
+
+Local syntax checks, 28 tests, production build, Python guest smoke and dedicated report browser checks passed. Browser checks cover real HTML/CSV downloads, privacy defaults, all-entry print DOM and print CSS, native-share invocation via a mock (no real recipient), category/pet isolation, 320–1280px, six locales, dark mode and offline images/downloads. Native mobile print/share sheets and physical devices have not been tested. Full CI outcome is recorded after execution.

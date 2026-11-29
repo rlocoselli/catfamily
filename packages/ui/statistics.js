@@ -1,7 +1,7 @@
 import {periodSummary,bucketSeries,dayNumber} from '../analytics/summary.js';
 import {icon} from './icons.js';
 const ns='http://www.w3.org/2000/svg';
-export function statisticsView({state,pet,days,type,onPeriod,onType,onAdd,onHistory,el,button,t}){
+export function statisticsView({state,pet,days,type,onReports,onPeriod,onType,onAdd,onHistory,el,button,t}){
  const summary=periodSummary(state,pet.id,days),locale=state.settings.lang;
  const n=v=>new Intl.NumberFormat(locale,{maximumFractionDigits:2}).format(v);
  const recordLabel=count=>t(count===1?'statsEntry':'statsEntries');
@@ -12,7 +12,7 @@ export function statisticsView({state,pet,days,type,onPeriod,onType,onAdd,onHist
  const card=(...children)=>el('section',{class:'card stats-card'},...children);
  const metric=summary.metrics[type];
  const heading=(label,subtitle,action)=>el('div',{class:'stats-card-heading'},el('div',{},el('h2',{},label),subtitle?el('p',{class:'muted'},subtitle):null),action);
- const toolbar=el('section',{class:'stats-intro'},el('div',{},el('span',{class:'stats-eyebrow'},t('statsDiary')),el('h1',{},t('stats')),el('p',{},pet.name+' · '+t('statsSubtitle'))),el('span',{class:'stats-mascot-badge','aria-hidden':'true'},icon('paw')));
+ const toolbar=el('section',{class:'stats-intro'},el('div',{},el('span',{class:'stats-eyebrow'},t('statsDiary')),el('h1',{},t('stats')),el('p',{},pet.name+' · '+t('statsSubtitle')),button([t('reportOpen'),icon('arrow')],onReports,'text-button')),el('img',{class:'stats-miko',src:'../../assets/branding/miko-reports.webp',alt:'',width:90,height:96}));
  const filters=el('div',{class:'stats-filters',role:'group','aria-label':t('range')},[7,30,90,365].map(value=>button(`${value} ${t('days')}`,()=>onPeriod(value),value===days?'selected':'')));
  filters.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String([7,30,90,365][i]===days)));
  const overview=el('div',{class:'stats-overview'},el('p',{},icon('appointment'),fullDate(summary.start)+' – '+fullDate(summary.end)),el('span',{},n(summary.count)+' '+recordLabel(summary.count)));

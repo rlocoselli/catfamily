@@ -41,3 +41,9 @@ Password hashing uses the 32 MiB scrypt profile (N=32768,r=8,p=3) listed in the 
 Pure period summaries live in `packages/analytics/summary.js`; SVG charts and accessible daily tables live in `packages/ui/statistics.js`. They read validated state, filter the selected pet and date range and never mutate records. Last-per-day weight and summed recorded quantities preserve unknown values. UTC day ordinals provide DST-safe calendar windows and proportional x positions; previous windows have the same number of calendar days. The web build/service worker include both modules, with no external chart/font/network dependency.
 
 Statistics visual QA capture: `docs/statistics-dark.png` uses synthetic records, not personal user data.
+
+## Reports and imagery — 0.5.0
+
+`packages/reports/data.js` builds a read-only public projection for the selected pet and validated historical period; secrets/unknown metadata and notes (unless opted in) are excluded. `export.js` provides escaped standalone HTML, formula-safe localized CSV and a notes-free share summary. `packages/ui/reports.js` renders mobile cards, date filters and a bounded 50-entry preview. Printing builds an ephemeral full-data DOM only on explicit user action, hides app chrome in print media and cleans up after printing. Native Share API use is conditional and user-driven.
+
+Original image assets are mobile WebP cutouts, with sources and exact built-in image-generation prompts documented in IMAGE-PROMPTS.md. All runtime images/modules are packaged and cached locally. No third-party CDN, tracking pixel, image service or owner-data upload is added. Keep mobile touch targets, safe areas, contrast, reduced motion and six locales as defaults for future reports and visual work.

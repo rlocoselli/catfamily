@@ -23,6 +23,9 @@ jobs:
       - run: npm run test:statistics
         env:
           CATFAMILY_WEB_ROOT: dist
+      - run: npm run test:reports
+        env:
+          CATFAMILY_WEB_ROOT: dist
       - name: Build and validate PostgreSQL integration
         shell: bash
         run: |

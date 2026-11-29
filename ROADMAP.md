@@ -1,5 +1,7 @@
 # Roadmap — CatFamily
 
+Product direction: always prioritize mobile application use, readable reports, lightweight original imagery, offline access and six-locale accessibility.
+
 ## 0.1.0 — Web starter (delivered)
 - Local pet CRUD/archive; generic records for eleven categories, daily/one-off care/medication tasks, completion history; weight chart, expense totals; JSON export/replace restore, CSV; six-language UI, dark theme; service worker cache.
 - Unit tests executed; browser smoke blocked in creation environment. Not yet Phase 1 complete.
@@ -31,6 +33,11 @@
 - Responsive metric cards, chart metric tabs and calendar-period controls; daily tables and real-time weight spacing.
 - Equal-length previous-period comparisons, explicit unknown vs zero, diary coverage/completed care and category history drill-down.
 - Six-locale, mobile/dark/offline browser and aggregation regression coverage; no data-schema changes or diagnostic interpretation.
+
+## 0.5.0 — Mobile reports and original imagery
+- Four report types with selected-cat/custom-period filters, privacy-aware previews and full HTML/CSV exports, browser print/PDF and conditional native summary sharing.
+- Three new Miko illustrations optimized to 63 KB total and available offline; Home, Care, Statistics and report navigation remain comfortable on phones.
+- Pure report projection/export and mobile/print/privacy regression tests; no record/account schema changes.
 
 ## Next — Architecture and native foundation
 - Install compatible Vue 3/TypeScript/Vite/Pinia/Chart.js/Lucide when registry reachable. Preserve IndexedDB state and migrate with tested adapters. Keep offline bundle self-contained. Add Vite production build, lockfile, lint/typecheck and automated browser suite.

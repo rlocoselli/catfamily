@@ -1,4 +1,10 @@
 # Changelog
+## 0.5.0 — 2026-11-29
+- Added a mobile report hub with overview, health/care, food/water/litter and EUR expense reports, custom historical periods and selected-cat isolation.
+- Added full HTML/CSV downloads, user-driven browser print/PDF and conditional native text-summary sharing. Personal notes default off; previews cap at 50 entries while exports/printing retain all entries.
+- Added three original Miko illustrations (reports, care, food), optimized to 63,288 bytes total WebP and cached offline. Sources/prompts preserved; source PNGs excluded from container builds.
+- Local checks, 28 tests, build, Python smoke and reports browser/print-media checks passed. Final full CI results recorded in STATUS.md.
+
 ## 0.4.1 — 2026-11-29
 - Redesigned statistics for mobile with pastel summary cards, period buttons, switchable weight/food/water/expense charts and expandable daily tables.
 - Added previous-period comparisons, diary coverage/completed-care counts and category distributions with working history links.
