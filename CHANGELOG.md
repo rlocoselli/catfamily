@@ -1,4 +1,9 @@
 # Changelog
+## 0.7.1 — 2026-11-30
+- Added a mobile Miko launch splash with cream/blush/sage styling, gentle motion, dark mode and six-locale copy.
+- Actual-ready/error dismissal, independent keyboard skip, reduced motion and offline packaging; no fixed loading delay or record changes.
+- Added splash viewport/accessibility/bootstrap browser coverage and screenshot; Android version advanced to 0.7.1.
+
 ## 0.7.0 — 2026-11-30
 - Mobile calendar lists, multiple care times, explicit occurrence outcomes, responsible person and preserved instruction/title history.
 - Expanded cat profile, contacts, selected-pet photo, quick-entry suggestions, searchable attachment library and full photo preview.

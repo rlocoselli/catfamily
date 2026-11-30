@@ -1,6 +1,6 @@
 {
   "name": "catfamily",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -21,7 +21,8 @@
     "android:sync": "npm run build && cap sync android",
     "android:build": "npm run android:sync && cd android && ./gradlew assembleDebug",
     "test:planning": "node tests/planning_smoke.mjs",
-    "test:family": "node tests/family_browser.mjs"
+    "test:family": "node tests/family_browser.mjs",
+    "test:splash": "node tests/splash_smoke.mjs"
   },
   "devDependencies": {
     "@capacitor/cli": "8.6.3",

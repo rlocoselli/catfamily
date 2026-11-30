@@ -1,4 +1,8 @@
 const rows={
+splashTagline:["Pequenos cuidados. Muito amor.", "Petits soins. Grand amour.", "Little moments of care. So much love.", "Pequeños cuidados. Mucho amor.", "Piccole cure. Tanto amore.", "Kleine Fürsorge. Ganz viel Liebe."],
+splashLoading:["Preparando seu cantinho…", "Votre petit cocon se prépare…", "Getting your cozy corner ready…", "Preparando tu rinconcito…", "Prepariamo il tuo angolino…", "Dein Wohlfühlplatz wird vorbereitet…"],
+splashContinue:["Continuar", "Continuer", "Continue", "Continuar", "Continua", "Weiter"],
+
 selectReportEntries:["Selecionar registros do relatório", "Sélectionner les entrées du rapport", "Select report entries", "Seleccionar registros del informe", "Seleziona dati del report", "Berichtseinträge auswählen"],
 reportSelectionHelp:["Desmarque registros para excluí-los. A lista mostra até 200 registros do período; refine as datas para selecionar outros.", "Décochez pour exclure. Liste limitée à 200 entrées de la période ; affinez les dates pour en sélectionner d’autres.", "Uncheck entries to exclude them. Up to 200 entries from this period are listed; refine dates to select others.", "Desmarca para excluir. Hasta 200 registros del período; ajusta las fechas para seleccionar otros.", "Deseleziona per escludere. Fino a 200 dati del periodo; restringi le date per selezionarne altri.", "Zum Ausschließen abwählen. Bis zu 200 Einträge des Zeitraums; Daten eingrenzen, um weitere auszuwählen."],
 

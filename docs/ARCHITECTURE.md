@@ -67,3 +67,7 @@ The album is a searchable/category-filtered projection of record attachments wit
 Care boards are explicit copies with their own online history. Later changes in the owner's local tasks are not automatically published, and board confirmations are not silently merged back into the local diary. This is not full bidirectional family synchronization, an administrator role or time-limited caregiver access. Refresh is explicit; account/server connectivity is required. Membership revocation cannot undo data a member already viewed or copied. Pending local personal backups never write to a family board.
 
 The Android shell and gated notification adapter are documented in ANDROID.md. The new Vue/TS component is incremental; IndexedDB remains the persistence adapter and SQLite remains pending.
+
+## Launch scene — 0.7.1
+
+The initial HTML includes a static pt-BR Miko splash and inert app chrome. `src/splash.js` is both an independent module entry and an app dependency, so skip handling is available even while the larger main module loads. After IndexedDB settings load the app updates splash copy/theme, and a bootstrap finally block dismisses it on success or failure. Dismissal immediately releases interaction; a CSS transition removes the visual overlay without introducing a minimum wait. Existing local image reuse keeps the scene offline and lightweight. Reduced-motion, dark-mode and small-landscape variants live in splash.css; service worker cache v0.7.1 packages both files.

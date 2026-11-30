@@ -69,3 +69,8 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Per-currency/category monthly finances, pet comparisons, budgets and explicitly recorded monthly recurring expenses; legacy EUR data preserved.
 - Optional online family care boards with roles, invitations, conflict/idempotency checks, author history and revocation. Explicit copies, not automatic bidirectional diary sync.
 - Incremental Vue/TS/Vite integration and compiled Capacitor Android debug shell with Miko icon; notifications remain disabled pending physical-device validation. Native backend connection and SQLite adapter remain future work.
+
+## 0.7.1 — Miko launch splash (delivered)
+- Local Miko launch illustration, pastel halo/heart details, wordmark and loading state; mobile portrait/landscape, dark and reduced-motion variants.
+- App-ready/error dismissal without an artificial loading delay, independent keyboard-accessible skip, six-locale copy and offline packaging.
+- Dedicated splash browser coverage and general mobile/original smoke regression passed; no storage migration.
