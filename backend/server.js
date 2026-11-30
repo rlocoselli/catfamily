@@ -1,3 +1,4 @@
+import {handleFamily} from './family.js';
 import {handleAuth,sessionUser} from './auth.js';
 import http from 'node:http';
 import {createHash} from 'node:crypto';
@@ -23,6 +24,7 @@ async function handler(req,res){
   if(req.headers['sec-fetch-site']==='cross-site')throw failure(403,'origin');
   if(req.headers.origin){let origin;try{origin=new URL(req.headers.origin);}catch{throw failure(403,'origin');}if(!['http:','https:'].includes(origin.protocol)||origin.host!==req.headers.host)throw failure(403,'origin');}
   if(req.url.startsWith('/api/v1/auth/')){const result=await handleAuth(pool,req,req.url,body);reply(res,200,result.body,result.cookie);return;}
+  if(req.url.startsWith('/api/v1/family')){rateLimit('family:'+req.socket.remoteAddress);reply(res,200,await handleFamily(pool,req,body));return;}
   if(req.url!=='/api/v1/backup'){reply(res,404,{error:'not_found'});return;}
   const token=/^Bearer ([a-f0-9]{64})$/.exec(req.headers.authorization||'')?.[1];
   let key;

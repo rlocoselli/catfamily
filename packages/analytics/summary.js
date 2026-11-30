@@ -9,7 +9,7 @@ export function periodSummary(state,petId,days=30,end=localDay()){
  const current=records.filter(r=>r.date.slice(0,10)>=start),previous=records.filter(r=>r.date.slice(0,10)<start);
  const metrics={};
  for(const type of ['food','water','expense','weight']){
-  const entries=current.filter(r=>r.type===type&&r.value!==null),before=previous.filter(r=>r.type===type&&r.value!==null);
+  const entries=current.filter(r=>r.type===type&&r.value!==null&&(type!=='expense'||(r.currency||'EUR')==='EUR')),before=previous.filter(r=>r.type===type&&r.value!==null&&(type!=='expense'||(r.currency||'EUR')==='EUR'));
   const sum=list=>list.length?list.reduce((total,r)=>total+r.value,0):null;
   const amounts=new Map();for(const r of entries){const day=r.date.slice(0,10);amounts.set(day,type==='weight'?r.value:(amounts.get(day)||0)+r.value);}
   const daily=Array.from({length:days},(_,i)=>{const day=shiftDay(start,i);return {day,value:amounts.get(day)??null};});
@@ -17,7 +17,7 @@ export function periodSummary(state,petId,days=30,end=localDay()){
   const baseline=type==='weight'?(observed.length>=2?observed[0].value:null):sum(before);
   metrics[type]={value,count:entries.length,days:observed.length,daily,baseline,change:value===null||baseline===null?null:value-baseline,percent:value===null||baseline===null||baseline===0?null:(value-baseline)/baseline*100};
  }
- const completions=state.completions.filter(c=>c.petId===petId&&c.day>=start&&c.day<=end);
+ const completions=state.completions.filter(c=>c.petId===petId&&c.day>=start&&c.day<=end&&(!c.status||c.status==='taken'));
  const activeDays=new Set([...current.map(r=>r.date.slice(0,10)),...completions.map(c=>c.day)]).size;
  const categories=TYPES.map(type=>({type,count:current.filter(r=>r.type===type).length})).filter(x=>x.count).sort((a,b)=>b.count-a.count||TYPES.indexOf(a.type)-TYPES.indexOf(b.type));
  return {start,end,days,count:current.length,activeDays,completed:completions.length,metrics,categories};

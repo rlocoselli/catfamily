@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CatFamily</string>
+    <string name="title_activity_main">CatFamily</string>
+    <string name="package_name">com.audela.catfamily</string>
+    <string name="custom_url_scheme">com.audela.catfamily</string>
+</resources>

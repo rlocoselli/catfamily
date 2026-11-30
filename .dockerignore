@@ -32,3 +32,8 @@ assets/branding/*-original.png
 !assets/branding/miko-reports.webp
 !assets/branding/miko-care.webp
 !assets/branding/miko-food.webp
+
+!assets/fonts/
+!assets/fonts/**
+
+!tsconfig.json

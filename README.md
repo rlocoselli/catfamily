@@ -1,6 +1,6 @@
 # CatFamily — AUDELA Apps
 
-Versão web 0.6.0. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
+Versão web 0.7.0. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Inclui um APK Android de teste local; ainda não é um MVP completo validado em aparelho real.
 
 ## Executar no PC
 
@@ -20,6 +20,7 @@ Node.js 22 ou superior e Python 3:
 ```sh
 npm ci
 npm run check
+npm run check:types
 npm test
 npm run build
 npm run test:mobile
@@ -56,3 +57,11 @@ Em Perfil, crie sua conta com email e senha (12–128 caracteres) e guarde o có
 ## Relatórios no celular
 
 Abra **Início → Ver relatórios** ou **Estatísticas → Ver relatórios**. Escolha gato, tipo e período; confira a prévia e baixe HTML/CSV, imprima/salve PDF pelo navegador ou compartilhe um resumo quando o aparelho oferecer essa opção. Observações pessoais ficam excluídas até você marcar a opção. A prévia limita a lista a 50 entradas; downloads e impressão incluem todas. As imagens do Miko e os relatórios funcionam offline após ativação do cache.
+
+## Novos fluxos mobile
+
+Cuidados → Agenda e Álbum/documentos. Perfil → Perfil completo, Finanças e Família. Relatórios → seleção de registros, observações/arquivos opcionais e Baixar PDF. Cada horário de medicamento exige confirmação própria; nenhum lembrete confirma uma administração.
+
+Finanças separa EUR/BRL/USD/GBP/CHF/CAD e permite orçamento e plano mensal com registro explícito das despesas. Família requer conta e API do Compose: cria uma cópia dos cuidados do gato selecionado, com convites privados de uso único, cuidadores/leitores e histórico compartilhado. Mudanças locais posteriores não são sincronizadas automaticamente.
+
+Para compilar e entender as limitações do APK, consulte [docs/ANDROID.md](docs/ANDROID.md). Notificações nativas continuam desativadas até testes em aparelho real. O APK atual funciona localmente; contas e família online estão no site com API.

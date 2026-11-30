@@ -1,4 +1,13 @@
 # Changelog
+## 0.7.0 — 2026-11-30
+- Mobile calendar lists, multiple care times, explicit occurrence outcomes, responsible person and preserved instruction/title history.
+- Expanded cat profile, contacts, selected-pet photo, quick-entry suggestions, searchable attachment library and full photo preview.
+- Local PDF generation with six-locale text, record selection, opted-in images and attached PDF documents.
+- Currency-isolated expense categories, budgets, pet comparisons and deterministic monthly expense plans with explicit registration.
+- Optional PostgreSQL care boards, private invitations, owner/caregiver/viewer authorization, authenticated authors, explicit revision conflicts and revocation.
+- Incremental Vue/TypeScript/Vite and Capacitor Android debug build with Miko branding; native notification release gate remains disabled pending real-device validation.
+- Added planning/PDF/domain/family database/browser coverage; no destructive data migration or production deployment.
+
 ## 0.6.0 — 2026-11-30
 - Offline cat photos and up to three image/PDF attachments per record, with explicit removal/download and JSON backup/restore support.
 - Newly selected images are resized, recompressed to WebP and stripped of source metadata. Bounded file and aggregate snapshot media validation.

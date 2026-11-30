@@ -29,3 +29,25 @@ CREATE TABLE IF NOT EXISTS app_sessions (
  expires_at timestamptz NOT NULL
 );
 CREATE INDEX IF NOT EXISTS app_sessions_user ON app_sessions(user_id);
+
+-- Optional shared care boards; account backup vaults remain private and separate.
+CREATE TABLE IF NOT EXISTS family_boards (
+ id uuid PRIMARY KEY, owner_id uuid NOT NULL REFERENCES app_users(id),
+ name text NOT NULL, snapshot jsonb NOT NULL, revision integer NOT NULL DEFAULT 1,
+ created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE TABLE IF NOT EXISTS family_members (
+ board_id uuid NOT NULL REFERENCES family_boards(id), user_id uuid NOT NULL REFERENCES app_users(id),
+ role text NOT NULL CHECK(role IN ('owner','caregiver','viewer')),
+ PRIMARY KEY(board_id,user_id)
+);
+CREATE TABLE IF NOT EXISTS family_invites (
+ token_hash text PRIMARY KEY, board_id uuid NOT NULL REFERENCES family_boards(id),
+ role text NOT NULL CHECK(role IN ('caregiver','viewer')), expires_at timestamptz NOT NULL,
+ used_by uuid REFERENCES app_users(id)
+);
+CREATE TABLE IF NOT EXISTS family_events (
+ board_id uuid NOT NULL REFERENCES family_boards(id), request_id uuid NOT NULL,
+ payload_hash text NOT NULL, revision integer NOT NULL,
+ PRIMARY KEY(board_id,request_id)
+);

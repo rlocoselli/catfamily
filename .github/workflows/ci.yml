@@ -15,7 +15,7 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci --ignore-scripts
-      - run: npm run check && npm test && npm run build
+      - run: npm run check && npm run check:types && npm test && npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:mobile
         env:
@@ -27,6 +27,12 @@ jobs:
         env:
           CATFAMILY_WEB_ROOT: dist
       - run: npm run test:media
+        env:
+          CATFAMILY_WEB_ROOT: dist
+      - run: npm run test:planning
+        env:
+          CATFAMILY_WEB_ROOT: dist
+      - run: npm run test:family
         env:
           CATFAMILY_WEB_ROOT: dist
       - name: Build and validate PostgreSQL integration

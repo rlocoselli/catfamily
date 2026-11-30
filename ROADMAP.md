@@ -62,3 +62,10 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Explicit photo inclusion in HTML/print reports; optional structured veterinary records with prescribed text, no generated dosing or automatic reminders.
 - Weekly/monthly/yearly care recurrence with calendar edge-case tests; 33 Node tests and browser regression suites passed locally.
 - Remaining comparison priorities: native Android and tested notifications; multiple medication occurrences/statuses; family invitations, permissions and explicit sync conflicts; full photo album and dedicated PDF export. These require further increments and are not claimed as implemented.
+
+## 0.7.0 — Integrated mobile care (implemented)
+- Calendar day/week/month lists, multi-time task occurrences, explicit administration statuses and audit fields; fuller pet profile and actionable veterinary contacts.
+- Searchable photo/document album with enlargement; direct local PDF with selected records and opted-in files; six-locale mobile controls and quick-entry suggestions.
+- Per-currency/category monthly finances, pet comparisons, budgets and explicitly recorded monthly recurring expenses; legacy EUR data preserved.
+- Optional online family care boards with roles, invitations, conflict/idempotency checks, author history and revocation. Explicit copies, not automatic bidirectional diary sync.
+- Incremental Vue/TS/Vite integration and compiled Capacitor Android debug shell with Miko icon; notifications remain disabled pending physical-device validation. Native backend connection and SQLite adapter remain future work.

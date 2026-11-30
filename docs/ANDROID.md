@@ -1,0 +1,30 @@
+# Android development build
+
+Capacitor 8.6.3 wraps the existing offline app without replacing its IndexedDB origin or deleting web records. Vue 3/TypeScript is introduced incrementally in the native status component; Vite bundles that component and the PDF generator. The main web app remains an ES-module PWA. SQLite migration is not implemented; export/import is the explicit transfer between the website and the separate Android origin.
+
+Requirements: Node >=22, JDK 21, Android SDK platform 36 and build tools, Gradle dependencies. Dependencies are locked in package-lock.json. No release signing key is included. System Android backup is disabled. Miko's existing SVG was adapted into an Android vector icon and splash graphic.
+
+```sh
+npm ci
+npm run check
+npm run check:types
+npm test
+npm run android:sync
+# Set JAVA_HOME to a JDK 21 installation and ANDROID_HOME to your Android SDK.
+cd android
+./gradlew :app:assembleDebug --no-daemon
+```
+
+Output: `android/app/build/outputs/apk/debug/app-debug.apk`. This is debug-signed for development, not a Play Store release. `adb install -r` may be used after connecting and authorizing a test device. Do not uninstall an existing app containing records without exporting them first.
+
+The current Android build is local-only: relative API calls do not reach a production backend. Accounts and online family boards are available through the website with its configured same-origin API. Native save/export uses the platform share sheet via Filesystem cache and Share; this path has compiled but has not been tested on hardware. The OS/app cache may retain exported files until cleared by the system. There is no production server URL, signing credential or embedded owner record in the app.
+
+## Notification release gate
+
+`packages/notifications/plan.js` has a hard false gate, `NATIVE_NOTIFICATIONS_VERIFIED`. No notification permission is requested or schedule installed while it is false. A deterministic, bounded rolling plan skips recorded occurrences and nonexistent DST times. Candidate ID collisions reject the plan. The adapter checks permission and replaces pending schedules only after the release gate is deliberately changed following device validation. No reminder records an administration.
+
+Required physical-device validation before enabling: permission denied/allowed/revoked; app closed; reboot; timezone and DST gaps/folds; edits/cancellations; duplicate prevention; battery restrictions; archive/end dates; multi-time medications; account switching/cancellation; refresh of the bounded seven-day horizon. Test exact-alarm capabilities and user-visible limitations before promising precise timing. The plan is a foundation, not a proven background reminder service.
+
+## Local validation — 2026-11-30
+
+An initial debug APK compiled successfully with Microsoft OpenJDK 21 (download checksum verified), SDK 36 and Gradle 8.14.3. `adb devices -l` returned no attached devices. Physical install, persistence after force-stop, native sharing, print and notification delivery remain untested. Rebuild the APK after changing web sources: `npm run android:sync` followed by Gradle.
