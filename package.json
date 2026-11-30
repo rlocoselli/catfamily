@@ -1,6 +1,6 @@
 {
   "name": "catfamily",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -15,6 +15,7 @@
     "test:integration": "node tests/postgres_smoke.mjs",
     "test:auth": "node tests/auth_smoke.mjs",
     "test:statistics": "node tests/statistics_smoke.mjs",
+    "test:media": "node tests/media_smoke.mjs",
     "test:reports": "node tests/reports_smoke.mjs"
   },
   "devDependencies": {

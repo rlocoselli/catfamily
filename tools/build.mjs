@@ -3,7 +3,7 @@ import {resolve} from 'node:path';
 // Preserve URL layout and database origin; the published shell needs no runtime packages.
 const output=resolve('dist');
 await rm(output,{recursive:true,force:true});await mkdir(output);
-for(const path of ['apps/web','packages/domain','packages/database','packages/i18n','packages/ui','packages/sync','packages/auth','packages/analytics','packages/reports'])await cp(path,resolve(output,path),{recursive:true});
+for(const path of ['apps/web','packages/domain','packages/database','packages/i18n','packages/ui','packages/sync','packages/auth','packages/analytics','packages/reports','packages/media'])await cp(path,resolve(output,path),{recursive:true});
 await mkdir(resolve(output,'assets/branding'),{recursive:true});
 for(const path of ['miko.svg','miko-welcome.webp','miko-reports.webp','miko-care.webp','miko-food.webp'])await cp(`assets/branding/${path}`,resolve(output,'assets/branding',path));
 const sw=await readFile(resolve(output,'apps/web/sw.js'),'utf8');

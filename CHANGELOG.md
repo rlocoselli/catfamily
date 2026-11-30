@@ -1,4 +1,12 @@
 # Changelog
+## 0.6.0 — 2026-11-30
+- Offline cat photos and up to three image/PDF attachments per record, with explicit removal/download and JSON backup/restore support.
+- Newly selected images are resized, recompressed to WebP and stripped of source metadata. Bounded file and aggregate snapshot media validation.
+- Opt-in photos in report previews, standalone HTML and print; PDF names listed for separate download. Shared text and CSV omit files.
+- Optional structured veterinary fields preserve prescribed text; report export requires the personal-notes opt-in.
+- Weekly, monthly and yearly tasks with month-end/leap-year behavior and preserved completion identifiers.
+- Six-language mobile UI, media browser regression suite and CI integration. Native notifications, family collaboration and dedicated PDF generation remain pending.
+
 ## 0.5.0 — 2026-11-29
 - Added a mobile report hub with overview, health/care, food/water/litter and EUR expense reports, custom historical periods and selected-cat isolation.
 - Added full HTML/CSV downloads, user-driven browser print/PDF and conditional native text-summary sharing. Personal notes default off; previews cap at 50 entries while exports/printing retain all entries.

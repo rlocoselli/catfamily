@@ -56,3 +56,9 @@ Product direction: always prioritize mobile application use, readable reports, l
 
 ## Later
 - Educational AI with sources, widgets, devices, iOS, other species.
+
+## 0.6.0 — Offline photos and structured care (delivered)
+- Cat portraits, bounded image/PDF record attachments and offline JSON backup/restore; mobile six-language controls.
+- Explicit photo inclusion in HTML/print reports; optional structured veterinary records with prescribed text, no generated dosing or automatic reminders.
+- Weekly/monthly/yearly care recurrence with calendar edge-case tests; 33 Node tests and browser regression suites passed locally.
+- Remaining comparison priorities: native Android and tested notifications; multiple medication occurrences/statuses; family invitations, permissions and explicit sync conflicts; full photo album and dedicated PDF export. These require further increments and are not claimed as implemented.

@@ -1,6 +1,6 @@
 # CatFamily — AUDELA Apps
 
-Versão web 0.5.0. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
+Versão web 0.6.0. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Não é APK nem MVP completo.
 
 ## Executar no PC
 
@@ -36,7 +36,7 @@ Abra a pasta como repositório. Leia `AGENTS.md`, `SPECIFICATION.md`, `ROADMAP.m
 > Leia AGENTS.md e as skills relevantes. Inspecione e teste a versão atual. Implemente a próxima etapa do ROADMAP.md: migração incremental para Vue 3, TypeScript, Vite e preparação Capacitor Android, preservando dados e funcionalidades. Instale apenas versões compatíveis. Não simule integrações. Execute os testes e documente os resultados reais. Faça uma etapa por vez.
 
 ## Privacidade e limites
-O aplicativo registra observações do proprietário, não emite diagnóstico nem prescrição. Lembretes são apenas visuais no app nesta versão, não alarmes Android. Backup JSON não criptografado. Nenhuma transmissão de dados pessoais implementada. Sem conta, compras, servidor ou rastreamento. Consulte STATUS.md antes de usar como ferramenta de cuidado real.
+O aplicativo registra observações do proprietário, não emite diagnóstico nem prescrição. Lembretes são apenas visuais no app nesta versão, não alarmes Android. Backup JSON não criptografado. Contas e backup PostgreSQL são opcionais; uploads ocorrem somente após ativar o backup. Sem compras ou rastreamento. Consulte STATUS.md antes de usar como ferramenta de cuidado real.
 
 ## Docker e PostgreSQL
 
