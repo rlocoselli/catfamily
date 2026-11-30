@@ -7,6 +7,7 @@ try{
  for(let i=0;i<50;i++){try{if((await fetch(url)).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
  browser=await chromium.launch({args:['--no-sandbox']});const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await context.newPage();
  const gate=new Promise(r=>{release=r;});await page.route('**/src/app.js',async route=>{await gate;await route.continue();});await page.goto(url,{waitUntil:'commit'});await page.locator('#splash').waitFor();await page.locator('.splash-miko').evaluate(i=>i.decode());
+ assert(await page.locator('.splash-tagline').evaluate(n=>{const c=getComputedStyle(n).color.match(/\d+/g).slice(0,3).map(Number);const l=rgb=>rgb.map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;}).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);return (l([250,247,242])+.05)/(l(c)+.05)>=4.5;}));
  assert(await page.locator('#main').evaluate(n=>n.inert));await mkdir('test-results',{recursive:true});await page.screenshot({path:'test-results/splash-mobile.png'});
  for(const [width,height]of [[320,568],[390,844],[844,390],[1280,900]]){await page.setViewportSize({width,height});assert(await page.locator('#splash').evaluate(n=>n.scrollWidth<=n.clientWidth),`overflow ${width}`);assert(await page.locator('#splashSkip').evaluate(n=>{const r=n.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight;}),`skip outside ${width}x${height}`);}
  await page.setViewportSize({width:360,height:780});

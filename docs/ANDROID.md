@@ -29,4 +29,8 @@ Required physical-device validation before enabling: permission denied/allowed/r
 
 An initial debug APK compiled successfully with Microsoft OpenJDK 21 (download checksum verified), SDK 36 and Gradle 8.14.3. `adb devices -l` returned no attached devices. Physical install, persistence after force-stop, native sharing, print and notification delivery remain untested. Rebuild the APK after changing web sources: `npm run android:sync` followed by Gradle.
 
-Final APK verification: 6,166,706 bytes; ZIP integrity passed; current v0.7.0 web assets confirmed inside the APK; APK Signature Scheme v2 verified by Android apksigner. SHA-256: `0029c927d72b1234e01f62d78926acebcf72790634a65775788cde97e117425d`. This confirms packaging/signature integrity, not hardware behavior. Full web/API/container CI passed in [run 46371840136](https://github.com/rlocoselli/catfamily/actions/runs/46371840136).
+0.7.0 APK verification: 6,166,706 bytes; ZIP integrity passed; current v0.7.0 web assets confirmed inside the APK; APK Signature Scheme v2 verified by Android apksigner. SHA-256: `0029c927d72b1234e01f62d78926acebcf72790634a65775788cde97e117425d`. This confirms packaging/signature integrity, not hardware behavior. Full web/API/container CI passed in [run 46371840136](https://github.com/rlocoselli/catfamily/actions/runs/46371840136).
+
+## 0.7.1 splash build
+
+The final APK includes the Miko web launch scene and higher-contrast mobile copy. Build, ZIP integrity and Android signature verification passed. Size: 5,561,426 bytes. SHA-256: `033c576c319061aa3f2ecda980d16ca186cdba9116f80890a62612fb863f46e8`. This supersedes the 0.7.0 artifact above. Physical-device appearance remains untested.
