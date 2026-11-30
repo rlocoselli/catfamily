@@ -34,3 +34,7 @@ An initial debug APK compiled successfully with Microsoft OpenJDK 21 (download c
 ## 0.7.1 splash build
 
 The final APK includes the Miko web launch scene and higher-contrast mobile copy. Build, ZIP integrity and Android signature verification passed. Size: 5,561,426 bytes. SHA-256: `033c576c319061aa3f2ecda980d16ca186cdba9116f80890a62612fb863f46e8`. This supersedes the 0.7.0 artifact above. Physical-device appearance remains untested.
+
+## 0.8.0 release handoff
+
+The local Android edition has versionCode 3 and target SDK 36. `android/app/src/release/AndroidManifest.xml` removes the inactive notification, exact-alarm, boot and wake permissions from release artifacts. `:app:bundleRelease :app:assembleRelease` compiled successfully; aapt confirmed the release permission set and version/SDK fields. The AAB has no signature blocks and must be signed with the publisher’s upload key before Play submission. See `publishing/google-play/RELEASE-AUDIT.json` and the handoff ZIP. No physical-device test or store upload occurred. Optional Google web/API sign-in does not enable Google accounts inside this local Android shell.

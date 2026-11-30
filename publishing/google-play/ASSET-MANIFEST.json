@@ -1,0 +1,580 @@
+{
+  "generatedAt": "2026-11-30T15:20:52.761Z",
+  "files": [
+    {
+      "path": "artifacts/catfamily-0.8.0-unsigned.aab",
+      "bytes": 4283972,
+      "sha256": "e42810aac6536a50fc6bfbfc9ab4793b850a1e4383287c814c5cb5e7567df5d3"
+    },
+    {
+      "path": "artwork/contact-sheet-de-DE.jpg",
+      "bytes": 168472,
+      "sha256": "93b03168c7c527fa367630c2b4be4755a26a7cc942c9cb5bdef2647dd364e79f"
+    },
+    {
+      "path": "artwork/contact-sheet-en-US.jpg",
+      "bytes": 170185,
+      "sha256": "c247ab54f0988227aa2baff9dcd0d80950efa62063a9a6e1c7a5a8faac37fc94"
+    },
+    {
+      "path": "artwork/contact-sheet-es-ES.jpg",
+      "bytes": 169882,
+      "sha256": "b97e1a33107e65504781a843cb194fba1dacec00b560fc208125aa5cf19c08d9"
+    },
+    {
+      "path": "artwork/contact-sheet-fr-FR.jpg",
+      "bytes": 171559,
+      "sha256": "18c2c8650018ce013a92968593455dd642eb8d11551f16c712ef317c8b3e8e93"
+    },
+    {
+      "path": "artwork/contact-sheet-it-IT.jpg",
+      "bytes": 167742,
+      "sha256": "696d2645900eb93680cc20ae3f86a37a25a6195fcea1c3eeb380ea7d084a3329"
+    },
+    {
+      "path": "artwork/contact-sheet-pt-BR.jpg",
+      "bytes": 174166,
+      "sha256": "bfe3ada2470405af3e2d1e11cc082fb6b914711e404af088795cef2becd28b77"
+    },
+    {
+      "path": "artwork/icon-512.png",
+      "bytes": 31391,
+      "sha256": "15b3a0853289fb53b1b4575cf8fcdaed6046646ed15c9ee962e474b2b008276f"
+    },
+    {
+      "path": "CAPTURE-PROVENANCE.json",
+      "bytes": 3422,
+      "sha256": "eff707ad4f00a1a2e33eff2a1b1f701903240127bfff38bf8aa352d0d848f274"
+    },
+    {
+      "path": "DATA-SAFETY-REVIEW.md",
+      "bytes": 3877,
+      "sha256": "b97a3fb1c694d92346873c97fae99447161d3a84c180af7a3af2a04ada8881a9"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/changelogs/2.txt",
+      "bytes": 216,
+      "sha256": "c67bc5db04837238658604269c76e585ca5c9b26d7f0ef4eb617372b654b6e1c"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/changelogs/3.txt",
+      "bytes": 216,
+      "sha256": "c67bc5db04837238658604269c76e585ca5c9b26d7f0ef4eb617372b654b6e1c"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/full_description.txt",
+      "bytes": 2163,
+      "sha256": "619c18869f7b28093eb6e83e11539d3f3288b2a8549e7f084296e295cbacac41"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/image-alt-text.json",
+      "bytes": 544,
+      "sha256": "8cbd59c34167edff893c0905ac1e0a8aa624b9a47fbc93f9fb29192ef4d6fc56"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/featureGraphic.jpg",
+      "bytes": 78880,
+      "sha256": "1b165d99df941f6d704bb6721d67d35c0ce2adf629bc4ef605b4fe8e996d7694"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/icon.png",
+      "bytes": 31391,
+      "sha256": "15b3a0853289fb53b1b4575cf8fcdaed6046646ed15c9ee962e474b2b008276f"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/phoneScreenshots/01-home.jpg",
+      "bytes": 253663,
+      "sha256": "6acab94527d4983d438ee5c8ee15a7a426fe7c28770584be93961304ae96586b"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/phoneScreenshots/02-care.jpg",
+      "bytes": 216550,
+      "sha256": "d046d1cd88af4c38a79cc317bacdcaf543ea7732fc7a32ae635c23a34eb499b9"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/phoneScreenshots/03-statistics.jpg",
+      "bytes": 188534,
+      "sha256": "91600b486b59945360fbf6fc37d4f2eadad88a72e763ff871d3b7beb64b79c66"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/phoneScreenshots/04-calendar.jpg",
+      "bytes": 244159,
+      "sha256": "1794cce7252164f669c186567e58e6de2a100bf2943f920d97160da19b2fc0e1"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/phoneScreenshots/05-photos.jpg",
+      "bytes": 253126,
+      "sha256": "4e019e53dcd5bcd8d4d699bec24fc6c3788ebce485c0197550d1567241549476"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/phoneScreenshots/06-reports.jpg",
+      "bytes": 265655,
+      "sha256": "656effa0307b163a456ae7bcb86bf1e8092fb76c6e5a90ecb5c2e73e28cf3673"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/images/phoneScreenshots/07-finances.jpg",
+      "bytes": 220958,
+      "sha256": "9617490d3ddc6098c6cb6b7b2054905351f5b4c1543b02556ca536283593ea6f"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/short_description.txt",
+      "bytes": 77,
+      "sha256": "223d23b59bcc27d8b186e02790b0c8d5505a8784d28458f8f86f3174e472deb8"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/title.txt",
+      "bytes": 26,
+      "sha256": "498c24e615c9b8b7f7bdf2098cae0597e6eb8a1fe67ed048577a9c1bec28be96"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/changelogs/2.txt",
+      "bytes": 213,
+      "sha256": "69efcee5dde033175dd3fd628c9de0dd8f1dd7f0e352d03cb657169010f699c1"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/changelogs/3.txt",
+      "bytes": 213,
+      "sha256": "69efcee5dde033175dd3fd628c9de0dd8f1dd7f0e352d03cb657169010f699c1"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/full_description.txt",
+      "bytes": 2053,
+      "sha256": "8b6d8c767be10dae874f09ec56265a169bfcb2409e976ace8f6a39a1125240bd"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/image-alt-text.json",
+      "bytes": 541,
+      "sha256": "157fb07e35172f734fe0350d1f2357ec6b70b6405df7e5cc186e9bc298fdd776"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/featureGraphic.jpg",
+      "bytes": 75264,
+      "sha256": "077383c933b8af7a0ad9892c432befd6486e9c42b8d84696a8019ccd49fb31c3"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/icon.png",
+      "bytes": 31391,
+      "sha256": "15b3a0853289fb53b1b4575cf8fcdaed6046646ed15c9ee962e474b2b008276f"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/01-home.jpg",
+      "bytes": 238760,
+      "sha256": "661a1b765aba177699d86e13d14d5b540ed0e11e587cf781d480ceba0db0c08f"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/02-care.jpg",
+      "bytes": 224571,
+      "sha256": "1ce27172c4c8e05715b6656847d63949dc7f50fb1dc9bb9025f413a8a1fe0039"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/03-statistics.jpg",
+      "bytes": 185705,
+      "sha256": "066a41ebfde2f79390ed5cf6ce5cb8e9dfdeb8bb5f86d573b79b36efcb5932dd"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/04-calendar.jpg",
+      "bytes": 239660,
+      "sha256": "4215206880d72212a3e0158702432363ba7d85cb03adbe0bc6ddec4366456932"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/05-photos.jpg",
+      "bytes": 269090,
+      "sha256": "3434616848a121154f060c3979bf66c91f1549f68197c71300c28d05abfa04d7"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/06-reports.jpg",
+      "bytes": 259884,
+      "sha256": "40f2b0d45d2a446e4358a602d844b664903881ecc7b9c037f07bc86f01df3651"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/images/phoneScreenshots/07-finances.jpg",
+      "bytes": 227156,
+      "sha256": "7fcdb76b411de063073b651deb30cfd4027dd29e9aabd00b3f6d3874c52909ad"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/short_description.txt",
+      "bytes": 73,
+      "sha256": "40e8f37b44c5d04b3fae0b3db4d7ddc60105e534cd96ff4e3167d4ae8ae69123"
+    },
+    {
+      "path": "fastlane/metadata/android/en-US/title.txt",
+      "bytes": 26,
+      "sha256": "b38d64025089ac594d87fbabd93e5971f16ba8ff35d5c4cdbdc9cef64ae302fe"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/changelogs/2.txt",
+      "bytes": 214,
+      "sha256": "81ea1d5f36ee41e583151cd9b65a1576c0ddf65a37ae01f3b6fcbfb6e653215f"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/changelogs/3.txt",
+      "bytes": 214,
+      "sha256": "81ea1d5f36ee41e583151cd9b65a1576c0ddf65a37ae01f3b6fcbfb6e653215f"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/full_description.txt",
+      "bytes": 2062,
+      "sha256": "89d68a56eeec853a558129a521f33c74e10d890833e650ebb046adbed4df05e2"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/image-alt-text.json",
+      "bytes": 547,
+      "sha256": "10eef100a16e22d11520e1811dfce596084f2bbdaa0ffba086ede6c6861369fb"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/featureGraphic.jpg",
+      "bytes": 78984,
+      "sha256": "c6f0b610997668ad1d4c32b2c1f60556953c732cf6b11fc1429623dedf1ce6e2"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/icon.png",
+      "bytes": 31391,
+      "sha256": "15b3a0853289fb53b1b4575cf8fcdaed6046646ed15c9ee962e474b2b008276f"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/phoneScreenshots/01-home.jpg",
+      "bytes": 247546,
+      "sha256": "8531f28d11c1ac8eb099c3459bbb32dcee79f113b9350588ea666e48979640fe"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/phoneScreenshots/02-care.jpg",
+      "bytes": 220122,
+      "sha256": "b9ca9318be46a91cc3ccc9b765eab6e9d6532cf788d90ff7c884a3d29ae7a7c0"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/phoneScreenshots/03-statistics.jpg",
+      "bytes": 185457,
+      "sha256": "e6293a62d01619310645c385601907409c8e3a666c6571796b91a0033fc7ccc8"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/phoneScreenshots/04-calendar.jpg",
+      "bytes": 224786,
+      "sha256": "517af8ef5b8198e06bad74ac9304775b7652e2124fcf4c6aebf0ed0e51ee7044"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/phoneScreenshots/05-photos.jpg",
+      "bytes": 293100,
+      "sha256": "7b6b37912102bbfcccc2d084fa7bed404e6198627298d383ec20d2645ee69da1"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/phoneScreenshots/06-reports.jpg",
+      "bytes": 260557,
+      "sha256": "f476fdeb7b6f3164ab1f706cd769f362ef7c714484b304ff61bdf5cfc1908662"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/images/phoneScreenshots/07-finances.jpg",
+      "bytes": 229174,
+      "sha256": "6621418a4ac2cf6ea2b3dddae839825b6f369c548cfea20933a72e1fd7979af5"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/short_description.txt",
+      "bytes": 75,
+      "sha256": "44a068cf18f41f90b0f8d923729b024592e86b008a0a745ff65968f7394144eb"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/title.txt",
+      "bytes": 31,
+      "sha256": "1a05e5dbd8882c618b29ed49158ebc194b612f0c5d785d87baea0d8c0854c18b"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/changelogs/2.txt",
+      "bytes": 214,
+      "sha256": "a9ebcbd17f6a7d05b1858529ca05f007f823c9e098509ae02ecb2f27410d11da"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/changelogs/3.txt",
+      "bytes": 214,
+      "sha256": "a9ebcbd17f6a7d05b1858529ca05f007f823c9e098509ae02ecb2f27410d11da"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/full_description.txt",
+      "bytes": 2241,
+      "sha256": "13ee900da67815a681c5f73ecb5097074e9338197400d25ed0cbd5b52d92b4d2"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/image-alt-text.json",
+      "bytes": 538,
+      "sha256": "412d8888647162bb92ffff6c9959dc9a4b681c40af78d8dc48bdf2df965be6fa"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/featureGraphic.jpg",
+      "bytes": 78178,
+      "sha256": "585c80bb39adea6af23c97542c04006d1d397a1e43f7e5f9703c18b9f092498f"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/icon.png",
+      "bytes": 31391,
+      "sha256": "15b3a0853289fb53b1b4575cf8fcdaed6046646ed15c9ee962e474b2b008276f"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/phoneScreenshots/01-home.jpg",
+      "bytes": 255077,
+      "sha256": "e4c0a6802b776bbbf7d8f9dc99babf1606a85425f537f6bab38a2487d32019d5"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/phoneScreenshots/02-care.jpg",
+      "bytes": 212826,
+      "sha256": "1bb158a064694ffead9fc0c6d9990b73eb23e5ef301505ff74f8cc6eef84fe94"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/phoneScreenshots/03-statistics.jpg",
+      "bytes": 188861,
+      "sha256": "e2cdb0f1b0ba146e90fb6fcbad9f01bce5ef7d9986f8c49ff3cc3fc3eafc0b2d"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/phoneScreenshots/04-calendar.jpg",
+      "bytes": 262820,
+      "sha256": "d3f1def461955d389ee50e237aa6205a1d872d0087976807d693ce3ec397e1b5"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/phoneScreenshots/05-photos.jpg",
+      "bytes": 293312,
+      "sha256": "65dfcee53fcb58d0b5bd63273f0dd2f22b09716f9fa491068db56b21f092e65c"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/phoneScreenshots/06-reports.jpg",
+      "bytes": 261444,
+      "sha256": "4432e7baecae575d979f14fdfab8c3507cd57d809a7ee2d9350988a53bc1e577"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/images/phoneScreenshots/07-finances.jpg",
+      "bytes": 220398,
+      "sha256": "b9f98a7a09f5894dbcc41dd92a1fd26af9b55739519e402bb05918bcb63c9203"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/short_description.txt",
+      "bytes": 76,
+      "sha256": "a31f3f848e1e7823a89695ab5893a88f819c0bfea453165ae1871344ef489953"
+    },
+    {
+      "path": "fastlane/metadata/android/fr-FR/title.txt",
+      "bytes": 30,
+      "sha256": "bb849925aa83b6f0a5a1d43d9c491cd4139cf3646fe265b8ab8fcbe384824e3b"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/changelogs/2.txt",
+      "bytes": 181,
+      "sha256": "32af8415155b7808effbb8c4ba45a0230c0877f8bb33503d40f7b8a1cd27f94b"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/changelogs/3.txt",
+      "bytes": 181,
+      "sha256": "32af8415155b7808effbb8c4ba45a0230c0877f8bb33503d40f7b8a1cd27f94b"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/full_description.txt",
+      "bytes": 1973,
+      "sha256": "ea4dafae7c6f083f9c9cdf8f74533a551a32cac7f7490c637e015906854b467a"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/image-alt-text.json",
+      "bytes": 529,
+      "sha256": "8ecbf9caf67261629d98b4d0f073002a6a999334b93391822b2545d42e9d925f"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/featureGraphic.jpg",
+      "bytes": 77946,
+      "sha256": "e70cf6361e885cef64cca6f8ea35e4a4f91bafc9cfa8dd4aa59736e9004d9a79"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/icon.png",
+      "bytes": 31391,
+      "sha256": "15b3a0853289fb53b1b4575cf8fcdaed6046646ed15c9ee962e474b2b008276f"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/phoneScreenshots/01-home.jpg",
+      "bytes": 247593,
+      "sha256": "62e9cbaa3e8ccfbf713704b8243bc62ef8cb00bee5ad08acff6007c46ca56739"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/phoneScreenshots/02-care.jpg",
+      "bytes": 206300,
+      "sha256": "cdacc276edff2933a89432e25a3283f2c2c44045d8d35769ce7a080d6abecfcf"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/phoneScreenshots/03-statistics.jpg",
+      "bytes": 191855,
+      "sha256": "5cb6a5c03abdd28cc87302dac232ccd73bf937c1f94df8d5aa5a1658240151b8"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/phoneScreenshots/04-calendar.jpg",
+      "bytes": 235141,
+      "sha256": "90c56984f2042dc568e2dacb17467038b825baef14f1e4ca1fe89341e03fe6e3"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/phoneScreenshots/05-photos.jpg",
+      "bytes": 284905,
+      "sha256": "dc4a976e70bfed850991066ad583eb56b1e8537b4baa42dbc8ce8bceea264d23"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/phoneScreenshots/06-reports.jpg",
+      "bytes": 259595,
+      "sha256": "131dc78402db3da4a87e3ce24d914953ea37c6cd94af2c82417ee016cdbdb136"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/images/phoneScreenshots/07-finances.jpg",
+      "bytes": 221760,
+      "sha256": "00c1b0bbbfcb27e1d08e64342f41b7abb6c32ce1004ef09738099976f61559a2"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/short_description.txt",
+      "bytes": 63,
+      "sha256": "81d05fb42567f799bd5bca42977b4d24b7cf558ef654bd56e2792b8754f7815a"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/title.txt",
+      "bytes": 28,
+      "sha256": "07e6facc895377a20d51b309579e34a5a957f19a94b023e24f16e78debe51941"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/changelogs/2.txt",
+      "bytes": 219,
+      "sha256": "a46268abd1ba151fdbdf00af18047033f435b9fbc946b113cc2741eaa26a81cc"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/changelogs/3.txt",
+      "bytes": 219,
+      "sha256": "a46268abd1ba151fdbdf00af18047033f435b9fbc946b113cc2741eaa26a81cc"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/full_description.txt",
+      "bytes": 2134,
+      "sha256": "34a7a62f10d8903cdf1c26facd79e2e68001f4fc4dba55092f1f3d77b3f112d4"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/image-alt-text.json",
+      "bytes": 574,
+      "sha256": "a51e5d3c814b2bc31bb95dcd5796d34f0c4e811d0b278d62e8d9268d8ce1ba85"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/featureGraphic.jpg",
+      "bytes": 79566,
+      "sha256": "810a4a2630c82b9252577d2839e206f46f73e2dc6565a38be0c30346b207a054"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/icon.png",
+      "bytes": 31391,
+      "sha256": "15b3a0853289fb53b1b4575cf8fcdaed6046646ed15c9ee962e474b2b008276f"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/phoneScreenshots/01-home.jpg",
+      "bytes": 260013,
+      "sha256": "0a49d9960d22e05f0911a9133ad39c4446d0b62d3df7edac6fb41233796ec875"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/phoneScreenshots/02-care.jpg",
+      "bytes": 216359,
+      "sha256": "acd00135f714e22d43cc2f95edd6713e336e5453c48581ee2c3642ab1263251f"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/phoneScreenshots/03-statistics.jpg",
+      "bytes": 189188,
+      "sha256": "a8a10965e3019c4e7cbd3f7650a51f031171356df0f8c827a8593f5533a13787"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/phoneScreenshots/04-calendar.jpg",
+      "bytes": 278137,
+      "sha256": "28673f766328caa07c41624a3c13a27f418b3450a4bd437361b2586641235df1"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/phoneScreenshots/05-photos.jpg",
+      "bytes": 277359,
+      "sha256": "e629507a9fcc80fe793a746130f85a939d360456776df3c3e74468ced9442a7b"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/phoneScreenshots/06-reports.jpg",
+      "bytes": 279167,
+      "sha256": "e37f0a0f0af2d58ac7ee4195d6896be490a8b3883293cc9c4f6de3198c8f9fbd"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/images/phoneScreenshots/07-finances.jpg",
+      "bytes": 228823,
+      "sha256": "24d0c59250704640d309b98a59e10b796827e1e2bbd6f7fbacd8550b5f39244c"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/short_description.txt",
+      "bytes": 77,
+      "sha256": "0009d3fa7f10914c9e7f102e24c3fc26130d47eedaa9eb25dfa1b88efc88136b"
+    },
+    {
+      "path": "fastlane/metadata/android/pt-BR/title.txt",
+      "bytes": 29,
+      "sha256": "17b5c3117310bd20bb665f0c8c449387d9b9061bb991a7d93f4223fd5cd94f3e"
+    },
+    {
+      "path": "GOOGLE-LOGIN-SETUP.md",
+      "bytes": 4675,
+      "sha256": "55e2636061f1dac0cf465f41283d535244d12372c7eda98abb3121cafe322cf3"
+    },
+    {
+      "path": "listings.json",
+      "bytes": 15994,
+      "sha256": "65a23af9c6e204350bed6372c535f2860882a754231b398dde575b1a0484ae07"
+    },
+    {
+      "path": "OWNER-INPUTS.json",
+      "bytes": 543,
+      "sha256": "c9055e8cce18fb21dc3a7649a6a97edf10f44c868b88f9e2499cb18ea623d1ef"
+    },
+    {
+      "path": "PRIVACY-POLICY-DRAFT-en-US.md",
+      "bytes": 3772,
+      "sha256": "0af635af23692dd5b993b4757ec0b7467b20fda9c52a598a3e0c7db3c626181b"
+    },
+    {
+      "path": "PRIVACY-POLICY-DRAFT-pt-BR.md",
+      "bytes": 4602,
+      "sha256": "fd7b48419f85b8290d58e7c0343640d8930a06c60648d7834021c3f2c7b41230"
+    },
+    {
+      "path": "PUBLISHING-CHECKLIST.md",
+      "bytes": 3558,
+      "sha256": "710f0d9512b323e80ba61f14fcb40a0f15979ca97844986e8f95645816d5d328"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6367,
+      "sha256": "60ae1f0c1cdb1173aee971aba6a078779d62029104d06c5621478ac5c1ea7f4b"
+    },
+    {
+      "path": "RELEASE-AUDIT.json",
+      "bytes": 807,
+      "sha256": "9b7d6d24cda59c7be742d7a446192cdb286457efcd865f36103b6667902db4f2"
+    },
+    {
+      "path": "source/demo-cat.png",
+      "bytes": 2728913,
+      "sha256": "259ae9bf36fcdb80267ce3e27c34cc03118622a6abf2bc9dd53583b379335c14"
+    },
+    {
+      "path": "source/DEMO-PHOTO-PROMPT.md",
+      "bytes": 1107,
+      "sha256": "8c747422aab98a7c8bd887418c5616e51e743a4fa4778d26632a9355ad854efc"
+    },
+    {
+      "path": "source/feature-template.html",
+      "bytes": 2115,
+      "sha256": "0e78a775ed86fe4da0d4479c4bdaeac0faa0e0375c1d9fba2ef890a29f368758"
+    },
+    {
+      "path": "source/IMAGE-PROMPT.md",
+      "bytes": 1818,
+      "sha256": "41c71ff2f9d0fc42bccf0f37610bf063b090391202633d4c5d2e510ae842dfb8"
+    },
+    {
+      "path": "source/miko-promo.png",
+      "bytes": 1375008,
+      "sha256": "9259d9d0fcbce978da217fee99d20eb7e6fdd88195732af424191835fb846c0a"
+    },
+    {
+      "path": "source/play-icon.svg",
+      "bytes": 647,
+      "sha256": "3df990e6fc64476fe5b9c64cc8106f38bb0a61c3c683dba9a69363996c6be562"
+    },
+    {
+      "path": "store-preview.html",
+      "bytes": 23956,
+      "sha256": "f34a3b3953a88507bf8101d8fb81cc5ad1e54a771d6423e500960b8834852103"
+    }
+  ]
+}

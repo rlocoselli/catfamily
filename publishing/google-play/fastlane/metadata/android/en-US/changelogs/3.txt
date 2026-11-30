@@ -1,0 +1,1 @@
+A Miko welcome screen, multi-time care calendar, care history, photo library, PDF reports and currency-separated finances. Local records and exportable backups. In-app reminders only; no background notifications.

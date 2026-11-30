@@ -1,0 +1,22 @@
+Pequenos cuidados fazem parte de uma grande história. O CatFamily reúne a rotina dos seus gatos em um diário acolhedor, com o mascote Miko e registros que ficam no seu aparelho.
+
+ORGANIZE O DIA A DIA
+Crie perfis para seus gatos e acompanhe alimentação, água, caixa de areia, higiene, comportamento, peso, consultas e despesas. Acrescente fotos, observações e documentos aos registros para encontrar o que precisa depois.
+
+CUIDADOS NO SEU RITMO
+Veja a agenda por dia, semana ou mês. Cadastre tarefas únicas ou recorrentes e vários horários para o mesmo cuidado. Registre cada ocorrência como realizada, parcial ou não realizada, com observação e responsável informado. Guarde instruções de medicamentos conforme a prescrição do veterinário, sem cálculos de dose ou compensações automáticas.
+
+HISTÓRICO QUE VOCÊ CONSEGUE LEVAR
+Acompanhe os registros em gráficos e tabelas. Prepare relatórios por gato, período e categoria, escolha quais registros incluir e gere um PDF no dispositivo. Fotos, anexos e observações entram somente quando você os seleciona. Os relatórios são registros do responsável, não documentos veterinários oficiais.
+
+FOTOS, DOCUMENTOS E DESPESAS
+Busque fotos e documentos no álbum. Organize despesas por categoria, acompanhe o orçamento mensal e registre ocorrências de planos mensais. EUR, BRL, USD, GBP, CHF e CAD têm totais separados, sem conversão automática.
+
+OFFLINE, SEM CADASTRO OBRIGATÓRIO
+A versão Android funciona localmente. Exporte e restaure backups JSON e exporte registros em CSV. Os backups exportados não são criptografados: guarde-os em um lugar seguro. Não há anúncios ou compras dentro do aplicativo nesta versão.
+
+Uma interface delicada, modo escuro e seis idiomas: português brasileiro, francês, inglês, espanhol, italiano e alemão.
+
+Os lembretes aparecem dentro do aplicativo. Esta versão não envia notificações em segundo plano e não sincroniza automaticamente dados entre aparelhos.
+
+O CatFamily organiza informações fornecidas pelo responsável. Não diagnostica, não prescreve e não substitui a orientação veterinária.

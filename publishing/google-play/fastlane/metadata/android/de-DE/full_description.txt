@@ -1,0 +1,22 @@
+Kleine Pflegemomente ergeben eine Geschichte, die bleibt. CatFamily bündelt den Alltag deiner Katzen in einem liebevollen Tagebuch mit Maskottchen Miko. Die Einträge bleiben auf deinem Gerät.
+
+DEN ALLTAG ORGANISIEREN
+Erstelle Katzenprofile und erfasse Futter, Wasser, Katzentoilette, Fellpflege, Verhalten, Gewicht, Termine und Ausgaben. Ergänze Beobachtungen, Fotos und Dokumente, damit du Einzelheiten später wiederfindest.
+
+PFLEGE IN DEINEM TEMPO
+Nutze den Tages-, Wochen- oder Monatskalender. Lege einmalige oder wiederkehrende Aufgaben mit mehreren Uhrzeiten an. Erfasse jedes Ereignis als erledigt, teilweise oder nicht erledigt, mit einer Beobachtung und der von dir angegebenen verantwortlichen Person. Bewahre tierärztlich verordnete Anweisungen unverändert auf, ohne Dosisberechnung oder automatisches Nachholen.
+
+EIN VERLAUF ZUM MITNEHMEN
+Sieh Diagramme und Tabellen aus deinen Einträgen an. Erstelle Berichte nach Katze, Zeitraum und Kategorie, wähle einzelne Einträge aus und erzeuge eine PDF auf dem Gerät. Fotos, Anhänge und persönliche Notizen werden nur auf deine Auswahl hin aufgenommen. Die Berichte sind keine amtlichen tierärztlichen Dokumente.
+
+FOTOS, DOKUMENTE UND AUSGABEN
+Suche Dateien im Album. Ordne Ausgaben nach Kategorie, verfolge ein Monatsbudget und erfasse monatliche Ausgabenpläne ausdrücklich für jeden Monat. EUR, BRL, USD, GBP, CHF und CAD bleiben getrennt, ohne automatische Währungsumrechnung.
+
+OFFLINE, OHNE PFLICHTKONTO
+Die Android-Version arbeitet lokal. Exportiere und importiere JSON-Sicherungen und exportiere Einträge als CSV. Exportierte Sicherungen sind nicht verschlüsselt: Bewahre sie sicher auf. Diese Version enthält weder Werbung noch In-App-Käufe.
+
+Eine sanfte Oberfläche, Dunkelmodus und sechs Sprachen: brasilianisches Portugiesisch, Französisch, Englisch, Spanisch, Italienisch und Deutsch.
+
+Erinnerungen erscheinen innerhalb der App. Diese Version sendet keine Hintergrundbenachrichtigungen und synchronisiert Geräte nicht automatisch.
+
+CatFamily ordnet Angaben der betreuenden Person. Die App stellt keine Diagnosen, verschreibt nichts und ersetzt keine tierärztliche Beratung.

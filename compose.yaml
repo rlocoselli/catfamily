@@ -25,6 +25,7 @@ services:
     restart: unless-stopped
     environment:
       SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-true}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
       PGHOST: db
       PGDATABASE: catfamily
       PGUSER: catfamily_app

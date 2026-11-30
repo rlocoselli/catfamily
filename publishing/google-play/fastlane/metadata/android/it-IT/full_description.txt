@@ -1,0 +1,22 @@
+Le piccole cure raccontano una grande storia. CatFamily riunisce la quotidianità dei tuoi gatti in un diario accogliente, con la mascotte Miko e dati conservati sul tuo dispositivo.
+
+LA ROUTINE IN UN SOLO POSTO
+Crea profili e registra cibo, acqua, lettiera, igiene, comportamento, peso, appuntamenti e spese. Aggiungi osservazioni, foto e documenti per ritrovare i dettagli quando servono.
+
+CURE AL TUO RITMO
+Consulta l’agenda per giorno, settimana o mese. Imposta compiti singoli o ricorrenti con più orari. Registra ogni evento come eseguito, parziale o non eseguito, con osservazione e persona responsabile indicata da te. Conserva le istruzioni prescritte dal veterinario, senza calcoli di dose o recuperi automatici.
+
+UNO STORICO DA PORTARE CON TE
+Consulta grafici e tabelle basati sui tuoi dati. Prepara report per gatto, periodo e categoria, seleziona le voci e genera un PDF sul dispositivo. Foto, allegati e note personali sono inclusi solo se selezionati. I report non sono documenti veterinari ufficiali.
+
+FOTO, DOCUMENTI E SPESE
+Cerca file nell’album. Organizza le spese per categoria, segui un budget mensile e registra esplicitamente gli eventi di un piano di spesa mensile. EUR, BRL, USD, GBP, CHF e CAD hanno totali separati, senza conversione automatica.
+
+OFFLINE, SENZA ACCOUNT OBBLIGATORIO
+La versione Android funziona localmente. Esporta e ripristina backup JSON ed esporta i dati in CSV. I backup esportati non sono cifrati: conservali in un luogo sicuro. Questa versione non contiene pubblicità né acquisti in-app.
+
+Un’interfaccia delicata, modalità scura e sei lingue: portoghese brasiliano, francese, inglese, spagnolo, italiano e tedesco.
+
+I promemoria appaiono nell’applicazione. Questa versione non invia notifiche in background e non sincronizza automaticamente i dispositivi.
+
+CatFamily organizza informazioni fornite da chi si prende cura del gatto. Non formula diagnosi, non prescrive e non sostituisce il consiglio veterinario.

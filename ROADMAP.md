@@ -74,3 +74,9 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Local Miko launch illustration, pastel halo/heart details, wordmark and loading state; mobile portrait/landscape, dark and reduced-motion variants.
 - App-ready/error dismissal without an artificial loading delay, independent keyboard-accessible skip, six-locale copy and offline packaging.
 - Dedicated splash browser coverage and general mobile/original smoke regression passed; no storage migration.
+
+## 0.8.0 — Optional Google web login and publication handoff
+- Implemented Google server verification, nonce/session protection, explicit password-based linking and six-locale consent/errors. Domain configured in setup guide; activation waits for owner-created OAuth Client ID. Native Google/remote API integration remains future work.
+- Created six store localizations, icon, six feature graphics, 42 genuine-UI candidate screenshots, source/prompts and verified publishing ZIP with privacy/data review drafts.
+- Built unsigned Android release handoff, audited target SDK/version and removed inactive release alarm permissions. Signing, real-device validation, policy hosting/in-app access and publisher inputs remain required before submission.
+- 45 unit/domain/database tests and mobile/original/account browser regressions passed; no live Google auth, store upload or production deployment claimed.

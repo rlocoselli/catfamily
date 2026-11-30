@@ -1,0 +1,22 @@
+Les petits soins racontent une grande histoire. CatFamily rassemble le quotidien de vos chats dans un carnet chaleureux, avec Miko, sa mascotte, et des données conservées sur votre appareil.
+
+LE QUOTIDIEN AU MÊME ENDROIT
+Créez des profils et notez alimentation, eau, litière, hygiène, comportement, poids, rendez-vous et dépenses. Ajoutez observations, photos et documents pour retrouver les détails utiles.
+
+DES SOINS À VOTRE RYTHME
+Consultez l’agenda par jour, semaine ou mois. Ajoutez des tâches ponctuelles ou récurrentes avec plusieurs horaires. Enregistrez chaque occurrence comme effectuée, partielle ou non effectuée, avec une observation et la personne responsable que vous indiquez. Conservez les instructions prescrites par le vétérinaire, sans calcul de dose ni rattrapage automatique.
+
+UN HISTORIQUE À EMPORTER
+Consultez graphiques et tableaux à partir de vos saisies. Préparez un rapport par chat, période et catégorie, sélectionnez les entrées et générez un PDF sur l’appareil. Photos, pièces jointes et notes personnelles sont incluses seulement si vous les sélectionnez. Ces rapports ne sont pas des documents vétérinaires officiels.
+
+PHOTOS, DOCUMENTS ET DÉPENSES
+Recherchez vos fichiers dans l’album. Classez les dépenses, suivez un budget mensuel et enregistrez explicitement chaque occurrence d’un plan de dépenses mensuelles. Les totaux EUR, BRL, USD, GBP, CHF et CAD restent séparés, sans conversion automatique.
+
+HORS LIGNE, SANS COMPTE OBLIGATOIRE
+La version Android fonctionne localement. Exportez et restaurez des sauvegardes JSON et exportez vos entrées en CSV. Les sauvegardes exportées ne sont pas chiffrées : conservez-les en lieu sûr. Cette version ne contient ni publicité ni achats intégrés.
+
+Une interface douce, un mode sombre et six langues : portugais brésilien, français, anglais, espagnol, italien et allemand.
+
+Les rappels s’affichent dans l’application. Cette version n’envoie pas de notifications en arrière-plan et ne synchronise pas automatiquement les appareils.
+
+CatFamily organise les informations fournies par la personne qui s’occupe du chat. Il ne pose pas de diagnostic, ne prescrit pas et ne remplace pas l’avis vétérinaire.

@@ -19,3 +19,5 @@ CHROMIUM_EXECUTABLE="$HOME/.cache/ms-playwright/chromium-1234/chrome-linux64/chr
 ```
 
 For another machine: install Python Playwright, then `python3 -m playwright install chromium`. The JavaScript mobile suite uses `npm run test:mobile`; install its browser with `npx playwright install chromium` when no compatible browser is cached. Both suites use temporary local HTTP servers and isolated browser profiles; they do not modify the user's existing CatFamily records.
+
+JDK 21 for the Android publication handoff is now persisted at `/mnt/storage/development-locoselli/catfamily-tools/jdk-21/jdk-21.0.13.1+2`, downloaded from Microsoft OpenJDK and checksum-verified. Gradle cache remains on the secondary disk. No signing keys are included in the workspace.

@@ -51,3 +51,12 @@ CREATE TABLE IF NOT EXISTS family_events (
  payload_hash text NOT NULL, revision integer NOT NULL,
  PRIMARY KEY(board_id,request_id)
 );
+
+-- Explicit Google identity binding. Existing password accounts are never linked by email alone.
+ALTER TABLE app_users ADD COLUMN IF NOT EXISTS google_sub text;
+CREATE UNIQUE INDEX IF NOT EXISTS app_users_google_sub ON app_users(google_sub) WHERE google_sub IS NOT NULL;
+CREATE TABLE IF NOT EXISTS google_challenges (
+ cookie_hash text PRIMARY KEY, nonce_hash text NOT NULL,
+ account_id uuid REFERENCES app_users(id) ON DELETE CASCADE,
+ session_hash text, expires_at timestamptz NOT NULL
+);

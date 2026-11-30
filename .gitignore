@@ -8,3 +8,7 @@ __pycache__/
 test-results/
 *.sql.gz
 *.dump
+/publishing/*.zip
+/publishing/*.zip.sha256
+/publishing/google-play/artifacts/*.aab
+/publishing/google-play/artifacts/*.apk

@@ -1,0 +1,1 @@
+Bienvenida con Miko, agenda con varios horarios, historial de cuidados, álbum, informes PDF y finanzas por moneda. Datos locales y copias exportables. Recordatorios en la app, sin notificaciones en segundo plano.

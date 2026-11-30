@@ -1,0 +1,22 @@
+Los pequeños cuidados forman una gran historia. CatFamily reúne el día a día de tus gatos en un diario acogedor, con Miko como mascota y registros guardados en tu dispositivo.
+
+LA RUTINA EN UN MISMO LUGAR
+Crea perfiles y registra comida, agua, arenero, higiene, comportamiento, peso, citas y gastos. Añade observaciones, fotos y documentos para encontrar los detalles cuando los necesites.
+
+CUIDADOS A TU RITMO
+Consulta la agenda por día, semana o mes. Crea tareas únicas o recurrentes con varios horarios. Registra cada ocurrencia como realizada, parcial o no realizada, con observación y la persona responsable que indiques. Guarda las instrucciones prescritas por el veterinario, sin cálculos de dosis ni compensaciones automáticas.
+
+UN HISTORIAL PARA LLEVAR CONTIGO
+Consulta gráficos y tablas basados en tus registros. Prepara informes por gato, período y categoría, selecciona registros y genera un PDF en tu dispositivo. Las fotos, los adjuntos y las notas personales se incluyen solo cuando los seleccionas. Los informes no son documentos veterinarios oficiales.
+
+FOTOS, DOCUMENTOS Y GASTOS
+Busca archivos en el álbum. Organiza los gastos por categoría, sigue un presupuesto mensual y registra explícitamente cada ocurrencia de un plan de gastos mensuales. EUR, BRL, USD, GBP, CHF y CAD tienen totales separados, sin conversión automática.
+
+SIN CONEXIÓN NI CUENTA OBLIGATORIA
+La versión Android funciona localmente. Exporta y restaura copias JSON y exporta registros en CSV. Las copias exportadas no están cifradas: guárdalas en un lugar seguro. Esta versión no incluye anuncios ni compras dentro de la aplicación.
+
+Una interfaz delicada, modo oscuro y seis idiomas: portugués brasileño, francés, inglés, español, italiano y alemán.
+
+Los recordatorios aparecen dentro de la aplicación. Esta versión no envía notificaciones en segundo plano ni sincroniza automáticamente los dispositivos.
+
+CatFamily organiza información aportada por quien cuida al gato. No diagnostica, no prescribe ni sustituye el consejo veterinario.

@@ -1,6 +1,6 @@
 # CatFamily — AUDELA Apps
 
-Versão web 0.7.1. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Inclui um APK Android de teste local; ainda não é um MVP completo validado em aparelho real.
+Versão web 0.8.0. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Inclui um APK Android de teste local; ainda não é um MVP completo validado em aparelho real.
 
 ## Executar no PC
 
@@ -65,3 +65,9 @@ Cuidados → Agenda e Álbum/documentos. Perfil → Perfil completo, Finanças e
 Finanças separa EUR/BRL/USD/GBP/CHF/CAD e permite orçamento e plano mensal com registro explícito das despesas. Família requer conta e API do Compose: cria uma cópia dos cuidados do gato selecionado, com convites privados de uso único, cuidadores/leitores e histórico compartilhado. Mudanças locais posteriores não são sincronizadas automaticamente.
 
 Para compilar e entender as limitações do APK, consulte [docs/ANDROID.md](docs/ANDROID.md). Notificações nativas continuam desativadas até testes em aparelho real. O APK atual funciona localmente; contas e família online estão no site com API.
+
+## Google e materiais para publicação
+
+Login Google opcional na web/API: veja [docs/GOOGLE-LOGIN.md](docs/GOOGLE-LOGIN.md). O domínio informado é https://catfamily.audeladedonnees.fr; a ativação aguarda um Client ID do publicador. O APK local não oferece login Google nativo.
+
+O pacote [publishing/google-play/README.md](publishing/google-play/README.md) reúne textos, ícones, banners, capturas candidatas, fontes, política em rascunho e etapas do titular. O ZIP local inclui um AAB não assinado; binários não são versionados no Git. Não é uma publicação automática ou uma declaração de aprovação da loja.

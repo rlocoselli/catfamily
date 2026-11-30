@@ -1,4 +1,11 @@
 # Changelog
+## 0.8.0 — 2026-11-30
+- Added configurable Google sign-in for web/API with official token verification, cookie-bound nonce, explicit password-proven account linking and six-language UI; disabled without the publisher's Client ID.
+- Preserved guest/account storage and password/recovery access; no automatic email-based account merge or native WebView Google login.
+- Added complete Google Play artwork/listing handoff in six locales, 42 real-UI screenshot candidates, original promotional art, policy/data review drafts and integrity checks.
+- Added release-only permission overlay, unsigned AAB build/audit and publishing guides; no upload, release key or production deployment.
+- 45 tests plus mobile, original smoke and consent/account/family browser checks passed.
+
 ## 0.7.1 — 2026-11-30
 - Added a mobile Miko launch splash with cream/blush/sage styling, gentle motion, dark mode and six-locale copy.
 - Actual-ready/error dismissal, independent keyboard skip, reduced motion and offline packaging; no fixed loading delay or record changes.

@@ -1,0 +1,1 @@
+Accueil Miko, agenda à plusieurs horaires, historique des soins, album, rapports PDF et finances par devise. Données locales et sauvegardes exportables. Rappels dans l’app, sans notifications en arrière-plan.

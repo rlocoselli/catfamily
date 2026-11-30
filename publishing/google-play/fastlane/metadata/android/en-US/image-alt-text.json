@@ -1,0 +1,13 @@
+{
+  "icon": "CatFamily",
+  "featureGraphic": "Your cats’ diary, at your own pace.",
+  "screenshots": {
+    "01-home.jpg": "Home with cat profile and quick entries",
+    "02-care.jpg": "Today’s care with separate scheduled times",
+    "03-statistics.jpg": "Record statistics and weight history",
+    "04-calendar.jpg": "Daily care calendar",
+    "05-photos.jpg": "Library with a demonstration photo",
+    "06-reports.jpg": "Report period and PDF export controls",
+    "07-finances.jpg": "Finances with selected currency and budget"
+  }
+}

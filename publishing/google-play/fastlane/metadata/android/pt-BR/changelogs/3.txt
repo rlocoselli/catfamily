@@ -1,0 +1,1 @@
+Abertura com Miko, agenda com vários horários, histórico de cuidados, álbum, relatórios PDF e finanças por moeda. Dados locais e backups exportáveis. Lembretes dentro do app; sem notificações em segundo plano.

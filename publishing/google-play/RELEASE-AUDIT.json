@@ -1,0 +1,23 @@
+{
+  "package": "com.audela.catfamily",
+  "versionName": "0.8.0",
+  "versionCode": 3,
+  "minSdk": 24,
+  "targetSdk": 36,
+  "aab": "artifacts/catfamily-0.8.0-unsigned.aab",
+  "aabBytes": 4283972,
+  "aabSha256": "e42810aac6536a50fc6bfbfc9ab4793b850a1e4383287c814c5cb5e7567df5d3",
+  "signed": false,
+  "zipIntegrityPassed": true,
+  "nativeLibraries": [],
+  "releasePermissions": [
+    "package: com.audela.catfamily",
+    "uses-permission: name='android.permission.INTERNET'",
+    "permission: com.audela.catfamily.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "uses-permission: name='com.audela.catfamily.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'"
+  ],
+  "unusedNotificationPermissionsRemoved": true,
+  "nativeGoogleLoginEnabled": false,
+  "physicalDeviceValidated": false,
+  "noStoreUploadPerformed": true
+}

@@ -1,0 +1,22 @@
+Small moments of care become a story worth keeping. CatFamily brings your cats’ everyday routines into a welcoming diary with Miko, its friendly mascot, and records stored on your device.
+
+KEEP EVERYDAY CARE TOGETHER
+Create cat profiles and record food, water, litter care, grooming, behavior, weight, appointments and expenses. Add observations, photos and documents so you can find the details again when you need them.
+
+MAKE ROOM FOR YOUR ROUTINE
+Browse a daily, weekly or monthly calendar. Set up one-time or recurring tasks with multiple times for the same care routine. Record each occurrence as completed, partial or not completed, with an observation and the responsible person you enter. Keep veterinary prescription instructions as provided, without dose calculations or automatic catch-up actions.
+
+A HISTORY YOU CAN TAKE WITH YOU
+Explore charts and tables based on your entries. Prepare reports by cat, period and category, choose individual records and generate a PDF on your device. Photos, attachments and personal notes are included only when selected. Reports contain owner-provided records, not official veterinary documents.
+
+PHOTOS, DOCUMENTS AND EXPENSES
+Search the photo and document library. Group expenses by category, follow a monthly budget and explicitly record monthly expense-plan occurrences. EUR, BRL, USD, GBP, CHF and CAD have separate totals, with no automatic currency conversion.
+
+OFFLINE, WITHOUT A REQUIRED ACCOUNT
+The Android edition works locally. Export and restore JSON backups and export entries as CSV. Exported backups are not encrypted: keep them somewhere safe. This version has no ads or in-app purchases.
+
+Enjoy a gentle interface, dark mode and six languages: Brazilian Portuguese, French, English, Spanish, Italian and German.
+
+Reminders appear inside the app. This version does not send background notifications or automatically synchronize data between devices.
+
+CatFamily organizes information supplied by the person caring for a cat. It does not diagnose, prescribe or replace veterinary advice.

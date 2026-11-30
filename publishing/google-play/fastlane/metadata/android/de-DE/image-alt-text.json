@@ -1,0 +1,13 @@
+{
+  "icon": "CatFamily",
+  "featureGraphic": "Das Tagebuch deiner Katzen, in deinem Tempo.",
+  "screenshots": {
+    "01-home.jpg": "Startseite mit Katzenprofil und Schnelleinträgen",
+    "02-care.jpg": "Tagespflege mit getrennten Uhrzeiten",
+    "03-statistics.jpg": "Statistik der Einträge und Gewichtsverlauf",
+    "04-calendar.jpg": "Tageskalender der Pflege",
+    "05-photos.jpg": "Album mit einem Beispielfoto",
+    "06-reports.jpg": "Bericht mit Zeitraum und PDF-Export",
+    "07-finances.jpg": "Finanzen mit Währung und Budget"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "icon": "CatFamily",
+  "featureGraphic": "Le carnet de vos chats, à votre rythme.",
+  "screenshots": {
+    "01-home.jpg": "Accueil avec profil et saisie rapide",
+    "02-care.jpg": "Soins du jour avec horaires distincts",
+    "03-statistics.jpg": "Statistiques des entrées et suivi du poids",
+    "04-calendar.jpg": "Agenda quotidien des soins",
+    "05-photos.jpg": "Album avec une photo de démonstration",
+    "06-reports.jpg": "Rapport avec période et export PDF",
+    "07-finances.jpg": "Finances avec devise et budget"
+  }
+}

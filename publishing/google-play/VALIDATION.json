@@ -1,0 +1,82 @@
+{
+  "assetPackageValid": true,
+  "readyToPublish": false,
+  "validatedAt": "2026-11-30T15:20:52.762Z",
+  "checks": [
+    {
+      "locale": "pt-BR",
+      "titleCharacters": 27,
+      "shortCharacters": 74,
+      "fullCharacters": 2062,
+      "screenshots": 7,
+      "icon": "512x512 PNG RGBA",
+      "feature": "1024x500 JPEG",
+      "phone": "1080x1920 JPEG"
+    },
+    {
+      "locale": "en-US",
+      "titleCharacters": 25,
+      "shortCharacters": 72,
+      "fullCharacters": 2050,
+      "screenshots": 7,
+      "icon": "512x512 PNG RGBA",
+      "feature": "1024x500 JPEG",
+      "phone": "1080x1920 JPEG"
+    },
+    {
+      "locale": "fr-FR",
+      "titleCharacters": 29,
+      "shortCharacters": 74,
+      "fullCharacters": 2177,
+      "screenshots": 7,
+      "icon": "512x512 PNG RGBA",
+      "feature": "1024x500 JPEG",
+      "phone": "1080x1920 JPEG"
+    },
+    {
+      "locale": "es-ES",
+      "titleCharacters": 30,
+      "shortCharacters": 73,
+      "fullCharacters": 2026,
+      "screenshots": 7,
+      "icon": "512x512 PNG RGBA",
+      "feature": "1024x500 JPEG",
+      "phone": "1080x1920 JPEG"
+    },
+    {
+      "locale": "it-IT",
+      "titleCharacters": 27,
+      "shortCharacters": 62,
+      "fullCharacters": 1959,
+      "screenshots": 7,
+      "icon": "512x512 PNG RGBA",
+      "feature": "1024x500 JPEG",
+      "phone": "1080x1920 JPEG"
+    },
+    {
+      "locale": "de-DE",
+      "titleCharacters": 25,
+      "shortCharacters": 76,
+      "fullCharacters": 2136,
+      "screenshots": 7,
+      "icon": "512x512 PNG RGBA",
+      "feature": "1024x500 JPEG",
+      "phone": "1080x1920 JPEG"
+    }
+  ],
+  "files": 115,
+  "bytes": 20213884,
+  "sourceCapture": "Actual UI, browser candidate screenshots; synthetic fixtures",
+  "remaining": [
+    "Confirm legal publisher and support email",
+    "Finalize and host privacy policy and provide in-app access",
+    "Review Data safety against exact signed binary",
+    "Sign release AAB with owner-controlled upload key",
+    "Validate actual Android device and store test track"
+  ],
+  "googleWebLogin": {
+    "domain": "https://catfamily.audeladedonnees.fr",
+    "clientIdConfigured": false,
+    "nativeGoogleLoginIncluded": false
+  }
+}

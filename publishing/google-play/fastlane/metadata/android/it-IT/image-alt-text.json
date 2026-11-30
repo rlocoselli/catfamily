@@ -1,0 +1,13 @@
+{
+  "icon": "CatFamily",
+  "featureGraphic": "Il diario dei tuoi gatti, al tuo ritmo.",
+  "screenshots": {
+    "01-home.jpg": "Home con profilo e inserimento rapido",
+    "02-care.jpg": "Cure del giorno con orari distinti",
+    "03-statistics.jpg": "Statistiche dei dati e andamento del peso",
+    "04-calendar.jpg": "Agenda giornaliera delle cure",
+    "05-photos.jpg": "Album con una foto dimostrativa",
+    "06-reports.jpg": "Report con periodo ed esportazione PDF",
+    "07-finances.jpg": "Finanze con valuta e budget"
+  }
+}

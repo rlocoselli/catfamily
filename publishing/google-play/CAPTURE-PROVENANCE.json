@@ -1,0 +1,117 @@
+{
+  "appId": "com.audela.catfamily",
+  "appVersion": "0.8.0",
+  "capturedAt": "2026-11-30T14:53:24.293Z",
+  "physicalDeviceValidated": false,
+  "locales": [
+    {
+      "locale": "pt-BR",
+      "appLanguage": "pt-BR",
+      "screenshots": [
+        "01-home.jpg",
+        "02-care.jpg",
+        "03-statistics.jpg",
+        "04-calendar.jpg",
+        "05-photos.jpg",
+        "06-reports.jpg",
+        "07-finances.jpg"
+      ],
+      "capture": "Actual application UI in Chromium at 360x640 CSS px / DPR 3; not physical Android captures",
+      "fictionalData": true,
+      "syntheticPetPhoto": true,
+      "noUiMockups": true
+    },
+    {
+      "locale": "en-US",
+      "appLanguage": "en",
+      "screenshots": [
+        "01-home.jpg",
+        "02-care.jpg",
+        "03-statistics.jpg",
+        "04-calendar.jpg",
+        "05-photos.jpg",
+        "06-reports.jpg",
+        "07-finances.jpg"
+      ],
+      "capture": "Actual application UI in Chromium at 360x640 CSS px / DPR 3; not physical Android captures",
+      "fictionalData": true,
+      "syntheticPetPhoto": true,
+      "noUiMockups": true
+    },
+    {
+      "locale": "fr-FR",
+      "appLanguage": "fr",
+      "screenshots": [
+        "01-home.jpg",
+        "02-care.jpg",
+        "03-statistics.jpg",
+        "04-calendar.jpg",
+        "05-photos.jpg",
+        "06-reports.jpg",
+        "07-finances.jpg"
+      ],
+      "capture": "Actual application UI in Chromium at 360x640 CSS px / DPR 3; not physical Android captures",
+      "fictionalData": true,
+      "syntheticPetPhoto": true,
+      "noUiMockups": true
+    },
+    {
+      "locale": "es-ES",
+      "appLanguage": "es",
+      "screenshots": [
+        "01-home.jpg",
+        "02-care.jpg",
+        "03-statistics.jpg",
+        "04-calendar.jpg",
+        "05-photos.jpg",
+        "06-reports.jpg",
+        "07-finances.jpg"
+      ],
+      "capture": "Actual application UI in Chromium at 360x640 CSS px / DPR 3; not physical Android captures",
+      "fictionalData": true,
+      "syntheticPetPhoto": true,
+      "noUiMockups": true
+    },
+    {
+      "locale": "it-IT",
+      "appLanguage": "it",
+      "screenshots": [
+        "01-home.jpg",
+        "02-care.jpg",
+        "03-statistics.jpg",
+        "04-calendar.jpg",
+        "05-photos.jpg",
+        "06-reports.jpg",
+        "07-finances.jpg"
+      ],
+      "capture": "Actual application UI in Chromium at 360x640 CSS px / DPR 3; not physical Android captures",
+      "fictionalData": true,
+      "syntheticPetPhoto": true,
+      "noUiMockups": true
+    },
+    {
+      "locale": "de-DE",
+      "appLanguage": "de",
+      "screenshots": [
+        "01-home.jpg",
+        "02-care.jpg",
+        "03-statistics.jpg",
+        "04-calendar.jpg",
+        "05-photos.jpg",
+        "06-reports.jpg",
+        "07-finances.jpg"
+      ],
+      "capture": "Actual application UI in Chromium at 360x640 CSS px / DPR 3; not physical Android captures",
+      "fictionalData": true,
+      "syntheticPetPhoto": true,
+      "noUiMockups": true
+    }
+  ],
+  "baseCommit": "bebbdaf81b2ea30bffa41037ef4da61a985461cd",
+  "workingTreeCapture": true,
+  "sourceFiles": {
+    "apps/web/src/app.js": "6de124a0ab9142a66dd14dcf4098cf233cebe5659cced8409b6623a6fad1030a",
+    "apps/web/src/style.css": "866d6e2948d29f4165ec6ea2c0b3860c93554105456eac2ec682005884bc4f3f",
+    "packages/i18n/messages.js": "1478798c24d5088aad834e8e948aa44a47898f1965aa52aad31eb0fcf092ea59"
+  }
+}
