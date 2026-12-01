@@ -14,6 +14,8 @@ try{
  await mkdir('test-results',{recursive:true});await page.screenshot({path:'test-results/mobile-welcome.png',fullPage:true});
  await page.getByRole('button',{name:'Cadastrar gato',exact:true}).click();await page.locator('[name=name]').fill('Miko');await page.locator('[name=breed]').fill('Europeu');await page.getByRole('button',{name:'Salvar',exact:true}).click();await page.locator('dialog').waitFor({state:'hidden'});
  await page.getByRole('heading',{name:'Miko',exact:true}).waitFor();
+ await page.locator('.local-insights [data-insight=start]').waitFor();await page.locator('.local-insights summary').first().click();await page.locator('.local-insights details[open]').getByText('Nenhum registro até agora',{exact:false}).waitFor();
+ await page.getByRole('button',{name:'Contar sobre o dia',exact:true}).click();await page.locator('#nav button').nth(0).click();
  await page.getByRole('button',{name:'Peso',exact:true}).click();await page.locator('[name=title]').fill('Pesagem');await page.locator('[name=value]').fill('4.2');await page.getByRole('button',{name:'Salvar',exact:true}).click();await page.locator('dialog').waitFor({state:'hidden'});
  await page.getByText('4,2 kg',{exact:true}).waitFor();
  // Suggested labels never copy quantities, notes or prescriptions and never save without confirmation.
@@ -45,6 +47,9 @@ try{
  const waterRecords=await page.evaluate(async()=>{const {load}=await import('/packages/database/repository.js');return (await load()).records.filter(r=>r.type==='water');});
  assert.equal(waterRecords.length,3);assert.equal(waterRecords.filter(r=>r.value===null).length,2);assert.equal(waterRecords.find(r=>r.value!==null).value,37.5);
  console.log('PASS guided measured/unknown/fresh water, explicit review, custom amount, back navigation and null persistence');
+ await page.locator('.local-insights').screenshot({path:'test-results/local-insights-mobile.png'});
+ await page.locator('.local-insights [data-insight=history] button').click();await page.locator('.report-document').waitFor();await page.locator('#nav button').nth(0).click();
+ console.log('PASS explained local hints and working report action without automatic writes');
  await page.getByRole('button',{name:'Nova tarefa'}).click();await page.locator('[name=title]').fill('Cuidados prescritos');await page.locator('[name=kind]').selectOption('medication');await page.locator('[name=notes]').fill('Conforme prescrição');await page.getByRole('button',{name:'Salvar',exact:true}).click();await page.locator('dialog').waitFor({state:'hidden'});
  await page.getByRole('button',{name:'Concluir',exact:true}).click();await page.locator('#save').click();await page.locator('dialog').waitFor({state:'hidden'});await page.getByText('✓ Concluído',{exact:true}).waitFor();await page.reload();await page.getByText('✓ Concluído',{exact:true}).waitFor();console.log('PASS create, weight, administration and restart');
  await page.screenshot({path:'test-results/mobile-dashboard.png',fullPage:true});
@@ -58,7 +63,7 @@ try{
  for(const lang of ['pt-BR','fr','en','es','it','de']){
   await page.setViewportSize({width:360,height:780});await page.locator('#lang').selectOption(lang);await page.waitForFunction(l=>document.documentElement.lang===l,lang);
   for(let nav=0;nav<5;nav++){await page.locator('#nav button').nth(nav).click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`Locale overflow ${lang} screen ${nav}`);}
-  await page.locator('#nav button').nth(0).click();await page.locator('.quick-button').first().click();
+  await page.locator('#nav button').nth(0).click();assert(await page.locator('.local-insights article').count()>0);await page.locator('.local-insights summary').first().click();assert(await page.locator('.local-insights details[open]').count()>0);await page.locator('.quick-button').first().click();
   if(lang==='pt-BR')await page.screenshot({path:'test-results/easy-input-mobile.png'});
   assert(await page.locator('.suggestion-chip').count()>0);await page.locator('.suggestion-chip').first().click();
   assert(await page.locator('[name=title]').inputValue());
@@ -83,5 +88,5 @@ try{
  await page.locator('#nav button').nth(4).click();const downloadPromise=page.waitForEvent('download');await page.getByRole('button',{name:'Exportar backup JSON'}).click();const download=await downloadPromise;await download.saveAs('test-results/backup.json');
  await page.locator('input[type=file]').setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from('{"version":0}')});await page.locator('#toast').filter({hasText:'Não foi possível concluir'}).waitFor();
  await page.locator('input[type=file]').setInputFiles('test-results/backup.json');await page.locator('#toast').filter({hasText:'Salvo'}).waitFor();console.log('PASS backup export, invalid rejection and valid restore');
- await page.evaluate(()=>navigator.serviceWorker.ready);if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();await page.waitForFunction(()=>navigator.serviceWorker.controller!==null);await context.setOffline(true);await page.reload();await page.getByRole('heading',{name:'Miko',exact:true}).waitFor();await page.getByText('4,2 kg',{exact:true}).waitFor();assert(await page.locator('.mascot').evaluate(i=>i.complete&&i.naturalWidth>0));await page.locator('.quick-button').nth(1).click();assert(await page.locator('.quiz-choice img').evaluateAll(imgs=>imgs.every(i=>i.complete&&i.naturalWidth>0)));await page.locator('#cancel').click();console.log('PASS offline reload, persisted records, cached mascot and water quiz illustrations');assert.deepEqual(errors,[]);await context.setOffline(false);await context.close();
+ await page.evaluate(()=>navigator.serviceWorker.ready);if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();await page.waitForFunction(()=>navigator.serviceWorker.controller!==null);await context.setOffline(true);await page.reload();await page.getByRole('heading',{name:'Miko',exact:true}).waitFor();await page.getByText('4,2 kg',{exact:true}).waitFor();assert(await page.locator('.mascot').evaluate(i=>i.complete&&i.naturalWidth>0));await page.locator('.quick-button').nth(1).click();assert(await page.locator('.quiz-choice img').evaluateAll(imgs=>imgs.every(i=>i.complete&&i.naturalWidth>0)));await page.locator('#cancel').click();assert(await page.locator('.local-insights article').count()>0);console.log('PASS offline reload, persisted records, cached mascot, local insights and water quiz illustrations');assert.deepEqual(errors,[]);await context.setOffline(false);await context.close();
 }finally{if(browser)await browser.close();server.kill();}

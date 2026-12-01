@@ -1,6 +1,7 @@
 # Changelog
 
 ## Next web update — 2026-12-01
+- Added Miko’s explainable offline tips: deterministic per-cat rules for upcoming appointments, unrecorded scheduled occurrences, unknown water measurements, weight-history charts and diary/report entry points. No AI/API calls, inferred consumption, diagnostic scores or medication catch-up advice.
 - Added a playful illustrated water questionnaire: measured consumption, observed drinking without measurement or refreshed bowl. Editable ml shortcuts/custom amount, back navigation and explicit review/save. Unknown/unmeasured amounts remain null. Original lightweight SVG illustrations and Miko work offline in six locales.
 - Added touch-friendly title suggestions for records and care tasks, using local history scoped to the selected cat and category plus translated everyday labels. Suggestions remain editable and require explicit save.
 - New measurements start empty; changing record type clears the quantity to prevent carrying a value between units. Existing record values remain intact on ordinary edit.

@@ -90,3 +90,8 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Delivered a mobile question/answer flow with original bowl illustrations, Miko, measured/observed/refreshed choices, custom quantities and explicit review.
 - No hydration targets or clinical interpretation; water renewal/unknown observations do not become numeric consumption. Existing records/editors and exports remain accessible.
 - Other diary categories retain the direct editor; native artifacts/store captures remain pending rebuild for these web updates.
+
+## Local history tips — 2026-12-01
+- Delivered a read-only deterministic rules engine and six-language home panel, up to three prioritized hints with evidence and real actions.
+- Appointment preparation, status review, unknown-water observations and weight chart/report organization; no health assessment, token costs, model service or new data upload.
+- Native device build and store assets still require regeneration for web updates.
