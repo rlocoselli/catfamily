@@ -71,3 +71,7 @@ Para compilar e entender as limitações do APK, consulte [docs/ANDROID.md](docs
 Login Google opcional na web/API: veja [docs/GOOGLE-LOGIN.md](docs/GOOGLE-LOGIN.md). O domínio informado é https://catfamily.audeladedonnees.fr; a ativação aguarda um Client ID do publicador. O APK local não oferece login Google nativo.
 
 O pacote [publishing/google-play/README.md](publishing/google-play/README.md) reúne textos, ícones, banners, capturas candidatas, fontes, política em rascunho e etapas do titular. O ZIP local inclui um AAB não assinado; binários não são versionados no Git. Não é uma publicação automática ou uma declaração de aprovação da loja.
+
+## Privacidade e proteção de dados
+
+Política em seis idiomas acessível por Perfil e pelos diálogos do aplicativo, também em HTML estático sem login/JavaScript. [Minuta pt-BR](docs/legal/PRIVACY-pt-BR.md), [inventário e atendimento LGPD/RGPD](docs/legal/DATA-PROTECTION-OPERATIONS.md) e [identificação/pendências](docs/legal/publisher.json). Regerar páginas com `npm run build:privacy`; validar com `npm run test:privacy`. Contato informado: admin@audeladedonnees.fr, Grenoble/França; hospedagem declarada na Europa. Razão social/endereço completo, operador/países, bases e retenção precisam de aprovação operacional. Não há certificação de conformidade nem deploy automático.

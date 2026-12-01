@@ -1,7 +1,7 @@
 {
   "developerBrand": "AUDELA Apps",
-  "legalPublisherName": null,
-  "supportEmail": null,
+  "legalPublisherName": "audeladedonnees.fr",
+  "supportEmail": "admin@audeladedonnees.fr",
   "website": "https://catfamily.audeladedonnees.fr",
   "publicPrivacyPolicyUrl": null,
   "googleWebClientId": null,
@@ -10,6 +10,11 @@
   "androidVersionCode": 3,
   "defaultListingLanguage": "pt-BR",
   "storeCategorySuggestion": "LIFESTYLE",
-  "publicationStatus": "Prepared assets; owner fields, privacy publication/in-app access, signing and device QA remain",
-  "signedReleaseUploaded": false
+  "publicationStatus": "Privacy draft added in six locales; identity/address, hosting/retention, review, deployment, signing and device QA remain",
+  "signedReleaseUploaded": false,
+  "registeredLegalNameConfirmed": false,
+  "publisherCity": "Grenoble",
+  "publisherCountry": "France",
+  "hostingRegionDeclared": "Europe",
+  "plannedPrivacyPolicyUrl": "https://catfamily.audeladedonnees.fr/apps/web/privacy.html"
 }

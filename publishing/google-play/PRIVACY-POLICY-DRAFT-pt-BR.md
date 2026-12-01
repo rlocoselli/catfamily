@@ -1,12 +1,14 @@
+> Minuta histórica Android local 0.8.0. Consulte docs/legal/PRIVACY-pt-BR.md e os novos HTML no app; acesso nativo à política exige reconstruir o binário. Identificação completa e operação online em revisão.
+
 # Política de Privacidade — CatFamily para Android
 
 RASCUNHO PARA REVISÃO DO PUBLICADOR. Preencha os dados entre colchetes e publique em uma URL HTTPS pública antes de usar na Google Play. Esta política descreve somente a versão Android local 0.8.0, não o site com contas e backup PostgreSQL.
 
-Atualizada em: 30 de novembro de 2026.
+Atualizada em: 1 de dezembro de 2026.
 
 ## Quem oferece o aplicativo
 
-CatFamily é um aplicativo da marca AUDELA Apps, oferecido por [NOME LEGAL DO PUBLICADOR]. Para dúvidas sobre privacidade, use [EMAIL DE SUPORTE/PRIVACIDADE]. Site: https://catfamily.audeladedonnees.fr.
+CatFamily é um aplicativo da marca AUDELA Apps, oferecido por audeladedonnees.fr (nome informado; razão social registrada a confirmar). Para dúvidas sobre privacidade, use admin@audeladedonnees.fr. Site: https://catfamily.audeladedonnees.fr.
 
 ## Informações que você escolhe guardar
 

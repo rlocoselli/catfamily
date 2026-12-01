@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:20:52.761Z",
+  "generatedAt": "2026-12-01T12:10:16.001Z",
   "files": [
     {
       "path": "artifacts/catfamily-0.8.0-unsigned.aab",
@@ -513,18 +513,18 @@
     },
     {
       "path": "OWNER-INPUTS.json",
-      "bytes": 543,
-      "sha256": "c9055e8cce18fb21dc3a7649a6a97edf10f44c868b88f9e2499cb18ea623d1ef"
+      "bytes": 840,
+      "sha256": "face4632bb41bc9719731be28d9f5accb1ff3f5e86f67196ac3901afcf24e52a"
     },
     {
       "path": "PRIVACY-POLICY-DRAFT-en-US.md",
-      "bytes": 3772,
-      "sha256": "0af635af23692dd5b993b4757ec0b7467b20fda9c52a598a3e0c7db3c626181b"
+      "bytes": 4020,
+      "sha256": "887543a9324f727bb4eeab1b6a0e9b23c72905fc7a383cc7f58df163d13bd362"
     },
     {
       "path": "PRIVACY-POLICY-DRAFT-pt-BR.md",
-      "bytes": 4602,
-      "sha256": "fd7b48419f85b8290d58e7c0343640d8930a06c60648d7834021c3f2c7b41230"
+      "bytes": 4860,
+      "sha256": "7fc8acd4ae6c17fe7a5f9ec924776c6ef653e17152562c8868f60338463e56f0"
     },
     {
       "path": "PUBLISHING-CHECKLIST.md",

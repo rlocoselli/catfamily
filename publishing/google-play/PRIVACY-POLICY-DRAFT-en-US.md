@@ -1,12 +1,14 @@
+> Historical local Android 0.8.0 draft. See docs/legal/PRIVACY-en.md and new in-app HTML notices; native policy access requires rebuilding the binary. Full identity and online operations remain under review.
+
 # Privacy Policy — CatFamily for Android
 
 PUBLISHER REVIEW DRAFT. Replace bracketed fields and publish on a public HTTPS page before using this policy in Google Play. This policy covers the local Android edition 0.8.0 only, not the website with accounts and PostgreSQL backups.
 
-Updated: November 30, 2026.
+Updated: December 1, 2026.
 
 ## Publisher and contact
 
-CatFamily is an AUDELA Apps product offered by [LEGAL PUBLISHER NAME]. Privacy/support contact: [PUBLIC SUPPORT/PRIVACY EMAIL]. Website: https://catfamily.audeladedonnees.fr.
+CatFamily is an AUDELA Apps product offered by audeladedonnees.fr (provided name; registered legal name to confirm). Privacy/support contact: admin@audeladedonnees.fr. Website: https://catfamily.audeladedonnees.fr.
 
 ## Information you choose to keep
 

@@ -21,6 +21,9 @@ jobs:
       - run: npm run test:splash
         env:
           CATFAMILY_WEB_ROOT: dist
+      - run: npm run test:privacy
+        env:
+          CATFAMILY_WEB_ROOT: dist
       - run: npm run test:mobile
         env:
           CATFAMILY_WEB_ROOT: dist

@@ -24,7 +24,9 @@
     "test:family": "node tests/family_browser.mjs",
     "test:splash": "node tests/splash_smoke.mjs",
     "check:publishing": "node tools/validate-publishing.mjs",
-    "assets:publishing": "node tools/publishing-assets.mjs"
+    "assets:publishing": "node tools/publishing-assets.mjs",
+    "test:privacy": "node tests/privacy_browser.mjs",
+    "build:privacy": "python3 tools/build-privacy.py"
   },
   "devDependencies": {
     "@capacitor/cli": "8.6.3",

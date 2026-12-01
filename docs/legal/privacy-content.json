@@ -1,0 +1,302 @@
+{
+  "pt-BR": [
+    {
+      "title": "Responsável e contato",
+      "text": "Responsável informado pelo publicador: audeladedonnees.fr, Grenoble, França. Privacidade e direitos: admin@audeladedonnees.fr. Site: https://catfamily.audeladedonnees.fr. A razão social registrada e o endereço profissional completo ainda precisam de confirmação. AUDELA Apps é a marca apresentada pelo CatFamily."
+    },
+    {
+      "title": "Uso sem conta e dados locais",
+      "text": "Você pode usar o diário sem login. Perfis de gatos, observações, cuidados, instruções veterinárias, despesas, fotos, documentos e contatos inseridos por você ficam no navegador ou aparelho. Esses registros podem conter dados de pessoas, como nomes, emails e telefones. Evite inserir dados pessoais desnecessários ou informações de saúde humana. O armazenamento local não é automaticamente acessível ao publicador."
+    },
+    {
+      "title": "Recursos online opcionais",
+      "text": "Na edição web com API ativa, criar uma conta envia email e senha ao servidor; a senha é armazenada como hash, com identificadores de conta e hashes de sessão/recuperação. O backup só envia o diário após ativação explícita e pode incluir fotos e documentos. Desativá-lo interrompe novos envios, mas não apaga versões já guardadas. Não é sincronização automática entre aparelhos. O Android atual é local e não oferece contas online."
+    },
+    {
+      "title": "Família, destinatários e compartilhamento",
+      "text": "Quadros familiares online são cópias publicadas por ação explícita: incluem cuidados selecionados, instruções e confirmações, com email do autor, membros, papéis e convites. Não incluem automaticamente finanças, fotos, documentos ou contatos privados. Membros autorizados podem ver a cópia; revogar acesso não desfaz o que já foi visto ou exportado. Arquivos exportados ou compartilhados vão ao destino escolhido por você e passam a seguir também as regras desse destinatário."
+    },
+    {
+      "title": "Google e outros serviços",
+      "text": "O login Google web permanece desativado sem configuração do publicador. Quando ativado e solicitado por você, carrega recursos do Google, verifica o identificador e email e cria a sessão do CatFamily; o Google pode receber dados técnicos dessa interação conforme sua própria política. Não acessa Drive, Calendar ou seus arquivos Google. O identificador e email podem ser guardados; tokens de acesso/refresh Google não são armazenados. A edição Android atual não tem login Google."
+    },
+    {
+      "title": "Cookies, armazenamento e registros técnicos",
+      "text": "IndexedDB guarda o diário e preferências; o service worker guarda arquivos para uso offline. Quando há login web, o cookie catfamily_session dura até 7 dias; o desafio Google usa catfamily_google por até 5 minutos. São mecanismos de funcionamento, não publicidade. Ao acessar o site/API, a infraestrutura recebe IP, horário e dados técnicos; o Nginx registra acessos, que podem conter URL e IP. Provedor e prazo de retenção desses logs ainda precisam ser documentados."
+    },
+    {
+      "title": "Finalidades e bases legais",
+      "text": "As finalidades são fornecer os recursos que você solicitar, autenticar contas opcionais, guardar backups ativados, viabilizar compartilhamento escolhido e proteger o serviço. Para a edição online, a revisão jurídica deve confirmar execução do serviço/contrato para funcionalidades solicitadas, interesse legítimo avaliado para segurança e consentimento quando exigido. Ativar uma função opcional não equivale a consentir com qualquer uso. LGPD, RGPD e a lei francesa Informatique et Libertés se aplicam conforme seu âmbito; esta minuta não certifica conformidade."
+    },
+    {
+      "title": "Hospedagem e transferências",
+      "text": "O publicador informou que os dados hospedados ficam na Europa. O provedor, os países específicos, suboperadores e garantias contratuais ainda precisam ser confirmados. Isso não permite afirmar que todo destinatário externo esteja no Espaço Econômico Europeu. Google e aplicativos escolhidos para compartilhar arquivos podem ter operações internacionais. Antes de ativar tais serviços, o responsável deve identificar destinos e mecanismos de transferência aplicáveis."
+    },
+    {
+      "title": "Retenção e exclusão",
+      "text": "Dados locais ficam até você excluí-los ou limpar o armazenamento do navegador/aplicativo; arquivar um gato preserva o histórico. Sair da conta não apaga os espaços locais. Exportações e cópias compartilhadas precisam ser removidas em seus destinos. No servidor, não há expurgo automático de versões de backup nem exclusão de conta por botão implementados. Desativar backup ou revogar um membro não apaga todo o histórico remoto. Solicite análise de exclusão por email; prazos de retenção e remoção das cópias de infraestrutura ainda precisam ser definidos."
+    },
+    {
+      "title": "Seus direitos e como exercê-los",
+      "text": "Conforme a legislação aplicável, você pode pedir confirmação e acesso, correção, cópia/portabilidade, exclusão, limitação ou bloqueio, informação sobre compartilhamento, oposição e retirada de consentimento, observadas as exceções legais. Use admin@audeladedonnees.fr, informe o direito solicitado e o email da conta se houver. Não envie senha nem código de recuperação. A verificação de identidade deve ser proporcional. Você pode recorrer à CNIL na França e, quando a LGPD se aplicar, à ANPD. O publicador deve responder dentro dos prazos legais aplicáveis."
+    },
+    {
+      "title": "Segurança, arquivos e permissões",
+      "text": "O CatFamily usa validação e isolamento de contas; sessões do servidor têm cookies HttpOnly/SameSite e Secure na configuração de produção. Isso não significa criptografia ponta a ponta: registros locais, snapshots e exportações não têm criptografia própria do app. Proteja o aparelho e destinatários. Imagens selecionadas são regravadas, mas PDFs e arquivos restaurados podem conter metadados. O Android atual não pede localização, microfone ou contatos e mantém notificações nativas desativadas. A configuração real do servidor e do sistema operacional também importa."
+    },
+    {
+      "title": "Dicas locais, publicidade e público",
+      "text": "As dicas do Miko usam regras locais e contagens do diário, sem API de IA ou treinamento com seus registros. Não diagnosticam, prescrevem ou tomam decisões jurídicas sobre pessoas. A versão atual não tem publicidade ou analytics de uso configurado pelo CatFamily e não vende registros. O produto é destinado a responsáveis por gatos, não especificamente a crianças. Não solicitamos deliberadamente dados pessoais de crianças; se forem inseridos indevidamente, contate o responsável."
+    }
+  ],
+  "fr": [
+    {
+      "title": "Responsable et contact",
+      "text": "Responsable indiqué par l’éditeur : audeladedonnees.fr, Grenoble, France. Confidentialité et droits : admin@audeladedonnees.fr. Site : https://catfamily.audeladedonnees.fr. La dénomination sociale enregistrée et l’adresse professionnelle complète restent à confirmer. AUDELA Apps est la marque affichée par CatFamily."
+    },
+    {
+      "title": "Utilisation sans compte et données locales",
+      "text": "Le journal est utilisable sans connexion. Profils de chats, observations, soins, instructions vétérinaires, dépenses, photos, documents et contacts saisis restent dans le navigateur ou l’appareil. Ces éléments peuvent contenir des données humaines comme noms, emails et téléphones. Évitez les données personnelles inutiles et les données de santé humaine. L’éditeur n’accède pas automatiquement au stockage local."
+    },
+    {
+      "title": "Fonctions en ligne facultatives",
+      "text": "Sur le web avec API active, créer un compte transmet email et mot de passe au serveur ; le mot de passe est conservé sous forme de hachage, avec identifiants de compte et hachages de session/récupération. La sauvegarde envoie le journal seulement après activation explicite et peut inclure photos et documents. La désactiver arrête les nouveaux envois sans supprimer les anciennes versions. Ce n’est pas une synchronisation automatique entre appareils. L’Android actuel reste local sans compte en ligne."
+    },
+    {
+      "title": "Famille, destinataires et partage",
+      "text": "Les tableaux familiaux en ligne sont des copies publiées par action explicite : soins sélectionnés, instructions et confirmations, email de l’auteur, membres, rôles et invitations. Ils n’incluent pas automatiquement finances, photos, documents ou contacts privés. Les membres autorisés voient la copie ; révoquer l’accès n’annule pas ce qui a été vu ou exporté. Les fichiers exportés ou partagés vont à la destination choisie et relèvent aussi des règles du destinataire."
+    },
+    {
+      "title": "Google et autres services",
+      "text": "La connexion Google web reste désactivée sans configuration de l’éditeur. Une fois activée et demandée, elle charge des ressources Google, vérifie identifiant et email puis crée une session CatFamily ; Google peut recevoir des données techniques selon sa politique. Aucun accès à Drive, Calendar ou vos fichiers Google. Identifiant et email peuvent être conservés ; aucun jeton d’accès/refresh Google n’est stocké. L’Android actuel n’a pas de connexion Google."
+    },
+    {
+      "title": "Cookies, stockage et journaux techniques",
+      "text": "IndexedDB conserve journal et préférences ; le service worker met les fichiers hors ligne en cache. En cas de connexion web, catfamily_session dure jusqu’à 7 jours ; le défi Google utilise catfamily_google pendant 5 minutes au maximum. Ces mécanismes servent au fonctionnement, pas à la publicité. Le site/API reçoit IP, heure et données techniques ; Nginx journalise des accès pouvant inclure URL et IP. Fournisseur et durée des journaux restent à documenter."
+    },
+    {
+      "title": "Finalités et bases légales",
+      "text": "Les finalités sont de fournir les fonctions demandées, authentifier les comptes facultatifs, conserver les sauvegardes activées, permettre le partage choisi et protéger le service. Pour l’édition en ligne, la revue juridique doit confirmer l’exécution du service/contrat, l’intérêt légitime évalué pour la sécurité et le consentement lorsqu’il est requis. Activer une option n’autorise pas tous les usages. RGPD, loi Informatique et Libertés et LGPD s’appliquent selon leur champ ; ce projet ne certifie pas la conformité."
+    },
+    {
+      "title": "Hébergement et transferts",
+      "text": "L’éditeur indique que les données hébergées se trouvent en Europe. Le fournisseur, les pays précis, sous-traitants ultérieurs et garanties contractuelles restent à confirmer. Cela ne garantit pas que tous les destinataires externes soient dans l’Espace économique européen. Google et les applications choisies pour partager peuvent avoir des opérations internationales. Avant activation, le responsable doit identifier destinations et mécanismes de transfert applicables."
+    },
+    {
+      "title": "Conservation et suppression",
+      "text": "Les données locales restent jusqu’à suppression ou effacement du stockage du navigateur/application ; archiver un chat conserve l’historique. La déconnexion ne supprime pas les espaces locaux. Les exports et copies partagées doivent être supprimés à destination. Le serveur n’a pas de purge automatique des versions ni de bouton de suppression de compte implémentés. Désactiver la sauvegarde ou révoquer un membre n’efface pas tout l’historique distant. Demandez un examen de suppression par email ; durées et suppression des copies d’infrastructure restent à définir."
+    },
+    {
+      "title": "Vos droits et leur exercice",
+      "text": "Selon le droit applicable, vous pouvez demander confirmation et accès, rectification, copie/portabilité, effacement, limitation ou blocage, information sur le partage, opposition et retrait du consentement, sous réserve des exceptions légales. Écrivez à admin@audeladedonnees.fr en précisant le droit et l’email du compte le cas échéant. N’envoyez ni mot de passe ni code de récupération. La vérification d’identité doit être proportionnée. Vous pouvez saisir la CNIL et, lorsque la LGPD s’applique, l’ANPD. L’éditeur doit répondre dans les délais légaux applicables."
+    },
+    {
+      "title": "Sécurité, fichiers et autorisations",
+      "text": "CatFamily valide les données et isole les comptes ; les sessions serveur utilisent des cookies HttpOnly/SameSite et Secure en configuration de production. Ce n’est pas un chiffrement de bout en bout : données locales, snapshots et exports n’ont pas de chiffrement propre à l’app. Protégez appareil et destinataires. Les images sélectionnées sont réencodées ; PDF et fichiers restaurés peuvent conserver des métadonnées. L’Android actuel ne demande ni localisation, microphone ni contacts et garde les notifications natives désactivées. La configuration réelle du serveur et du système compte également."
+    },
+    {
+      "title": "Astuces locales, publicité et public",
+      "text": "Les astuces de Miko utilisent des règles locales et des comptages, sans API IA ni entraînement avec vos données. Elles ne diagnostiquent, ne prescrivent et ne prennent pas de décisions juridiques sur les personnes. La version actuelle n’a ni publicité ni analytics d’usage configurés par CatFamily et ne vend pas les entrées. Le produit vise les responsables de chats, pas spécifiquement les enfants. Nous ne sollicitons pas délibérément leurs données ; contactez le responsable en cas de saisie inappropriée."
+    }
+  ],
+  "en": [
+    {
+      "title": "Controller and contact",
+      "text": "Publisher-provided controller: audeladedonnees.fr, Grenoble, France. Privacy and rights: admin@audeladedonnees.fr. Website: https://catfamily.audeladedonnees.fr. The registered legal name and full professional address still require confirmation. AUDELA Apps is the brand displayed by CatFamily."
+    },
+    {
+      "title": "Account-free use and local data",
+      "text": "The diary works without signing in. Cat profiles, observations, care, veterinary instructions, expenses, photos, documents and contacts you enter stay in your browser or device. These entries may contain people’s names, emails and phone numbers. Avoid unnecessary personal data and human health information. The publisher does not automatically have access to local storage."
+    },
+    {
+      "title": "Optional online features",
+      "text": "On the web with an active API, creating an account sends email and password to the server; passwords are stored as hashes, alongside account identifiers and session/recovery hashes. Backup uploads the diary only after explicit activation and may include photos and documents. Disabling it stops new uploads without deleting older snapshots. This is not automatic cross-device synchronization. The current Android edition is local and has no online accounts."
+    },
+    {
+      "title": "Family, recipients and sharing",
+      "text": "Online family boards are copies published through an explicit action: selected care, instructions and confirmations, author email, members, roles and invitations. They do not automatically include finances, photos, documents or private contacts. Authorized members can view the copy; revocation cannot undo prior viewing or exports. Exported or shared files go to your chosen destination and are also subject to that recipient’s rules."
+    },
+    {
+      "title": "Google and other services",
+      "text": "Web Google sign-in stays disabled without publisher configuration. Once enabled and requested by you, it loads Google resources, verifies identifier and email and creates a CatFamily session; Google may receive technical interaction data under its own policy. It does not access Drive, Calendar or your Google files. Identifier and email may be retained; Google access/refresh tokens are not stored. Current Android has no Google sign-in."
+    },
+    {
+      "title": "Cookies, storage and technical logs",
+      "text": "IndexedDB stores the diary and preferences; the service worker caches offline files. Web login uses catfamily_session for up to 7 days; the Google challenge uses catfamily_google for up to 5 minutes. These support functionality, not advertising. Website/API infrastructure receives IP, time and technical information; Nginx logs requests which may include URL and IP. The provider and log retention period still need documentation."
+    },
+    {
+      "title": "Purposes and legal bases",
+      "text": "Purposes are providing requested features, authenticating optional accounts, storing enabled backups, supporting chosen sharing and protecting the service. For online use, legal review must confirm service/contract performance for requested functions, assessed legitimate interests for security and consent where required. Enabling an optional feature does not authorize every use. GDPR, French Informatique et Libertés and LGPD apply within their respective scope; this draft does not certify compliance."
+    },
+    {
+      "title": "Hosting and transfers",
+      "text": "The publisher states hosted data is in Europe. The provider, specific countries, subprocessors and contractual safeguards still require confirmation. This does not establish that every external recipient is in the European Economic Area. Google and chosen sharing apps may operate internationally. Before activation, the controller must identify destinations and applicable transfer mechanisms."
+    },
+    {
+      "title": "Retention and deletion",
+      "text": "Local data remains until you delete it or clear browser/app storage; archiving a cat preserves history. Signing out does not erase local workspaces. Exports and shared copies must be removed at their destinations. The server has no implemented automatic snapshot purge or account-deletion button. Disabling backup or revoking a member does not erase all remote history. Request a deletion review by email; retention periods and removal of infrastructure copies still need definition."
+    },
+    {
+      "title": "Your rights and requests",
+      "text": "Subject to applicable law and exceptions, you may request confirmation and access, correction, a copy/portability, erasure, restriction or blocking, sharing information, objection and withdrawal of consent. Email admin@audeladedonnees.fr stating the right requested and account email if any. Do not send passwords or recovery codes. Identity verification must be proportionate. You may complain to France’s CNIL and, where LGPD applies, ANPD. The publisher must respond within applicable legal time limits."
+    },
+    {
+      "title": "Security, files and permissions",
+      "text": "CatFamily validates data and isolates accounts; server sessions use HttpOnly/SameSite cookies and Secure in production configuration. This is not end-to-end encryption: local records, snapshots and exports have no app-level encryption. Protect your device and recipients. Selected images are re-encoded, but PDFs and restored files may retain metadata. Current Android does not request location, microphone or contacts and keeps native notifications disabled. Actual server and operating-system configuration also matters."
+    },
+    {
+      "title": "Local tips, advertising and audience",
+      "text": "Miko’s tips use local rules and diary counts, without an AI API or training on your records. They do not diagnose, prescribe or make legal decisions about people. The current version has no advertising or usage analytics configured by CatFamily and does not sell records. It is intended for cat caregivers, not specifically children. We do not deliberately request children’s personal data; contact the controller if it is entered inappropriately."
+    }
+  ],
+  "es": [
+    {
+      "title": "Responsable y contacto",
+      "text": "Responsable indicado por el editor: audeladedonnees.fr, Grenoble, Francia. Privacidad y derechos: admin@audeladedonnees.fr. Sitio: https://catfamily.audeladedonnees.fr. Quedan por confirmar la razón social registrada y la dirección profesional completa. AUDELA Apps es la marca mostrada por CatFamily."
+    },
+    {
+      "title": "Uso sin cuenta y datos locales",
+      "text": "Puedes usar el diario sin iniciar sesión. Perfiles de gatos, observaciones, cuidados, instrucciones veterinarias, gastos, fotos, documentos y contactos introducidos quedan en el navegador o dispositivo. Pueden contener nombres, emails y teléfonos de personas. Evita datos personales innecesarios e información de salud humana. El editor no accede automáticamente al almacenamiento local."
+    },
+    {
+      "title": "Funciones online opcionales",
+      "text": "En la web con API activa, crear una cuenta envía email y contraseña al servidor; la contraseña se guarda como hash junto a identificadores de cuenta y hashes de sesión/recuperación. La copia envía el diario solo tras activación explícita y puede incluir fotos y documentos. Desactivarla detiene nuevos envíos sin eliminar versiones anteriores. No es sincronización automática entre dispositivos. La edición Android actual es local y no ofrece cuentas online."
+    },
+    {
+      "title": "Familia, destinatarios y uso compartido",
+      "text": "Los paneles familiares online son copias publicadas por acción explícita: cuidados seleccionados, instrucciones y confirmaciones, email del autor, miembros, roles e invitaciones. No incluyen automáticamente finanzas, fotos, documentos ni contactos privados. Los miembros autorizados ven la copia; revocar acceso no deshace lo visto o exportado. Los archivos exportados o compartidos van al destino elegido y quedan también sujetos a sus reglas."
+    },
+    {
+      "title": "Google y otros servicios",
+      "text": "El acceso Google web permanece desactivado sin configuración del editor. Al activarse y solicitarlo tú, carga recursos Google, verifica identificador y email y crea una sesión CatFamily; Google puede recibir datos técnicos conforme a su política. No accede a Drive, Calendar ni tus archivos Google. Puede guardar identificador y email; no almacena tokens Google de acceso/refresh. Android actual no tiene acceso Google."
+    },
+    {
+      "title": "Cookies, almacenamiento y registros técnicos",
+      "text": "IndexedDB guarda el diario y preferencias; el service worker almacena archivos offline. El acceso web usa catfamily_session hasta 7 días; el desafío Google usa catfamily_google hasta 5 minutos. Sirven al funcionamiento, no a publicidad. La infraestructura web/API recibe IP, hora y datos técnicos; Nginx registra accesos que pueden incluir URL e IP. Falta documentar proveedor y retención de logs."
+    },
+    {
+      "title": "Finalidades y bases legales",
+      "text": "Las finalidades son prestar funciones solicitadas, autenticar cuentas opcionales, guardar copias activadas, permitir el uso compartido elegido y proteger el servicio. Para la edición online, la revisión jurídica debe confirmar ejecución del servicio/contrato, interés legítimo evaluado para seguridad y consentimiento cuando sea exigido. Activar una opción no autoriza cualquier uso. RGPD, ley francesa Informatique et Libertés y LGPD se aplican según su ámbito; esta minuta no certifica cumplimiento."
+    },
+    {
+      "title": "Alojamiento y transferencias",
+      "text": "El editor indica que los datos alojados están en Europa. Faltan por confirmar proveedor, países específicos, subencargados y garantías contractuales. Esto no demuestra que todos los destinatarios externos estén en el Espacio Económico Europeo. Google y apps elegidas para compartir pueden operar internacionalmente. Antes de activarlos, el responsable debe identificar destinos y mecanismos de transferencia aplicables."
+    },
+    {
+      "title": "Conservación y eliminación",
+      "text": "Los datos locales permanecen hasta borrarlos o limpiar el almacenamiento del navegador/app; archivar un gato conserva su historial. Cerrar sesión no borra espacios locales. Exportaciones y copias compartidas deben borrarse en sus destinos. El servidor no tiene purga automática de versiones ni botón de eliminación de cuenta implementados. Desactivar copias o revocar un miembro no elimina todo el historial remoto. Solicita revisión de eliminación por email; faltan plazos y eliminación de copias de infraestructura."
+    },
+    {
+      "title": "Tus derechos y solicitudes",
+      "text": "Según la legislación y excepciones aplicables, puedes pedir confirmación y acceso, corrección, copia/portabilidad, eliminación, limitación o bloqueo, información sobre uso compartido, oposición y retirada del consentimiento. Escribe a admin@audeladedonnees.fr indicando el derecho y email de cuenta si existe. No envíes contraseñas ni códigos de recuperación. La verificación de identidad debe ser proporcional. Puedes recurrir a CNIL y, cuando se aplique LGPD, ANPD. El editor debe responder en los plazos legales aplicables."
+    },
+    {
+      "title": "Seguridad, archivos y permisos",
+      "text": "CatFamily valida datos y aísla cuentas; las sesiones usan cookies HttpOnly/SameSite y Secure en configuración de producción. No es cifrado de extremo a extremo: registros locales, snapshots y exportaciones no tienen cifrado propio de la app. Protege dispositivo y destinatarios. Las imágenes se recodifican; PDF y archivos restaurados pueden conservar metadatos. Android actual no solicita ubicación, micrófono ni contactos y mantiene desactivadas notificaciones nativas. También importa la configuración real del servidor y sistema."
+    },
+    {
+      "title": "Consejos locales, publicidad y público",
+      "text": "Los consejos de Miko usan reglas locales y recuentos, sin API IA ni entrenamiento con tus datos. No diagnostican, prescriben ni toman decisiones jurídicas sobre personas. La versión actual no tiene publicidad ni analítica de uso configurada por CatFamily y no vende registros. Se dirige a responsables de gatos, no específicamente a niños. No solicitamos deliberadamente datos personales infantiles; contacta al responsable si se introducen indebidamente."
+    }
+  ],
+  "it": [
+    {
+      "title": "Titolare e contatti",
+      "text": "Titolare indicato dall’editore: audeladedonnees.fr, Grenoble, Francia. Privacy e diritti: admin@audeladedonnees.fr. Sito: https://catfamily.audeladedonnees.fr. La ragione sociale registrata e l’indirizzo professionale completo devono ancora essere confermati. AUDELA Apps è il marchio mostrato da CatFamily."
+    },
+    {
+      "title": "Uso senza account e dati locali",
+      "text": "Il diario funziona senza accesso. Profili dei gatti, osservazioni, cure, istruzioni veterinarie, spese, foto, documenti e contatti inseriti restano nel browser o dispositivo. Possono contenere nomi, email e numeri di telefono di persone. Evita dati personali inutili e informazioni sulla salute umana. L’editore non accede automaticamente all’archivio locale."
+    },
+    {
+      "title": "Funzioni online facoltative",
+      "text": "Sul web con API attiva, creare un account invia email e password al server; la password è conservata come hash, insieme a identificativi e hash di sessione/recupero. Il backup invia il diario solo dopo attivazione esplicita e può includere foto e documenti. Disattivarlo ferma nuovi invii senza eliminare le versioni precedenti. Non è sincronizzazione automatica tra dispositivi. L’edizione Android attuale è locale e non offre account online."
+    },
+    {
+      "title": "Famiglia, destinatari e condivisione",
+      "text": "Le bacheche familiari online sono copie pubblicate con azione esplicita: cure selezionate, istruzioni e conferme, email dell’autore, membri, ruoli e inviti. Non includono automaticamente finanze, foto, documenti o contatti privati. I membri autorizzati vedono la copia; la revoca non annulla visualizzazioni o esportazioni precedenti. I file esportati o condivisi vanno alla destinazione scelta e seguono anche le regole del destinatario."
+    },
+    {
+      "title": "Google e altri servizi",
+      "text": "L’accesso Google web resta disattivato senza configurazione dell’editore. Se attivato e richiesto, carica risorse Google, verifica identificativo ed email e crea una sessione CatFamily; Google può ricevere dati tecnici secondo la propria informativa. Nessun accesso a Drive, Calendar o file Google. Identificativo ed email possono essere conservati; non vengono memorizzati token Google di accesso/refresh. Android attuale non ha accesso Google."
+    },
+    {
+      "title": "Cookie, archivio e registri tecnici",
+      "text": "IndexedDB conserva diario e preferenze; il service worker memorizza file offline. L’accesso web usa catfamily_session fino a 7 giorni; la verifica Google usa catfamily_google fino a 5 minuti. Servono al funzionamento, non alla pubblicità. L’infrastruttura web/API riceve IP, orario e dati tecnici; Nginx registra accessi che possono includere URL e IP. Fornitore e conservazione dei log restano da documentare."
+    },
+    {
+      "title": "Finalità e basi giuridiche",
+      "text": "Le finalità sono fornire funzioni richieste, autenticare account facoltativi, conservare backup attivati, consentire condivisioni scelte e proteggere il servizio. Per l’edizione online, la revisione giuridica deve confermare esecuzione del servizio/contratto, interesse legittimo valutato per sicurezza e consenso ove richiesto. Attivare un’opzione non autorizza ogni uso. GDPR, legge francese Informatique et Libertés e LGPD si applicano nel rispettivo ambito; la bozza non certifica conformità."
+    },
+    {
+      "title": "Hosting e trasferimenti",
+      "text": "L’editore indica che i dati ospitati sono in Europa. Fornitore, paesi specifici, subfornitori e garanzie contrattuali devono ancora essere confermati. Questo non prova che tutti i destinatari esterni siano nello Spazio economico europeo. Google e le app scelte per condividere possono operare a livello internazionale. Prima dell’attivazione, il titolare deve identificare destinazioni e meccanismi di trasferimento applicabili."
+    },
+    {
+      "title": "Conservazione e cancellazione",
+      "text": "I dati locali restano fino alla cancellazione o pulizia dell’archivio browser/app; archiviare un gatto conserva la cronologia. Uscire dall’account non elimina gli spazi locali. Esportazioni e copie condivise vanno rimosse a destinazione. Il server non ha eliminazione automatica delle versioni né pulsante di cancellazione account implementati. Disattivare backup o revocare un membro non cancella tutta la cronologia remota. Richiedi una verifica della cancellazione via email; durate e rimozione delle copie infrastrutturali restano da definire."
+    },
+    {
+      "title": "Diritti e richieste",
+      "text": "Secondo la legge e le eccezioni applicabili, puoi chiedere conferma e accesso, rettifica, copia/portabilità, cancellazione, limitazione o blocco, informazioni sulla condivisione, opposizione e revoca del consenso. Scrivi a admin@audeladedonnees.fr indicando diritto richiesto ed email account se presente. Non inviare password o codici di recupero. La verifica d’identità deve essere proporzionata. Puoi rivolgerti alla CNIL e, se si applica LGPD, all’ANPD. L’editore deve rispondere nei termini legali applicabili."
+    },
+    {
+      "title": "Sicurezza, file e permessi",
+      "text": "CatFamily valida i dati e isola gli account; le sessioni server usano cookie HttpOnly/SameSite e Secure nella configurazione di produzione. Non è crittografia end-to-end: dati locali, snapshot ed esportazioni non hanno cifratura propria dell’app. Proteggi dispositivo e destinatari. Le immagini sono ricodificate; PDF e file ripristinati possono mantenere metadati. Android attuale non richiede posizione, microfono o contatti e mantiene disattivate notifiche native. Conta anche la configurazione reale di server e sistema."
+    },
+    {
+      "title": "Consigli locali, pubblicità e pubblico",
+      "text": "I consigli di Miko usano regole locali e conteggi, senza API IA né addestramento sui tuoi dati. Non diagnosticano, prescrivono o prendono decisioni giuridiche sulle persone. La versione attuale non ha pubblicità o analytics d’uso configurati da CatFamily e non vende i dati. È destinata a chi cura gatti, non specificamente ai bambini. Non richiediamo deliberatamente dati personali dei bambini; contatta il titolare se inseriti impropriamente."
+    }
+  ],
+  "de": [
+    {
+      "title": "Verantwortlicher und Kontakt",
+      "text": "Vom Herausgeber benannter Verantwortlicher: audeladedonnees.fr, Grenoble, Frankreich. Datenschutz und Rechte: admin@audeladedonnees.fr. Website: https://catfamily.audeladedonnees.fr. Eingetragener Firmenname und vollständige Geschäftsanschrift sind noch zu bestätigen. AUDELA Apps ist die in CatFamily angezeigte Marke."
+    },
+    {
+      "title": "Nutzung ohne Konto und lokale Daten",
+      "text": "Das Tagebuch funktioniert ohne Anmeldung. Katzenprofile, Beobachtungen, Pflege, tierärztliche Anweisungen, Ausgaben, Fotos, Dokumente und eingegebene Kontakte bleiben im Browser oder Gerät. Sie können Namen, E-Mails und Telefonnummern von Personen enthalten. Vermeide unnötige personenbezogene Daten und menschliche Gesundheitsdaten. Der Herausgeber hat nicht automatisch Zugriff auf den lokalen Speicher."
+    },
+    {
+      "title": "Optionale Online-Funktionen",
+      "text": "Im Web mit aktiver API sendet die Kontoerstellung E-Mail und Passwort an den Server; das Passwort wird als Hash zusammen mit Kontokennungen und Sitzungs-/Wiederherstellungshashes gespeichert. Backups übertragen das Tagebuch erst nach ausdrücklicher Aktivierung, einschließlich ausgewählter Fotos und Dokumente. Abschalten stoppt neue Übertragungen, löscht aber keine alten Stände. Das ist keine automatische Gerätesynchronisierung. Die aktuelle Android-Ausgabe bleibt lokal ohne Online-Konten."
+    },
+    {
+      "title": "Familie, Empfänger und Teilen",
+      "text": "Online-Familientafeln sind ausdrücklich veröffentlichte Kopien: ausgewählte Pflege, Anweisungen, Bestätigungen, E-Mail der ausführenden Person, Mitglieder, Rollen und Einladungen. Finanzen, Fotos, Dokumente und private Kontakte werden nicht automatisch einbezogen. Berechtigte Mitglieder sehen die Kopie; ein Widerruf macht frühere Einsicht oder Exporte nicht rückgängig. Exportierte oder geteilte Dateien unterliegen auch den Regeln des gewählten Empfängers."
+    },
+    {
+      "title": "Google und andere Dienste",
+      "text": "Google-Anmeldung im Web bleibt ohne Herausgeberkonfiguration deaktiviert. Nach Aktivierung und deiner Anforderung lädt sie Google-Ressourcen, prüft Kennung und E-Mail und erstellt eine CatFamily-Sitzung; Google kann technische Interaktionsdaten nach eigenen Regeln erhalten. Kein Zugriff auf Drive, Calendar oder deine Google-Dateien. Kennung und E-Mail können gespeichert werden; Google-Zugriffs-/Refresh-Tokens werden nicht gespeichert. Android bietet derzeit keine Google-Anmeldung."
+    },
+    {
+      "title": "Cookies, Speicher und technische Protokolle",
+      "text": "IndexedDB speichert Tagebuch und Einstellungen; der Service Worker speichert Offline-Dateien. Web-Anmeldungen nutzen catfamily_session bis zu 7 Tage, die Google-Prüfung catfamily_google bis zu 5 Minuten. Sie dienen der Funktion, nicht der Werbung. Die Web/API-Infrastruktur erhält IP, Zeit und technische Angaben; Nginx protokolliert Zugriffe, möglicherweise mit URL und IP. Anbieter und Protokollaufbewahrung sind noch zu dokumentieren."
+    },
+    {
+      "title": "Zwecke und Rechtsgrundlagen",
+      "text": "Zwecke sind angeforderte Funktionen, optionale Kontenanmeldung, aktivierte Backups, gewähltes Teilen und Schutz des Dienstes. Für die Online-Ausgabe muss die rechtliche Prüfung Vertragserfüllung für gewünschte Funktionen, abgewogene berechtigte Sicherheitsinteressen und erforderliche Einwilligungen bestätigen. Eine aktivierte Option erlaubt nicht jede Nutzung. DSGVO, französische Informatique et Libertés und LGPD gelten nach ihrem Anwendungsbereich; dieser Entwurf bestätigt keine Konformität."
+    },
+    {
+      "title": "Hosting und Übermittlungen",
+      "text": "Laut Herausgeber liegen gehostete Daten in Europa. Anbieter, konkrete Länder, Unterauftragnehmer und vertragliche Garantien sind noch zu bestätigen. Damit ist nicht belegt, dass alle externen Empfänger im Europäischen Wirtschaftsraum liegen. Google und ausgewählte Teilen-Apps können international tätig sein. Vor Aktivierung muss der Verantwortliche Ziele und anwendbare Übermittlungsmechanismen bestimmen."
+    },
+    {
+      "title": "Aufbewahrung und Löschung",
+      "text": "Lokale Daten bleiben bis zur Löschung oder Bereinigung des Browser-/App-Speichers; Archivieren einer Katze erhält den Verlauf. Abmelden löscht keine lokalen Arbeitsbereiche. Exporte und geteilte Kopien müssen am Ziel gelöscht werden. Auf dem Server gibt es keine implementierte automatische Versionsbereinigung oder Kontolöschtaste. Backup-Abschaltung oder Mitgliederentzug löscht nicht den gesamten Verlauf. Beantrage eine Löschprüfung per E-Mail; Aufbewahrungsfristen und Entfernung von Infrastrukturkopien sind noch festzulegen."
+    },
+    {
+      "title": "Deine Rechte und Anträge",
+      "text": "Nach anwendbarem Recht und Ausnahmen kannst du Bestätigung und Auskunft, Berichtigung, Kopie/Datenübertragbarkeit, Löschung, Einschränkung oder Sperrung, Informationen zum Teilen, Widerspruch und Einwilligungswiderruf verlangen. Schreibe an admin@audeladedonnees.fr mit gewünschtem Recht und gegebenenfalls Konto-E-Mail. Keine Passwörter oder Wiederherstellungscodes senden. Identitätsprüfung muss verhältnismäßig sein. Beschwerden sind bei CNIL und bei geltender LGPD bei ANPD möglich. Der Herausgeber muss innerhalb anwendbarer gesetzlicher Fristen antworten."
+    },
+    {
+      "title": "Sicherheit, Dateien und Berechtigungen",
+      "text": "CatFamily validiert Daten und trennt Konten; Serversitzungen nutzen HttpOnly/SameSite-Cookies und Secure in Produktionskonfiguration. Das ist keine Ende-zu-Ende-Verschlüsselung: lokale Einträge, Snapshots und Exporte haben keine eigene App-Verschlüsselung. Schütze Gerät und Empfänger. Gewählte Bilder werden neu codiert; PDFs und wiederhergestellte Dateien können Metadaten behalten. Android verlangt derzeit keinen Standort-, Mikrofon- oder Kontaktzugriff und lässt native Benachrichtigungen deaktiviert. Tatsächliche Server- und Systemkonfiguration sind ebenfalls wichtig."
+    },
+    {
+      "title": "Lokale Tipps, Werbung und Zielgruppe",
+      "text": "Mikos Tipps nutzen lokale Regeln und Tagebuchzählungen ohne KI-API oder Training mit deinen Daten. Sie stellen keine Diagnosen, verschreiben nichts und treffen keine rechtlichen Entscheidungen über Menschen. Die aktuelle Ausgabe hat keine von CatFamily konfigurierte Werbung oder Nutzungsanalyse und verkauft keine Einträge. Sie richtet sich an Katzenbetreuende, nicht speziell an Kinder. Kinderdaten werden nicht bewusst angefordert; bei ungeeigneter Eingabe kontaktiere den Verantwortlichen."
+    }
+  ]
+}

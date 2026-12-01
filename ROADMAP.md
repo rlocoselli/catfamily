@@ -95,3 +95,8 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Delivered a read-only deterministic rules engine and six-language home panel, up to three prioritized hints with evidence and real actions.
 - Appointment preparation, status review, unknown-water observations and weight chart/report organization; no health assessment, token costs, model service or new data upload.
 - Native device build and store assets still require regeneration for web updates.
+
+## Privacy notice and operational preparation — 2026-12-01
+- Six complete static/offline notices, in-app links, source generator and no-JavaScript public reading. Publisher-provided Grenoble/France contact incorporated.
+- Inventory of processing, rights-request procedure, retention/hosting and incident operations documented. Legal identity/address, provider/countries, approved bases/retention and actual deletion implementation remain owner/engineering work before final online policy approval.
+- Notices are draft; no certification, deployment or native binary rebuild.
