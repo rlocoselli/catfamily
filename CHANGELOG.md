@@ -1,6 +1,7 @@
 # Changelog
 
 ## Next web update — 2026-12-01
+- Expanded touch presets across every diary category, care tasks and categorical pet details. Added contextual observations before free text, preserving existing notes and preventing duplicate additions. Common choices stay visible; previous custom titles are separate. Suggestion taps no longer focus text inputs/open the keyboard. Six locales, explicit save and blank medical measurements/instructions retained.
 - Added six complete static/offline privacy notices with publisher-provided contact and explicit local/optional-online disclosures, available from Profile and editor dialogs. Added data-processing inventory and rights/incident operations plan referencing primary LGPD/RGPD/CNIL/ANPD sources. Draft status retains real identity, hosting, retention and deletion limitations; no compliance certification, server data change or deployment.
 - Added Miko’s explainable offline tips: deterministic per-cat rules for upcoming appointments, unrecorded scheduled occurrences, unknown water measurements, weight-history charts and diary/report entry points. No AI/API calls, inferred consumption, diagnostic scores or medication catch-up advice.
 - Added a playful illustrated water questionnaire: measured consumption, observed drinking without measurement or refreshed bowl. Editable ml shortcuts/custom amount, back navigation and explicit review/save. Unknown/unmeasured amounts remain null. Original lightweight SVG illustrations and Miko work offline in six locales.

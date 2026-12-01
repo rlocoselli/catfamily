@@ -23,9 +23,14 @@ try{
  await page.locator('.suggestion-chip').filter({hasText:'Ração úmida'}).click();
  assert.equal(await page.locator('[name=title]').inputValue(),'Ração úmida');
  await page.locator('[name=value]').fill('65');await page.locator('[name=notes]').fill('Private observation');
+ await page.locator('.quick-notes button').filter({hasText:'Comeu uma parte'}).click();assert.equal(await page.locator('[name=notes]').inputValue(),'Private observation\nComeu uma parte');assert(await page.locator('.quick-notes button').filter({hasText:'Comeu uma parte'}).isDisabled());
+ assert(await page.evaluate(()=>!['INPUT','TEXTAREA'].includes(document.activeElement?.tagName)));
+ await page.locator('[name=notes]').fill('Private observation');await page.locator('[name=title]').fill('Refeição da Miko');
  await page.locator('#save').click();await page.locator('dialog').waitFor({state:'hidden'});
  await page.getByRole('button',{name:'Alimentação',exact:true}).click();
  assert.equal(await page.locator('[name=value]').inputValue(),'');assert.equal(await page.locator('[name=notes]').inputValue(),'');
+ await page.getByText('Usados antes',{exact:true}).click();await page.locator('.suggestion-chip').filter({hasText:'Refeição da Miko'}).click();assert.equal(await page.locator('[name=title]').inputValue(),'Refeição da Miko');assert(await page.evaluate(()=>document.activeElement?.tagName==='BUTTON'));
+
  await page.locator('.suggestion-chip').filter({hasText:'Ração úmida'}).click();
  await page.locator('[name=value]').fill('65');await page.locator('[name=type]').selectOption('water');
  assert.equal(await page.locator('[name=value]').inputValue(),'');assert.equal(await page.locator('[name=title]').inputValue(),'Ração úmida');
@@ -34,6 +39,14 @@ try{
  await page.locator('#cancel').click();
  await page.getByRole('button',{name:'Peso',exact:true}).click();assert.equal(await page.locator('[name=value]').inputValue(),'');await page.locator('#cancel').click();
  console.log('PASS local suggestions, explicit measurements, category reset, editable titles and current date shortcut');
+ await page.locator('.quick-button').first().click();await page.locator('[name=type]').selectOption('appointment');
+ await page.locator('.preset-section button').filter({hasText:'Retorno veterinário'}).click();assert.equal(await page.locator('[name=title]').inputValue(),'Retorno veterinário');assert.equal(await page.locator('.quick-notes').isVisible(),false);
+ await page.locator('[name=type]').selectOption('medication');await page.locator('.preset-section button').filter({hasText:'Instruções da receita'}).click();assert.equal(await page.locator('[name=care_prescribedDose]').inputValue(),'');assert.equal(await page.locator('[name=care_route]').inputValue(),'');assert.equal(await page.locator('[name=notes]').inputValue(),'');await page.locator('#cancel').click();
+ await page.locator('#nav button').nth(4).click();await page.getByRole('button',{name:'Editar',exact:true}).first().click();await page.locator('details').filter({has:page.locator('[name=profile_sex]')}).locator('summary').click();
+ await page.locator('[name=profile_sex]').locator('..').locator('..').getByRole('button',{name:'Fêmea',exact:true}).click();await page.locator('[name=profile_environment]').locator('..').locator('..').getByRole('button',{name:'Dentro de casa',exact:true}).click();
+ assert.equal(await page.locator('[name=profile_sex]').inputValue(),'Fêmea');assert.equal(await page.locator('[name=profile_environment]').inputValue(),'Dentro de casa');await page.locator('#save').click();await page.locator('dialog').waitFor({state:'hidden'});await page.locator('#nav button').nth(0).click();
+ console.log('PASS contextual presets, additive notes, no automatic keyboard, pet choices and blank medical instructions');
+
  // Guided water entry: only measured consumption has a numeric value.
  await page.getByRole('button',{name:'Hidratação',exact:true}).click();
  assert.equal(await page.locator('#save').isVisible(),false);
@@ -68,7 +81,7 @@ try{
   assert(await page.locator('.suggestion-chip').count()>0);await page.locator('.suggestion-chip').first().click();
   assert(await page.locator('[name=title]').inputValue());
   assert(await page.locator('dialog').evaluate(n=>n.scrollWidth<=n.clientWidth),`Suggestion dialog overflow ${lang}`);
-  for(const chip of await page.locator('.suggestion-chip').all())assert((await chip.boundingBox()).height>=44);
+  for(const chip of await page.locator('.suggestion-chip:visible').all())assert((await chip.boundingBox()).height>=44);
   await page.locator('#cancel').click();
   await page.locator('.quick-button').nth(1).click();
   if(lang==='pt-BR')await page.screenshot({path:'test-results/water-quiz-mobile.png'});

@@ -100,3 +100,8 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Six complete static/offline notices, in-app links, source generator and no-JavaScript public reading. Publisher-provided Grenoble/France contact incorporated.
 - Inventory of processing, rights-request procedure, retention/hosting and incident operations documented. Legal identity/address, provider/countries, approved bases/retention and actual deletion implementation remain owner/engineering work before final online policy approval.
 - Notices are draft; no certification, deployment or native binary rebuild.
+
+## More touch input — 2026-12-01
+- Contextual title choices for all record types and routine tasks; previous custom labels in a separate expandable group.
+- Additive everyday observation buttons, with duplicate/length guards and retained manual notes, placed before the textarea.
+- Breed and categorical sex/neutering/environment choices keep free text and existing profile values; no prescription, quantity or schedule autofill.
