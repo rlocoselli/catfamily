@@ -16,6 +16,22 @@ try{
  await page.getByRole('heading',{name:'Miko',exact:true}).waitFor();
  await page.getByRole('button',{name:'Peso',exact:true}).click();await page.locator('[name=title]').fill('Pesagem');await page.locator('[name=value]').fill('4.2');await page.getByRole('button',{name:'Salvar',exact:true}).click();await page.locator('dialog').waitFor({state:'hidden'});
  await page.getByText('4,2 kg',{exact:true}).waitFor();
+ // Suggested labels never copy quantities, notes or prescriptions and never save without confirmation.
+ await page.getByRole('button',{name:'Alimentação',exact:true}).click();
+ await page.locator('.suggestion-chip').filter({hasText:'Ração úmida'}).click();
+ assert.equal(await page.locator('[name=title]').inputValue(),'Ração úmida');
+ await page.locator('[name=value]').fill('65');await page.locator('[name=notes]').fill('Private observation');
+ await page.locator('#save').click();await page.locator('dialog').waitFor({state:'hidden'});
+ await page.getByRole('button',{name:'Alimentação',exact:true}).click();
+ assert.equal(await page.locator('[name=value]').inputValue(),'');assert.equal(await page.locator('[name=notes]').inputValue(),'');
+ await page.locator('.suggestion-chip').filter({hasText:'Ração úmida'}).click();
+ await page.locator('[name=value]').fill('65');await page.locator('[name=type]').selectOption('water');
+ assert.equal(await page.locator('[name=value]').inputValue(),'');assert.equal(await page.locator('[name=title]').inputValue(),'Ração úmida');
+ await page.locator('[name=date]').fill('2025-01-01T10:00');await page.locator('.entry-now').click();
+ assert.notEqual(await page.locator('[name=date]').inputValue(),'2025-01-01T10:00');
+ await page.locator('#cancel').click();
+ await page.getByRole('button',{name:'Peso',exact:true}).click();assert.equal(await page.locator('[name=value]').inputValue(),'');await page.locator('#cancel').click();
+ console.log('PASS local suggestions, explicit measurements, category reset, editable titles and current date shortcut');
  await page.getByRole('button',{name:'Nova tarefa'}).click();await page.locator('[name=title]').fill('Cuidados prescritos');await page.locator('[name=kind]').selectOption('medication');await page.locator('[name=notes]').fill('Conforme prescrição');await page.getByRole('button',{name:'Salvar',exact:true}).click();await page.locator('dialog').waitFor({state:'hidden'});
  await page.getByRole('button',{name:'Concluir',exact:true}).click();await page.locator('#save').click();await page.locator('dialog').waitFor({state:'hidden'});await page.getByText('✓ Concluído',{exact:true}).waitFor();await page.reload();await page.getByText('✓ Concluído',{exact:true}).waitFor();console.log('PASS create, weight, administration and restart');
  await page.screenshot({path:'test-results/mobile-dashboard.png',fullPage:true});
@@ -28,8 +44,15 @@ try{
  for(const lang of ['pt-BR','fr','en','es','it','de']){
   await page.setViewportSize({width:360,height:780});await page.locator('#lang').selectOption(lang);await page.waitForFunction(l=>document.documentElement.lang===l,lang);
   for(let nav=0;nav<5;nav++){await page.locator('#nav button').nth(nav).click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`Locale overflow ${lang} screen ${nav}`);}
+  await page.locator('#nav button').nth(0).click();await page.locator('.quick-button').first().click();
+  if(lang==='pt-BR')await page.screenshot({path:'test-results/easy-input-mobile.png'});
+  assert(await page.locator('.suggestion-chip').count()>0);await page.locator('.suggestion-chip').first().click();
+  assert(await page.locator('[name=title]').inputValue());
+  assert(await page.locator('dialog').evaluate(n=>n.scrollWidth<=n.clientWidth),`Suggestion dialog overflow ${lang}`);
+  for(const chip of await page.locator('.suggestion-chip').all())assert((await chip.boundingBox()).height>=44);
+  await page.locator('#cancel').click();
  }
- await page.locator('#lang').selectOption('pt-BR');await page.getByRole('heading',{name:'Meus gatos',exact:true}).waitFor();
+ await page.locator('#lang').selectOption('pt-BR');await page.locator('#nav button').nth(4).click();await page.getByRole('heading',{name:'Meus gatos',exact:true}).waitFor();
  await page.locator('input[type=checkbox]').check();await page.waitForFunction(()=>document.body.classList.contains('dark'));await page.screenshot({path:'test-results/mobile-dark.png',fullPage:true});await page.locator('input[type=checkbox]').uncheck();
  await page.getByRole('button',{name:'Cadastrar gato'}).click();await page.locator('[name=name]').fill('Formulário mobile');await page.locator('[name=notes]').focus();assert(await page.evaluate(()=>document.activeElement.name==='notes'));await page.getByRole('button',{name:'Cancelar',exact:true}).click();console.log('PASS five viewports, six locales, dark mode and mobile dialog');
  const other=await context.newPage();await other.goto(url);await other.getByRole('heading',{name:'Miko',exact:true}).waitFor();

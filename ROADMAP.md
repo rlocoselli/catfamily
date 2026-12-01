@@ -80,3 +80,8 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Created six store localizations, icon, six feature graphics, 42 genuine-UI candidate screenshots, source/prompts and verified publishing ZIP with privacy/data review drafts.
 - Built unsigned Android release handoff, audited target SDK/version and removed inactive release alarm permissions. Signing, real-device validation, policy hosting/in-app access and publisher inputs remain required before submission.
 - 45 unit/domain/database tests and mobile/original/account browser regressions passed; no live Google auth, store upload or production deployment claimed.
+
+## Easier mobile input — 2026-12-01
+- Record/task title chips reuse only the selected cat’s local category history, with localized everyday care suggestions and editable free text.
+- Explicit current measurements, category-change reset and date/time shortcut reduce accidental stale input.
+- Android binaries and store screenshots remain the 0.8.0 handoff; rebuild native assets before packaging this web update.

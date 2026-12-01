@@ -1,4 +1,10 @@
 # Changelog
+
+## Next web update — 2026-12-01
+- Added touch-friendly title suggestions for records and care tasks, using local history scoped to the selected cat and category plus translated everyday labels. Suggestions remain editable and require explicit save.
+- New measurements start empty; changing record type clears the quantity to prevent carrying a value between units. Existing record values remain intact on ordinary edit.
+- Added decimal keyboard hint, current-date/time shortcut and six-locale explanatory copy. No external suggestions service, prescription inference or storage migration.
+
 ## 0.8.0 — 2026-11-30
 - Added configurable Google sign-in for web/API with official token verification, cookie-bound nonce, explicit password-proven account linking and six-language UI; disabled without the publisher's Client ID.
 - Preserved guest/account storage and password/recovery access; no automatic email-based account merge or native WebView Google login.
