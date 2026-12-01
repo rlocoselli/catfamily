@@ -85,3 +85,8 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Record/task title chips reuse only the selected cat’s local category history, with localized everyday care suggestions and editable free text.
 - Explicit current measurements, category-change reset and date/time shortcut reduce accidental stale input.
 - Android binaries and store screenshots remain the 0.8.0 handoff; rebuild native assets before packaging this web update.
+
+## Guided water diary — 2026-12-01
+- Delivered a mobile question/answer flow with original bowl illustrations, Miko, measured/observed/refreshed choices, custom quantities and explicit review.
+- No hydration targets or clinical interpretation; water renewal/unknown observations do not become numeric consumption. Existing records/editors and exports remain accessible.
+- Other diary categories retain the direct editor; native artifacts/store captures remain pending rebuild for these web updates.

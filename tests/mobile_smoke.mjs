@@ -32,6 +32,19 @@ try{
  await page.locator('#cancel').click();
  await page.getByRole('button',{name:'Peso',exact:true}).click();assert.equal(await page.locator('[name=value]').inputValue(),'');await page.locator('#cancel').click();
  console.log('PASS local suggestions, explicit measurements, category reset, editable titles and current date shortcut');
+ // Guided water entry: only measured consumption has a numeric value.
+ await page.getByRole('button',{name:'Hidratação',exact:true}).click();
+ assert.equal(await page.locator('#save').isVisible(),false);
+ await page.locator('.quiz-choice').first().click();assert.equal(await page.locator('[name=quizAmount]').inputValue(),'');
+ await page.locator('.quiz-amounts button').first().click();assert.equal(await page.locator('[name=quizAmount]').inputValue(),'25');
+ await page.locator('[name=quizAmount]').fill('37.5');await page.locator('#save').click();
+ await page.locator('.quiz-receipt').getByText('37,5 ml',{exact:true}).waitFor();
+ await page.getByRole('button',{name:'Voltar uma pergunta',exact:true}).click();assert.equal(await page.locator('[name=quizAmount]').inputValue(),'37.5');
+ await page.locator('#save').click();await page.locator('#save').click();await page.locator('dialog').waitFor({state:'hidden'});
+ for(const choice of [1,2]){await page.getByRole('button',{name:'Hidratação',exact:true}).click();await page.locator('.quiz-choice').nth(choice).click();await page.locator('.quiz-receipt').getByText('Quantidade não medida',{exact:true}).waitFor();await page.locator('#save').click();await page.locator('dialog').waitFor({state:'hidden'});}
+ const waterRecords=await page.evaluate(async()=>{const {load}=await import('/packages/database/repository.js');return (await load()).records.filter(r=>r.type==='water');});
+ assert.equal(waterRecords.length,3);assert.equal(waterRecords.filter(r=>r.value===null).length,2);assert.equal(waterRecords.find(r=>r.value!==null).value,37.5);
+ console.log('PASS guided measured/unknown/fresh water, explicit review, custom amount, back navigation and null persistence');
  await page.getByRole('button',{name:'Nova tarefa'}).click();await page.locator('[name=title]').fill('Cuidados prescritos');await page.locator('[name=kind]').selectOption('medication');await page.locator('[name=notes]').fill('Conforme prescrição');await page.getByRole('button',{name:'Salvar',exact:true}).click();await page.locator('dialog').waitFor({state:'hidden'});
  await page.getByRole('button',{name:'Concluir',exact:true}).click();await page.locator('#save').click();await page.locator('dialog').waitFor({state:'hidden'});await page.getByText('✓ Concluído',{exact:true}).waitFor();await page.reload();await page.getByText('✓ Concluído',{exact:true}).waitFor();console.log('PASS create, weight, administration and restart');
  await page.screenshot({path:'test-results/mobile-dashboard.png',fullPage:true});
@@ -40,6 +53,7 @@ try{
  for(const width of [320,360,390,768,1280]){
   await page.setViewportSize({width,height:width===768?390:844});
   for(let nav=0;nav<5;nav++){await page.locator('#nav button').nth(nav).click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`Overflow ${width} screen ${nav}`);}
+  await page.locator('#nav button').nth(0).click();await page.locator('.quick-button').nth(1).click();for(let stage=0;stage<3;stage++){assert(await page.locator('dialog').evaluate(n=>n.scrollWidth<=n.clientWidth),`Water quiz ${width} step ${stage}`);if(stage===0)await page.locator('.quiz-choice').first().click();else if(stage===1){await page.locator('.quiz-amounts button').first().click();await page.locator('#save').click();}}await page.locator('#cancel').click();
  }
  for(const lang of ['pt-BR','fr','en','es','it','de']){
   await page.setViewportSize({width:360,height:780});await page.locator('#lang').selectOption(lang);await page.waitForFunction(l=>document.documentElement.lang===l,lang);
@@ -51,9 +65,16 @@ try{
   assert(await page.locator('dialog').evaluate(n=>n.scrollWidth<=n.clientWidth),`Suggestion dialog overflow ${lang}`);
   for(const chip of await page.locator('.suggestion-chip').all())assert((await chip.boundingBox()).height>=44);
   await page.locator('#cancel').click();
+  await page.locator('.quick-button').nth(1).click();
+  if(lang==='pt-BR')await page.screenshot({path:'test-results/water-quiz-mobile.png'});
+  assert(await page.locator('dialog').evaluate(n=>n.scrollWidth<=n.clientWidth),`Water choices overflow ${lang}`);
+  await page.locator('.quiz-choice').first().click();await page.locator('.quiz-amounts button').last().click();
+  assert(await page.locator('dialog').evaluate(n=>n.scrollWidth<=n.clientWidth),`Water amount overflow ${lang}`);
+  await page.locator('#save').click();assert(await page.locator('dialog').evaluate(n=>n.scrollWidth<=n.clientWidth),`Water review overflow ${lang}`);await page.locator('#cancel').click();
+
  }
  await page.locator('#lang').selectOption('pt-BR');await page.locator('#nav button').nth(4).click();await page.getByRole('heading',{name:'Meus gatos',exact:true}).waitFor();
- await page.locator('input[type=checkbox]').check();await page.waitForFunction(()=>document.body.classList.contains('dark'));await page.screenshot({path:'test-results/mobile-dark.png',fullPage:true});await page.locator('input[type=checkbox]').uncheck();
+ await page.locator('input[type=checkbox]').check();await page.waitForFunction(()=>document.body.classList.contains('dark'));await page.screenshot({path:'test-results/mobile-dark.png',fullPage:true});await page.locator('#nav button').nth(0).click();await page.locator('.quick-button').nth(1).click();await page.screenshot({path:'test-results/water-quiz-dark.png'});assert(await page.locator('dialog').evaluate(n=>n.scrollWidth<=n.clientWidth));await page.locator('#cancel').click();await page.locator('#nav button').nth(4).click();await page.locator('input[type=checkbox]').uncheck();
  await page.getByRole('button',{name:'Cadastrar gato'}).click();await page.locator('[name=name]').fill('Formulário mobile');await page.locator('[name=notes]').focus();assert(await page.evaluate(()=>document.activeElement.name==='notes'));await page.getByRole('button',{name:'Cancelar',exact:true}).click();console.log('PASS five viewports, six locales, dark mode and mobile dialog');
  const other=await context.newPage();await other.goto(url);await other.getByRole('heading',{name:'Miko',exact:true}).waitFor();
  await page.getByRole('button',{name:'Cadastrar gato'}).click();await page.locator('[name=name]').fill('Rascunho preservado');
@@ -62,5 +83,5 @@ try{
  await page.locator('#nav button').nth(4).click();const downloadPromise=page.waitForEvent('download');await page.getByRole('button',{name:'Exportar backup JSON'}).click();const download=await downloadPromise;await download.saveAs('test-results/backup.json');
  await page.locator('input[type=file]').setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from('{"version":0}')});await page.locator('#toast').filter({hasText:'Não foi possível concluir'}).waitFor();
  await page.locator('input[type=file]').setInputFiles('test-results/backup.json');await page.locator('#toast').filter({hasText:'Salvo'}).waitFor();console.log('PASS backup export, invalid rejection and valid restore');
- await page.evaluate(()=>navigator.serviceWorker.ready);if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();await page.waitForFunction(()=>navigator.serviceWorker.controller!==null);await context.setOffline(true);await page.reload();await page.getByRole('heading',{name:'Miko',exact:true}).waitFor();await page.getByText('4,2 kg',{exact:true}).waitFor();assert(await page.locator('.mascot').evaluate(i=>i.complete&&i.naturalWidth>0));console.log('PASS offline reload, persisted records and cached mascot');assert.deepEqual(errors,[]);await context.setOffline(false);await context.close();
+ await page.evaluate(()=>navigator.serviceWorker.ready);if(!await page.evaluate(()=>Boolean(navigator.serviceWorker.controller)))await page.reload();await page.waitForFunction(()=>navigator.serviceWorker.controller!==null);await context.setOffline(true);await page.reload();await page.getByRole('heading',{name:'Miko',exact:true}).waitFor();await page.getByText('4,2 kg',{exact:true}).waitFor();assert(await page.locator('.mascot').evaluate(i=>i.complete&&i.naturalWidth>0));await page.locator('.quick-button').nth(1).click();assert(await page.locator('.quiz-choice img').evaluateAll(imgs=>imgs.every(i=>i.complete&&i.naturalWidth>0)));await page.locator('#cancel').click();console.log('PASS offline reload, persisted records, cached mascot and water quiz illustrations');assert.deepEqual(errors,[]);await context.setOffline(false);await context.close();
 }finally{if(browser)await browser.close();server.kill();}

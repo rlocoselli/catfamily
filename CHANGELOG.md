@@ -1,6 +1,7 @@
 # Changelog
 
 ## Next web update — 2026-12-01
+- Added a playful illustrated water questionnaire: measured consumption, observed drinking without measurement or refreshed bowl. Editable ml shortcuts/custom amount, back navigation and explicit review/save. Unknown/unmeasured amounts remain null. Original lightweight SVG illustrations and Miko work offline in six locales.
 - Added touch-friendly title suggestions for records and care tasks, using local history scoped to the selected cat and category plus translated everyday labels. Suggestions remain editable and require explicit save.
 - New measurements start empty; changing record type clears the quantity to prevent carrying a value between units. Existing record values remain intact on ordinary edit.
 - Added decimal keyboard hint, current-date/time shortcut and six-locale explanatory copy. No external suggestions service, prescription inference or storage migration.
