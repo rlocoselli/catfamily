@@ -1,6 +1,6 @@
 # Changelog
 
-## Next web update — 2026-12-01
+## 0.8.1 — 2026-12-02\n- Prepared signed Android AAB/APK (versionCode 4) with current web features and offline privacy pages; upload key stays owner-local outside Git. Production submission covers 178 countries/regions and is in Google review, not yet observed publicly live.
 - Expanded touch presets across every diary category, care tasks and categorical pet details. Added contextual observations before free text, preserving existing notes and preventing duplicate additions. Common choices stay visible; previous custom titles are separate. Suggestion taps no longer focus text inputs/open the keyboard. Six locales, explicit save and blank medical measurements/instructions retained.
 - Added six complete static/offline privacy notices with publisher-provided contact and explicit local/optional-online disclosures, available from Profile and editor dialogs. Added data-processing inventory and rights/incident operations plan referencing primary LGPD/RGPD/CNIL/ANPD sources. Draft status retains real identity, hosting, retention and deletion limitations; no compliance certification, server data change or deployment.
 - Added Miko’s explainable offline tips: deterministic per-cat rules for upcoming appointments, unrecorded scheduled occurrences, unknown water measurements, weight-history charts and diary/report entry points. No AI/API calls, inferred consumption, diagnostic scores or medication catch-up advice.

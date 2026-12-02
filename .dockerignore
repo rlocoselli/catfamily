@@ -37,3 +37,9 @@ assets/branding/*-original.png
 !assets/fonts/**
 
 !tsconfig.json
+
+!assets/branding/water-*.svg
+.private-release/
+**/*.p12
+**/*.jks
+**/*.keystore

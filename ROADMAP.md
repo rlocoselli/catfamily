@@ -105,3 +105,8 @@ Product direction: always prioritize mobile application use, readable reports, l
 - Contextual title choices for all record types and routine tasks; previous custom labels in a separate expandable group.
 - Additive everyday observation buttons, with duplicate/length guards and retained manual notes, placed before the textarea.
 - Breed and categorical sex/neutering/environment choices keep free text and existing profile values; no prescription, quantity or schedule autofill.
+
+## 0.8.1 — signed Android production submission, 2026-12-02
+- Signed AAB/APK include all current guided input, local tips and offline privacy pages; versionCode 4, target 36.
+- App created in owner's Play account after explicit approval of Developer Policies/US export and IARC terms. Owner requested production directly and all available countries; production submission covers 178 countries/regions.
+- Portuguese listing/artwork, content/finance/health/privacy/data declarations saved; Google quick checks/review pending. No public approval or native-device QA claimed. No tester rollout was launched.

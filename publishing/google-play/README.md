@@ -1,3 +1,13 @@
+# Estado em 02/12/2026
+
+A versão 0.8.1 (versionCode 4), assinada, foi enviada à faixa de produção em 178 países/regiões. O Console confirma Changes in review; o app ainda não foi observado como publicado. Ficha padrão pt-BR com ícone, banner e sete capturas foi salva e enviada. As 42 capturas e seis textos/notas estão no pacote para demais localizações; não foram todos adicionados como localizações da ficha no Console.
+
+Artefatos atuais: artifacts/catfamily-0.8.1-signed.aab e artifacts/catfamily-0.8.1-signed.apk. O arquivo 0.8.0-unsigned é histórico. A chave/senha ficam em ~/.local/share/catfamily/signing, fora do projeto, Git, servidor de preview e ZIP. O titular deve guardar backup seguro dessas credenciais.
+
+Política pública agora responde HTTP 200: https://catfamily.audeladedonnees.fr/apps/web/privacy.html. O texto ainda contém aviso de minuta. Não houve certificação de conformidade nem teste físico de Android. Ver RELEASE-AUDIT.json e VALIDATION.json para estados reais.
+
+---
+
 # CatFamily — pacote para Google Play
 
 Materiais preparados para a **edição Android local 0.8.0**, pacote `com.audela.catfamily`, versionCode `3`. Nada foi enviado à Google Play. O AAB é fornecido em `artifacts/` dentro do ZIP local (binários não são versionados no Git). O AAB de handoff é **não assinado** e não é um arquivo pronto para produção sem as etapas abaixo.

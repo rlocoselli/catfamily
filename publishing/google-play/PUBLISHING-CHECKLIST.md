@@ -14,10 +14,10 @@
 
 | Item | Estado / ação |
 |---|---|
-| Nome legal e contato público | Não informados. Preencher OWNER-INPUTS.json e a política. |
+| Nome legal e contato público | Nome informado audeladedonnees.fr, Grenoble/França; admin@audeladedonnees.fr. Razão social registrada/endereço completo ainda pendentes. |
 | Política pública | Rascunhos fornecidos; hospedar em URL HTTPS pública e disponibilizar no aplicativo. Não enviar o rascunho como política final. |
 | Dados e SDKs | Revisar o binário assinado, uso de arquivos e terceiros, depois preencher Data safety. |
-| Assinatura | AAB não assinado de handoff não substitui a chave de upload/Play App Signing. Gerar e guardar a chave com o titular. |
+| Assinatura | AAB/APK 0.8.1 assinados, certificado verificado e chave privada local fora do Git. O titular deve guardar backup seguro da chave/senha. Publicação/Play App Signing ainda devem ser verificados no Console. |
 | Aparelho físico / rede | Ainda não validado. Comparar capturas, exportação, retomada, persistência e uso offline. |
 | Acesso para revisão | A edição Android local não exige conta. Explicar o fluxo de criar gato e adicionar registros; não oferecer credenciais de produção. |
 | Anúncios e compras | A implementação atual não tem anúncios nem compras. Confirmar que o binário submetido corresponde a isso. |
@@ -32,7 +32,7 @@
 2. Selecione o idioma padrão e complete o contato do titular.
 3. Copie `title.txt`, `short_description.txt`, `full_description.txt` e as imagens da pasta do idioma. Inclua a localização de cada idioma desejado.
 4. Complete a política e os formulários de conteúdo/dados/acesso da versão exata.
-5. Envie o AAB **assinado** à faixa de teste apropriada e informe as notas `changelogs/3.txt`.
+5. Envie o AAB **assinado** à faixa de teste apropriada e informe as notas `changelogs/4.txt`.
 6. Faça testes e analise o relatório de pré-lançamento. Só então solicite a publicação conforme o fluxo da conta.
 
 Nada neste pacote executa upload, define preços, aceita termos, cria credenciais ou publica o aplicativo automaticamente.

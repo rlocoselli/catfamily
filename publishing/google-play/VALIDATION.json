@@ -1,7 +1,7 @@
 {
   "assetPackageValid": true,
   "readyToPublish": false,
-  "validatedAt": "2026-12-01T12:10:16.004Z",
+  "validatedAt": "2026-12-02T20:36:32.496Z",
   "checks": [
     {
       "locale": "pt-BR",
@@ -64,16 +64,20 @@
       "phone": "1080x1920 JPEG"
     }
   ],
-  "files": 115,
-  "bytes": 20214687,
+  "files": 123,
+  "bytes": 29063216,
   "sourceCapture": "Actual UI, browser candidate screenshots; synthetic fixtures",
   "remaining": [
-    "Confirm legal publisher and support email",
-    "Finalize and host privacy policy and provide in-app access",
-    "Review Data safety against exact signed binary",
-    "Sign release AAB with owner-controlled upload key",
-    "Validate actual Android device and store test track"
+    "Confirm publisher legal identity/address for final privacy review",
+    "Review the public privacy draft and retention/legal details",
+    "Validate installation and actual Android device behavior",
+    "Await Google quick checks/review decision"
   ],
+  "submission": {
+    "submittedForReview": true,
+    "publiclyPublished": false,
+    "targetedCountriesRegions": 178
+  },
   "googleWebLogin": {
     "domain": "https://catfamily.audeladedonnees.fr",
     "clientIdConfigured": false,

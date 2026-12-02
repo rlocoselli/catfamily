@@ -1,6 +1,6 @@
 # CatFamily — AUDELA Apps
 
-Versão web 0.8.0. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Inclui um APK Android de teste local; ainda não é um MVP completo validado em aparelho real.
+Versão web 0.8.1. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Inclui um APK Android de teste local; ainda não é um MVP completo validado em aparelho real.
 
 ## Executar no PC
 
@@ -75,3 +75,7 @@ O pacote [publishing/google-play/README.md](publishing/google-play/README.md) re
 ## Privacidade e proteção de dados
 
 Política em seis idiomas acessível por Perfil e pelos diálogos do aplicativo, também em HTML estático sem login/JavaScript. [Minuta pt-BR](docs/legal/PRIVACY-pt-BR.md), [inventário e atendimento LGPD/RGPD](docs/legal/DATA-PROTECTION-OPERATIONS.md) e [identificação/pendências](docs/legal/publisher.json). Regerar páginas com `npm run build:privacy`; validar com `npm run test:privacy`. Contato informado: admin@audeladedonnees.fr, Grenoble/França; hospedagem declarada na Europa. Razão social/endereço completo, operador/países, bases e retenção precisam de aprovação operacional. Não há certificação de conformidade nem deploy automático.
+
+## Android enviado à produção — 02/12/2026
+
+AAB/APK 0.8.1 assinados e versão enviada à análise de produção no Google Play, em 178 países/regiões. Ainda depende das verificações e aprovação do Google; não foi observado como disponível publicamente. Veja docs/ANDROID.md e publishing/google-play/RELEASE-AUDIT.json. A chave de upload fica fora do projeto em ~/.local/share/catfamily/signing; guarde backup seguro com o titular. O contato/política públicos estão configurados, com a minuta legal ainda identificada como tal e QA físico pendente.

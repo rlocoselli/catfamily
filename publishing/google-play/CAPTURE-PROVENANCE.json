@@ -1,7 +1,14 @@
 {
   "appId": "com.audela.catfamily",
-  "appVersion": "0.8.0",
-  "capturedAt": "2026-11-30T14:53:24.293Z",
+  "appVersion": "0.8.1",
+  "sourceFiles": {
+    "apps/web/src/app.js": "8575e2944c16c82ac2c1e622d46564b7476b26f5277a7900e7a51f6686510db8",
+    "apps/web/src/style.css": "f7f2110307b7297f785032075dfefcdd811bfe902ea319f6e196a42079daa055",
+    "packages/i18n/messages.js": "b2d1c8a51bd0ad4a60be1ab0c05782ecf9664df99b9b355c1db922a0a74ccaae"
+  },
+  "workingTreeCapture": true,
+  "baseCommit": "06ce9a333fbdb63f07a14473b449e2f11ff54c9c",
+  "capturedAt": "2026-12-02T19:54:55.843Z",
   "physicalDeviceValidated": false,
   "locales": [
     {
@@ -106,12 +113,5 @@
       "syntheticPetPhoto": true,
       "noUiMockups": true
     }
-  ],
-  "baseCommit": "bebbdaf81b2ea30bffa41037ef4da61a985461cd",
-  "workingTreeCapture": true,
-  "sourceFiles": {
-    "apps/web/src/app.js": "6de124a0ab9142a66dd14dcf4098cf233cebe5659cced8409b6623a6fad1030a",
-    "apps/web/src/style.css": "866d6e2948d29f4165ec6ea2c0b3860c93554105456eac2ec682005884bc4f3f",
-    "packages/i18n/messages.js": "1478798c24d5088aad834e8e948aa44a47898f1965aa52aad31eb0fcf092ea59"
-  }
+  ]
 }

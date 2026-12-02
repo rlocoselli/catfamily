@@ -9,7 +9,7 @@ output=Path('publishing')/f'catfamily-google-play-{version}.zip'
 with zipfile.ZipFile(output,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
     for p in sorted(root.rglob('*')):
         if p.is_file():
-            assert p.suffix not in ('.jks','.keystore') and not p.name.startswith('.env')
+            assert p.suffix not in ('.jks','.keystore','.p12') and not p.name.startswith('.env') and p.name!='signing.json'
             z.write(p,Path('catfamily-google-play')/p.relative_to(root))
 with zipfile.ZipFile(output) as z:
     assert z.testzip() is None

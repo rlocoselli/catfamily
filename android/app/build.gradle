@@ -7,8 +7,8 @@ android {
         applicationId "com.audela.catfamily"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 3
-        versionName "0.8.0"
+        versionCode 4
+        versionName "0.8.1"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -16,8 +16,19 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        if (System.getenv("CATFAMILY_UPLOAD_STORE_FILE")) {
+            upload {
+                storeFile file(System.getenv("CATFAMILY_UPLOAD_STORE_FILE"))
+                storePassword System.getenv("CATFAMILY_UPLOAD_STORE_PASSWORD")
+                keyAlias System.getenv("CATFAMILY_UPLOAD_KEY_ALIAS")
+                keyPassword System.getenv("CATFAMILY_UPLOAD_KEY_PASSWORD")
+            }
+        }
+    }
     buildTypes {
         release {
+            if (System.getenv("CATFAMILY_UPLOAD_STORE_FILE")) signingConfig signingConfigs.upload
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }

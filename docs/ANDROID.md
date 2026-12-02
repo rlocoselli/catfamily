@@ -38,3 +38,13 @@ The final APK includes the Miko web launch scene and higher-contrast mobile copy
 ## 0.8.0 release handoff
 
 The local Android edition has versionCode 3 and target SDK 36. `android/app/src/release/AndroidManifest.xml` removes the inactive notification, exact-alarm, boot and wake permissions from release artifacts. `:app:bundleRelease :app:assembleRelease` compiled successfully; aapt confirmed the release permission set and version/SDK fields. The AAB has no signature blocks and must be signed with the publisher’s upload key before Play submission. See `publishing/google-play/RELEASE-AUDIT.json` and the handoff ZIP. No physical-device test or store upload occurred. Optional Google web/API sign-in does not enable Google accounts inside this local Android shell.
+
+## 0.8.1 signed preparation — 2026-12-02
+
+VersionCode 4 packages the guided water diary, local rule tips, touch presets and six offline privacy notices. Release AAB/APK compile with an owner-local upload key. The key and password are in ~/.local/share/catfamily/signing (0700 directory, 0600 files), outside the web-served workspace, Git and publishing ZIPs. Keep a separate owner-controlled secure backup of both files; never send them in chat or commit them. No key from another app was reused.
+
+Run tools/android-release.py without --create-key for future signed builds; --create-key refuses to overwrite existing material. Gradle receives paths/passwords only through process environment. Do not hard-code credentials in Gradle or web assets. The signed AAB artifact normalizes ZIP entry ordering so the JAR manifest precedes signed entries; entry bytes are unchanged and jarsigner verification passed. APK verification passed with apksigner. Upload certificate SHA-256: 595b123d82ee15fdd557a1b68e91622409f6517e62eb09cc4ff12776d974e8a8.
+
+AAB: publishing/google-play/artifacts/catfamily-0.8.1-signed.aab.
+APK for owner testing: publishing/google-play/artifacts/catfamily-0.8.1-signed.apk.
+Physical-device QA remains unperformed: no authorized Android device was connected. Signed does not mean published, reviewed or production-ready. The public privacy URL initially returned 404, then was observed as HTTP 200 with matching content. Production review submission was confirmed on 2026-12-02; The Console shows Changes in review; public approval remains pending.

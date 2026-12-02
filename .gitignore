@@ -12,3 +12,8 @@ test-results/
 /publishing/*.zip.sha256
 /publishing/google-play/artifacts/*.aab
 /publishing/google-play/artifacts/*.apk
+
+/.private-release/
+*.keystore
+*.jks
+*.p12
