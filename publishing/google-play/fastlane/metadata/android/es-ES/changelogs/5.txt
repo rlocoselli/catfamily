@@ -1,0 +1,1 @@
+Corregimos el inicio en Android: después de la pantalla de bienvenida, CatFamily abre directamente el inicio, sin tocar un enlace adicional. Se conservan tus registros locales.

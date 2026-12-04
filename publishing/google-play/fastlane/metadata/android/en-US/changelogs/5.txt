@@ -1,0 +1,1 @@
+Fixed Android startup: after the splash screen, CatFamily opens the home screen directly without tapping an extra link. Your local records are preserved.

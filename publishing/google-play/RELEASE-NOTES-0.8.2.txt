@@ -1,0 +1,18 @@
+<pt-BR>
+Corrigimos a abertura no Android: após a splash, o CatFamily entra diretamente na tela inicial, sem precisar tocar em “Abrir CatFamily”. Seus registros locais são preservados.
+</pt-BR>
+<fr-FR>
+Correction du démarrage Android : après l’écran de lancement, CatFamily ouvre directement l’accueil, sans toucher un lien. Vos données locales sont conservées.
+</fr-FR>
+<en-US>
+Fixed Android startup: after the splash screen, CatFamily opens the home screen directly without tapping an extra link. Your local records are preserved.
+</en-US>
+<es-ES>
+Corregimos el inicio en Android: después de la pantalla de bienvenida, CatFamily abre directamente el inicio, sin tocar un enlace adicional. Se conservan tus registros locales.
+</es-ES>
+<it-IT>
+Avvio Android corretto: dopo la schermata iniziale, CatFamily apre direttamente la home senza toccare un altro link. I dati locali vengono conservati.
+</it-IT>
+<de-DE>
+Android-Start korrigiert: Nach dem Startbildschirm öffnet CatFamily direkt die Startseite, ohne zusätzlichen Link. Lokale Einträge bleiben erhalten.
+</de-DE>

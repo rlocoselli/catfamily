@@ -1,0 +1,1 @@
+Android-Start korrigiert: Nach dem Startbildschirm öffnet CatFamily direkt die Startseite, ohne zusätzlichen Link. Lokale Einträge bleiben erhalten.

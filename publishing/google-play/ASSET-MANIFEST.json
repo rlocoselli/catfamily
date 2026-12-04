@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:36:32.493Z",
+  "generatedAt": "2026-12-04T07:56:57.000Z",
   "files": [
     {
       "path": "artifacts/catfamily-0.8.0-unsigned.aab",
@@ -15,6 +15,16 @@
       "path": "artifacts/catfamily-0.8.1-signed.apk",
       "bytes": 4502781,
       "sha256": "8f979a994fc223a8c7c1201878cec1955326193597b8a7e314a4a38d1b58fa2a"
+    },
+    {
+      "path": "artifacts/catfamily-0.8.2-signed.aab",
+      "bytes": 4363392,
+      "sha256": "9129840f764810895f854054481afdeebe6dbe849c9714aee600929f3b674d44"
+    },
+    {
+      "path": "artifacts/catfamily-0.8.2-signed.apk",
+      "bytes": 4502805,
+      "sha256": "c2dc36df12452b21eff0a30de6cf15bfc7ea86939a058e3ee2c5da9d4f188568"
     },
     {
       "path": "artwork/contact-sheet-de-DE.jpg",
@@ -75,6 +85,11 @@
       "path": "fastlane/metadata/android/de-DE/changelogs/4.txt",
       "bytes": 172,
       "sha256": "6225e124f2fd88ddf35ea762c6b10aaaec0de7a8164a294e35c981069f899ba9"
+    },
+    {
+      "path": "fastlane/metadata/android/de-DE/changelogs/5.txt",
+      "bytes": 152,
+      "sha256": "dc11880f505edf60860fa2ee35d3eb2be0cde6a4d0faa66d858e11a35135dc8a"
     },
     {
       "path": "fastlane/metadata/android/de-DE/full_description.txt",
@@ -157,6 +172,11 @@
       "sha256": "65cfe6cdedb8e611f2498d096b2e98e3f7f820e95b55b0b7ca5bd210b5d95f8d"
     },
     {
+      "path": "fastlane/metadata/android/en-US/changelogs/5.txt",
+      "bytes": 154,
+      "sha256": "4423b418cd52a31bff4b57adb4e93cf6ad136b0f2a0a2dec2669a8abb3cfed92"
+    },
+    {
       "path": "fastlane/metadata/android/en-US/full_description.txt",
       "bytes": 2053,
       "sha256": "8b6d8c767be10dae874f09ec56265a169bfcb2409e976ace8f6a39a1125240bd"
@@ -235,6 +255,11 @@
       "path": "fastlane/metadata/android/es-ES/changelogs/4.txt",
       "bytes": 163,
       "sha256": "3a6fcc0a489e37f1c9cdbb46697cc84b62fb874b331137a85c958c56460ea19d"
+    },
+    {
+      "path": "fastlane/metadata/android/es-ES/changelogs/5.txt",
+      "bytes": 178,
+      "sha256": "e472929f5ff3cadea24583ecb22db3ff6ddb36a6c1692532d5275cfe1657d6a9"
     },
     {
       "path": "fastlane/metadata/android/es-ES/full_description.txt",
@@ -317,6 +342,11 @@
       "sha256": "2566803db2ddad44374e4256ce6bd2b64737750de973c46baf68213b2b795247"
     },
     {
+      "path": "fastlane/metadata/android/fr-FR/changelogs/5.txt",
+      "bytes": 169,
+      "sha256": "e7e70471e380caaaaab46ae10f89f142117c6c7b8225fe5287c76378afb76005"
+    },
+    {
       "path": "fastlane/metadata/android/fr-FR/full_description.txt",
       "bytes": 2241,
       "sha256": "13ee900da67815a681c5f73ecb5097074e9338197400d25ed0cbd5b52d92b4d2"
@@ -395,6 +425,11 @@
       "path": "fastlane/metadata/android/it-IT/changelogs/4.txt",
       "bytes": 176,
       "sha256": "c234e377b7e92714f72a22eabf3dea24fd41e21f10fb9d1542ff43e2f4e7d976"
+    },
+    {
+      "path": "fastlane/metadata/android/it-IT/changelogs/5.txt",
+      "bytes": 151,
+      "sha256": "21728dbda654c0f470f0ff9ce106239cda010f4e446eabbe1fee27d83655472a"
     },
     {
       "path": "fastlane/metadata/android/it-IT/full_description.txt",
@@ -477,6 +512,11 @@
       "sha256": "aa0bfd0a7814ca1952a94783fc3890ec23f93a4df19a913da0f3ad839ec55d01"
     },
     {
+      "path": "fastlane/metadata/android/pt-BR/changelogs/5.txt",
+      "bytes": 182,
+      "sha256": "f0f45dd7677fd402be3668f21bf1188dd1263f99611b93fd1d6fb752c63be880"
+    },
+    {
       "path": "fastlane/metadata/android/pt-BR/full_description.txt",
       "bytes": 2134,
       "sha256": "34a7a62f10d8903cdf1c26facd79e2e68001f4fc4dba55092f1f3d77b3f112d4"
@@ -548,8 +588,8 @@
     },
     {
       "path": "listings.json",
-      "bytes": 15795,
-      "sha256": "e47ea3edba6df5dfbccdab7f6839c45748f6d97562ee201abdd502f30f21522c"
+      "bytes": 15723,
+      "sha256": "6815aed94b90b0264d2f86483d2f6bb7cca42b0dd2c7016a33f8b4e305a3491b"
     },
     {
       "path": "OWNER-INPUTS.json",
@@ -577,9 +617,19 @@
       "sha256": "3b4a4503a4249fd6ba76e729e4964dbd2c27fc362f8e6b94ad8b958a2cf6619c"
     },
     {
-      "path": "RELEASE-AUDIT.json",
+      "path": "RELEASE-AUDIT-0.8.1.json",
       "bytes": 2587,
       "sha256": "c2d05370da853c9e71657c5ba7e0e8719e7616cb90cc8e334e84382154ec85ca"
+    },
+    {
+      "path": "RELEASE-AUDIT.json",
+      "bytes": 2728,
+      "sha256": "80a6f4fa0e066dc6cb70522be2e6173d34920b57939f3c83fb708c14beb21a74"
+    },
+    {
+      "path": "RELEASE-NOTES-0.8.2.txt",
+      "bytes": 1088,
+      "sha256": "beedad4b65aab586efc3ba395136d38d0cb87b61d5c9e55bc55850367e444d92"
     },
     {
       "path": "source/demo-cat.png",

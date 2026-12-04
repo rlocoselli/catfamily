@@ -1,0 +1,1 @@
+Corrigimos a abertura no Android: após a splash, o CatFamily entra diretamente na tela inicial, sem precisar tocar em “Abrir CatFamily”. Seus registros locais são preservados.

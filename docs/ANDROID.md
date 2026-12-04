@@ -48,3 +48,6 @@ Run tools/android-release.py without --create-key for future signed builds; --cr
 AAB: publishing/google-play/artifacts/catfamily-0.8.1-signed.aab.
 APK for owner testing: publishing/google-play/artifacts/catfamily-0.8.1-signed.apk.
 Physical-device QA remains unperformed: no authorized Android device was connected. Signed does not mean published, reviewed or production-ready. The public privacy URL initially returned 404, then was observed as HTTP 200 with matching content. Production review submission was confirmed on 2026-12-02; The Console shows Changes in review; public approval remains pending.
+
+## Direct startup — 0.8.2
+Capacitor server.appStartPath is /apps/web/, so the native WebView loads the actual bundled application rather than the generated root redirect/fallback anchor. The local HTTPS scheme and localhost hostname remain unchanged, preserving existing Android IndexedDB records. Android versionCode advances to 5; use the existing owner upload key.

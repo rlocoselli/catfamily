@@ -1,5 +1,8 @@
 # Roadmap — CatFamily
 
+## 0.8.2 Android direct launch — 2026-12-04
+- Configured native startup at /apps/web/ to bypass the root redirect/link. Signed 0.8.2 (5), uploaded to production and submitted for review on 2026-12-04. Google quick checks/review and real-device validation remain pending.
+
 Product direction: always prioritize mobile application use, readable reports, lightweight original imagery, offline access and six-locale accessibility.
 
 ## 0.1.0 — Web starter (delivered)

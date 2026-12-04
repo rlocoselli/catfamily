@@ -1,0 +1,1 @@
+Correction du démarrage Android : après l’écran de lancement, CatFamily ouvre directement l’accueil, sans toucher un lien. Vos données locales sont conservées.
