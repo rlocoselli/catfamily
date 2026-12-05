@@ -1,0 +1,1 @@
+Corrigimos o roteamento de abertura no Android para carregar diretamente a tela do aplicativo, eliminando a página intermediária “Abrir CatFamily”. Seus registros locais são preservados.

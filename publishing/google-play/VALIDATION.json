@@ -1,7 +1,7 @@
 {
   "assetPackageValid": true,
   "readyToPublish": false,
-  "validatedAt": "2026-12-04T07:56:57.003Z",
+  "validatedAt": "2026-12-05T18:58:35.416Z",
   "checks": [
     {
       "locale": "pt-BR",
@@ -64,8 +64,8 @@
       "phone": "1080x1920 JPEG"
     }
   ],
-  "files": 133,
-  "bytes": 37934143,
+  "files": 143,
+  "bytes": 46805322,
   "sourceCapture": "Actual UI, browser candidate screenshots; synthetic fixtures",
   "remaining": [
     "Confirm publisher legal identity/address for final privacy review",

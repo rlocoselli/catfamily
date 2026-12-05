@@ -13,5 +13,5 @@ await viteBuild({configFile:false,logLevel:'warn',build:{lib:{entry:resolve('pac
 const sw=await readFile(resolve(output,'apps/web/sw.js'),'utf8');
 const urls=[...sw.matchAll(/'([^']+)'/g)].map(x=>x[1]).filter(x=>x.startsWith('./')||x.startsWith('../../'));
 for(const url of urls){if(url!=='./')await readFile(resolve(output,'apps/web',url));}
-await writeFile(resolve(output,'index.html'),'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=apps/web/"><title>CatFamily</title><a href="apps/web/">Abrir CatFamily</a></html>');
+await writeFile(resolve(output,'index.html'),'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/apps/web/index.html"><title>CatFamily</title><a href="/apps/web/index.html">Abrir CatFamily</a></html>');
 console.log('Built dist/ with verified offline shell assets. Preview: python3 -m http.server 8080 --directory dist');

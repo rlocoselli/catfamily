@@ -24,8 +24,8 @@
   "targetAudience": "Adults (18+), without optional minor-download blocking",
   "playApplicationId": "4974245788176095494",
   "productionTrackId": "4698275330092742664",
-  "versionName": "0.8.2",
-  "versionCode": 5,
+  "versionName": "0.8.3",
+  "versionCode": 6,
   "publicPrivacyPolicyHttpStatus": 200,
   "aabSignatureVerified": true,
   "apkSignatureVerified": true,
@@ -33,12 +33,12 @@
   "aabUploadedToPlay": true,
   "submittedForReview": true,
   "publiclyPublished": false,
-  "productionReleaseStatus": "Changes in review — production 0.8.2 (5), Google quick checks running",
-  "productionReleaseUrl": "https://play.google.com/console/u/0/developers/5667493559014754573/app/4974245788176095494/tracks/4698275330092742664/releases/2/review",
-  "nativeStartPath": "/apps/web/",
+  "productionReleaseStatus": "Changes in review — production 0.8.3 (6), Google quick checks running",
+  "productionReleaseUrl": "https://play.google.com/console/u/0/developers/5667493559014754573/app/4974245788176095494/tracks/4698275330092742664/releases/3/review",
+  "nativeStartPath": "/apps/web/index.html",
   "nativeOriginUnchanged": true,
-  "previousProductionReleaseObservedActive": "0.8.1 (4), observed 2026-12-04",
-  "builtOn": "2026-12-04",
+  "previousProductionReleaseObservedActive": "0.8.2 (5), observed 2026-12-05",
+  "builtOn": "2026-12-05",
   "physicalDeviceValidationNote": "adb devices: no connected devices",
   "checks": {
     "syntax": "passed",
@@ -47,22 +47,26 @@
     "mobileBrowser": "passed",
     "splashBrowser": "passed",
     "pythonBrowserSmoke": "passed",
-    "gradleSignedRelease": "BUILD SUCCESSFUL in 3m 20s"
+    "gradleSignedRelease": "BUILD SUCCESSFUL in 2m 50s",
+    "nativeRoutingSimulation": "passed"
   },
   "aab": {
-    "path": "artifacts/catfamily-0.8.2-signed.aab",
-    "bytes": 4363392,
-    "sha256": "9129840f764810895f854054481afdeebe6dbe849c9714aee600929f3b674d44"
+    "path": "artifacts/catfamily-0.8.3-signed.aab",
+    "bytes": 4363404,
+    "sha256": "43f498dceeffb520d7786fedbf2ba7cc106df65e2b8fa50eb12875309efaed6d"
   },
   "apk": {
-    "path": "artifacts/catfamily-0.8.2-signed.apk",
-    "bytes": 4502805,
-    "sha256": "c2dc36df12452b21eff0a30de6cf15bfc7ea86939a058e3ee2c5da9d4f188568"
+    "path": "artifacts/catfamily-0.8.3-signed.apk",
+    "bytes": 4502821,
+    "sha256": "5c4d6f8249a54f9ba2a09b3b8ebeb40c6a222287cd57287a28c311cbe4a5e074"
   },
   "productionValidationBlockingErrors": 0,
   "productionValidationWarning": "No deobfuscation file; release minifyEnabled=false",
   "rolloutPercentage": 100,
-  "submittedOn": "2026-12-04",
+  "rootFallbackTarget": "/apps/web/index.html",
+  "routingRegression": "Passed Chromium harness reproducing Capacitor WebViewLocalServer HTML5 routing; not a native emulator/device test",
+  "packagedAssetsMatchRoutingTest": true,
+  "submittedOn": "2026-12-05",
   "googleReviewStatus": "Changes in review",
-  "submissionProof": "test-results/play-production-0.8.2-submitted.jpg"
+  "submissionProof": "test-results/play-production-0.8.3-submitted.jpg"
 }

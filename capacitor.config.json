@@ -2,7 +2,16 @@
   "appId": "com.audela.catfamily",
   "appName": "CatFamily",
   "webDir": "dist",
-  "server": {"androidScheme": "https", "appStartPath": "/apps/web/"},
-  "android": {"allowMixedContent": false},
-  "plugins": {"LocalNotifications": {"iconColor": "#438A76"}}
+  "server": {
+    "androidScheme": "https",
+    "appStartPath": "/apps/web/index.html"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#438A76"
+    }
+  }
 }

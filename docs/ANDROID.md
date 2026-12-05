@@ -49,5 +49,7 @@ AAB: publishing/google-play/artifacts/catfamily-0.8.1-signed.aab.
 APK for owner testing: publishing/google-play/artifacts/catfamily-0.8.1-signed.apk.
 Physical-device QA remains unperformed: no authorized Android device was connected. Signed does not mean published, reviewed or production-ready. The public privacy URL initially returned 404, then was observed as HTTP 200 with matching content. Production review submission was confirmed on 2026-12-02; The Console shows Changes in review; public approval remains pending.
 
-## Direct startup — 0.8.2
-Capacitor server.appStartPath is /apps/web/, so the native WebView loads the actual bundled application rather than the generated root redirect/fallback anchor. The local HTTPS scheme and localhost hostname remain unchanged, preserving existing Android IndexedDB records. Android versionCode advances to 5; use the existing owner upload key.
+## Direct startup — 0.8.3
+Capacitor server.appStartPath must be /apps/web/index.html. The 0.8.2 folder path /apps/web/ was insufficient: WebViewLocalServer HTML5 mode returns the root index for paths whose last segment has no dot. The old relative root redirect re-entered that fallback instead of the application. The new absolute root redirect also targets /apps/web/index.html. The local HTTPS scheme and localhost hostname remain unchanged, preserving existing Android IndexedDB records. Android versionCode advances to 6; use the existing owner upload key.
+
+After npm run android:sync, run npm run test:android-startup. This browser harness serves the synchronized native assets using the installed Capacitor's HTML5 routing rule and checks real UI startup, legacy entry redirects and retained records. It is not a physical-device/emulator test.

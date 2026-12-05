@@ -1,0 +1,1 @@
+Corregimos el enrutamiento de inicio en Android para abrir directamente la aplicación, eliminando la página de enlace intermedia. Se conservan los registros locales.

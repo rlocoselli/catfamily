@@ -1,0 +1,1 @@
+Correction du routage au démarrage Android : ouverture directe de l’application, sans la page de lien intermédiaire. Les données locales sont conservées.

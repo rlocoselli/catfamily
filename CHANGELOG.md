@@ -1,7 +1,12 @@
 # Changelog
 
+## 0.8.3 — 2026-12-05
+- Fixed the actual Android routing failure: Capacitor HTML5 routing serves the root index for extensionless folder paths. Startup now uses /apps/web/index.html; the root fallback also redirects to that absolute file, preventing the previous folder redirect loop. No origin or record migration.
+- Signed 0.8.3 (6) uploaded and submitted to production review on 2026-12-05; Google checks/review pending.
+- Added a browser regression harness matching the installed Capacitor routing rule, covering startup, legacy folder/root entry, real UI boot and record persistence; added it to CI. This simulates routing and is not a native-device test.
+
 ## 0.8.2 — 2026-12-04
-- Set Capacitor's local appStartPath to /apps/web/ so Android opens the actual application instead of the root fallback page containing “Abrir CatFamily”. Scheme, hostname and local records remain unchanged. Android versionCode 5; preserves the existing package and upload certificate. Signed AAB accepted and submitted to production review on 2026-12-04; Google checks/review pending.
+- Attempted to fix Android startup with appStartPath=/apps/web/. This did not account for Capacitor HTML5 routing and did not resolve the link page; superseded by 0.8.3. Scheme, hostname and local records remained unchanged. Android versionCode 5, submitted to production review on 2026-12-04.
 
 ## 0.8.1 — 2026-12-02\n- Prepared signed Android AAB/APK (versionCode 4) with current web features and offline privacy pages; upload key stays owner-local outside Git. Production submission covers 178 countries/regions and is in Google review, not yet observed publicly live.
 - Expanded touch presets across every diary category, care tasks and categorical pet details. Added contextual observations before free text, preserving existing notes and preventing duplicate additions. Common choices stay visible; previous custom titles are separate. Suggestion taps no longer focus text inputs/open the keyboard. Six locales, explicit save and blank medical measurements/instructions retained.

@@ -1,0 +1,1 @@
+Android-Startrouting korrigiert: Die App öffnet sich direkt ohne die vorgeschaltete Link-Seite. Lokale Einträge bleiben erhalten.

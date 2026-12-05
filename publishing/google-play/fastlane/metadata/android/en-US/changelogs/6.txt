@@ -1,0 +1,1 @@
+Fixed Android startup routing to load the app directly, eliminating the intermediate “Open CatFamily” link page. Local records are preserved.

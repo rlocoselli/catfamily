@@ -1,6 +1,6 @@
 # CatFamily — AUDELA Apps
 
-Versão web 0.8.2. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Inclui um APK Android de teste local; ainda não é um MVP completo validado em aparelho real.
+Versão web 0.8.3. PWA local-first com modo sem conta e contas opcionais com backup PostgreSQL. O modo local funciona sem serviços externos. Projeto preparado para evolução com Codex. Inclui um APK Android de teste local; ainda não é um MVP completo validado em aparelho real.
 
 ## Executar no PC
 

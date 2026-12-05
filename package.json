@@ -1,6 +1,6 @@
 {
   "name": "catfamily",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "private": true,
   "type": "module",
   "scripts": {
@@ -23,6 +23,7 @@
     "test:planning": "node tests/planning_smoke.mjs",
     "test:family": "node tests/family_browser.mjs",
     "test:splash": "node tests/splash_smoke.mjs",
+    "test:android-startup": "node tests/android_startup_smoke.mjs",
     "check:publishing": "node tools/validate-publishing.mjs",
     "assets:publishing": "node tools/publishing-assets.mjs",
     "test:privacy": "node tests/privacy_browser.mjs",

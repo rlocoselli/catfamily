@@ -1,0 +1,1 @@
+Corretto il percorso di avvio Android: l’app si apre direttamente, senza la pagina intermedia con il link. I dati locali vengono conservati.

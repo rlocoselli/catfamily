@@ -1,5 +1,8 @@
 # Roadmap — CatFamily
 
+## 0.8.3 Android routing correction — 2026-12-05
+- Replaced the insufficient folder start path with the explicit bundled HTML file and corrected the root fallback redirect. Added a Capacitor-routing browser regression harness to CI. Signed 0.8.3 (6) accepted and submitted to production review on 2026-12-05; Google checks/review and native-device QA remain pending.
+
 ## 0.8.2 Android direct launch — 2026-12-04
 - Configured native startup at /apps/web/ to bypass the root redirect/link. Signed 0.8.2 (5), uploaded to production and submitted for review on 2026-12-04. Google quick checks/review and real-device validation remain pending.
 
